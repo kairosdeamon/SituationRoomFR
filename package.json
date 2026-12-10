@@ -1,0 +1,30 @@
+{
+  "name": "situation-room-fr",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Situation Room FR — cartographie et graphe des filières industrielles françaises, charte DSFR",
+  "scripts": {
+    "postinstall": "react-dsfr copy-static-assets",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "data:fetch": "node scripts/fetch-wikidata.mjs"
+  },
+  "dependencies": {
+    "@codegouvfr/react-dsfr": "^1.36.2",
+    "graphology": "^0.26.0",
+    "maplibre-gl": "^6.22.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sigma": "^4.0.6"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "sass": "^1.109.0",
+    "typescript": "^5.9.0"
+  }
+}

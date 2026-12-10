@@ -1,0 +1,4002 @@
+[
+  {
+    "source": "Q212599",
+    "cible": "Q749431",
+    "cibleNom": "Sofitel",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q749431"
+  },
+  {
+    "source": "Q460487",
+    "cible": "Q1161666",
+    "cibleNom": "Thales",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q460487",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1161666"
+  },
+  {
+    "source": "Q460487",
+    "cible": "Q1161666",
+    "cibleNom": "Thales",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q460487",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1161666"
+  },
+  {
+    "source": "Q1127887",
+    "cible": "Q689093",
+    "cibleNom": "Gameloft",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1127887",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q689093"
+  },
+  {
+    "source": "Q1127887",
+    "cible": "Q2663746",
+    "cibleNom": "Canal+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1127887",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2663746"
+  },
+  {
+    "source": "Q931207",
+    "cible": "Q676585",
+    "cibleNom": "Fnac",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q931207",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q676585"
+  },
+  {
+    "source": "Q1127887",
+    "cible": "Q689093",
+    "cibleNom": "Gameloft",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1127887",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q689093"
+  },
+  {
+    "source": "Q1127887",
+    "cible": "Q2663746",
+    "cibleNom": "Canal+",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1127887",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2663746"
+  },
+  {
+    "source": "Q2311",
+    "cible": "Q19951610",
+    "cibleNom": "ArianeGroup",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2311",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q19951610"
+  },
+  {
+    "source": "Q2311",
+    "cible": "Q136564607",
+    "cibleNom": "Project Bromo",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2311",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q136564607"
+  },
+  {
+    "source": "Q309084",
+    "cible": "Q688893",
+    "cibleNom": "ALSTOM Transportation Germany",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q309084",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q688893"
+  },
+  {
+    "source": "Q2311",
+    "cible": "Q155573",
+    "cibleNom": "Airbus Helicopters",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2311",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q155573"
+  },
+  {
+    "source": "Q309084",
+    "cible": "Q688893",
+    "cibleNom": "ALSTOM Transportation Germany",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q309084",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q688893"
+  },
+  {
+    "source": "Q6686",
+    "cible": "Q115804008",
+    "cibleNom": "Ampère",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q6686",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q115804008"
+  },
+  {
+    "source": "Q6686",
+    "cible": "Q115804008",
+    "cibleNom": "Ampère",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q6686",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q115804008"
+  },
+  {
+    "source": "Q275623",
+    "cible": "Q6746",
+    "cibleNom": "Citroën",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q275623",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q6746"
+  },
+  {
+    "source": "Q1475312",
+    "cible": "Q794563",
+    "cibleNom": "Groupe ADP",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": true,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1475312",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q794563"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q3256542",
+    "cibleNom": "Litec",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3256542"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q5164429",
+    "cibleNom": "Construction Law Journal",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q5164429"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q5172432",
+    "cibleNom": "Corporate Rescue and Insolvency Journal",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q5172432"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q6502903",
+    "cibleNom": "Law360",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q6502903"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q7689510",
+    "cibleNom": "Taxation",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7689510"
+  },
+  {
+    "source": "Q806950",
+    "cible": "Q569075",
+    "cibleNom": "hôtel de Toulouse",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q806950",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q569075"
+  },
+  {
+    "source": "Q806950",
+    "cible": "Q1643072",
+    "cibleNom": "hôtel Gaillard",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q806950",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1643072"
+  },
+  {
+    "source": "Q806950",
+    "cible": "Q3071365",
+    "cibleNom": "Fichier bancaire des entreprises",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q806950",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3071365"
+  },
+  {
+    "source": "Q806950",
+    "cible": "Q18785459",
+    "cibleNom": "Assurance banque épargne Info service",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q806950",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q18785459"
+  },
+  {
+    "source": "Q806950",
+    "cible": "Q55597037",
+    "cibleNom": "galerie dorée de la Banque de France",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q806950",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q55597037"
+  },
+  {
+    "source": "Q806950",
+    "cible": "Q124041591",
+    "cibleNom": "succursale de la Banque de France de Villefranche-de-Rouergue",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q806950",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q124041591"
+  },
+  {
+    "source": "Q806950",
+    "cible": "Q141818041",
+    "cibleNom": "Hôtel Rousseau (Versailles)",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q806950",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q141818041"
+  },
+  {
+    "source": "Q1052684",
+    "cible": "Q135438699",
+    "cibleNom": "sevDesk GmbH",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1052684",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q135438699"
+  },
+  {
+    "source": "Q1329463",
+    "cible": "Q12399272",
+    "cibleNom": "Roxy",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1329463",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q12399272"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q136807145",
+    "cibleNom": "Range sensing conveyor package management system for measuring and controlling density of parcels on a conveyor",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q136807145"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q136807856",
+    "cibleNom": "Multistage conveyor units for separating parcels",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q136807856"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q136807978",
+    "cibleNom": "Conveyor with jam prevention diverter wheels",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q136807978"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q140772148",
+    "cibleNom": "Rolling mill with cooling or lubricating device",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140772148"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q140772206",
+    "cibleNom": "Method for changing the rolls on a rolling mill",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140772206"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q140772212",
+    "cibleNom": "Device for drying a metal strip",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140772212"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131021286",
+    "cibleNom": "Cassegrain telescope with a segmented focal plane",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131021286"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131023436",
+    "cibleNom": "Fatty acid decarboxylase and its uses",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131023436"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131024206",
+    "cibleNom": "Method for labeling specifically living bacteria comprising the use of modified non endogenous monosaccharide compounds",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131024206"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131024911",
+    "cibleNom": "Organic electroluminescent device, compound and use thereof",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131024911"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131107136",
+    "cibleNom": "Methods of boosting thymic regeneration in patients suffering from a thymic injury by using RANKL",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131107136"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131107363",
+    "cibleNom": "Heterocyclic naphthoquinones derivatives for use in the treatment of cancers including Cushing disease",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131107363"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131107465",
+    "cibleNom": "Method for producing a multicolour optoelectronic device comprising multiple photoactive materials and optoelectronic device thus produced",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131107465"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131107880",
+    "cibleNom": "Xanthine derivatives and uses thereof as inhibitors of bromodomains of BET proteins",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131107880"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131351162",
+    "cibleNom": "Xanthine derivative inhibitors of BET proteins",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131351162"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131467516",
+    "cibleNom": "Method of modulating epileptogenicity in a patient's brain",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131467516"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q131756120",
+    "cibleNom": "Method for labeling specifically living microorganisms comprising the use of modified monosaccharide compounds",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131756120"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q140379700",
+    "cibleNom": "Antibodies having specificity to Nectin-4 and uses thereof",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140379700"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q126718",
+    "cibleNom": "Seasons",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q126718"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q531982",
+    "cibleNom": "Planète+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q531982"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q769689",
+    "cibleNom": "Télétoon+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q769689"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q1032455",
+    "cibleNom": "Canal+ Film",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1032455"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q1032458",
+    "cibleNom": "Canal+ Premium",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1032458"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q1952735",
+    "cibleNom": "CStar",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1952735"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q1992956",
+    "cibleNom": "Canal+ Kids",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1992956"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2348060",
+    "cibleNom": "Jimmy",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2348060"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2450848",
+    "cibleNom": "StudioCanal",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2450848"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2595367",
+    "cibleNom": "Ciné+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2595367"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2595472",
+    "cibleNom": "Canal+ Sport 360",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2595472"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2595482",
+    "cibleNom": "Canal+ Cinéma(s)",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2595482"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2596455",
+    "cibleNom": "Canal+ Thématiques",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2596455"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2832372",
+    "cibleNom": "Ale Kino+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2832372"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2935820",
+    "cibleNom": "Canal+ 3D",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2935820"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2935838",
+    "cibleNom": "Canal+ France",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2935838"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2935848",
+    "cibleNom": "Canal+ Horizons",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2935848"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2935863",
+    "cibleNom": "Canal+ Sport",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2935863"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2973047",
+    "cibleNom": "OCS",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2973047"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2991527",
+    "cibleNom": "Comédie+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2991527"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3006857",
+    "cibleNom": "Cuisine+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3006857"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3011095",
+    "cibleNom": "C8",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3011095"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3029390",
+    "cibleNom": "Direct Star",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3029390"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3035625",
+    "cibleNom": "Canal+ Domo",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3035625"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3076463",
+    "cibleNom": "Foot+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3076463"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3083542",
+    "cibleNom": "CNews",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3083542"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3110143",
+    "cibleNom": "Golf+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3110143"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3144086",
+    "cibleNom": "Hyper+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3144086"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3150867",
+    "cibleNom": "Infosport+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3150867"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3200200",
+    "cibleNom": "Canal+ Kuchnia",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3200200"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3278535",
+    "cibleNom": "Maison+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3278535"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3314997",
+    "cibleNom": "MiniMini+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3314997"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3347517",
+    "cibleNom": "OCS",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3347517"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3391577",
+    "cibleNom": "Planète+ Crime",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3391577"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3391579",
+    "cibleNom": "Planète+ Aventure",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3391579"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3391580",
+    "cibleNom": "Planète+ Thalassa",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3391580"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3452814",
+    "cibleNom": "Rugby+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3452814"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3493799",
+    "cibleNom": "Sport+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3493799"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3512258",
+    "cibleNom": "TNTSAT",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3512258"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q3517345",
+    "cibleNom": "Teletoon+ Polska",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3517345"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q7881716",
+    "cibleNom": "Canal+ Sport",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7881716"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q14885191",
+    "cibleNom": "Canal+ Séries",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q14885191"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q16678046",
+    "cibleNom": "Studio Bagel",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q16678046"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q48750327",
+    "cibleNom": "Polar+",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q48750327"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q48754648",
+    "cibleNom": "Canal+ International",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q48754648"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q55391931",
+    "cibleNom": "Viaplay Group",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q55391931"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q55595902",
+    "cibleNom": "Europe 2 Pop TV",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q55595902"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q85798415",
+    "cibleNom": "SPI International",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q85798415"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q86667138",
+    "cibleNom": "Canal+ Sport Week-end",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q86667138"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q86725384",
+    "cibleNom": "Q86725384",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q86725384"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q97366585",
+    "cibleNom": "MyCanal",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q97366585"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q106189405",
+    "cibleNom": "A+ Ivoire",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q106189405"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q113834002",
+    "cibleNom": "Canal+ Foot",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q113834002"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q113834004",
+    "cibleNom": "Canal+ Grand Écran",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q113834004"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q117865853",
+    "cibleNom": "Canal+ Docs",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q117865853"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q117884417",
+    "cibleNom": "Canal+ Décalé",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q117884417"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q118109268",
+    "cibleNom": "Canal+ Family",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q118109268"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q122462917",
+    "cibleNom": "Canal+ Box Office",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q122462917"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q125936151",
+    "cibleNom": "Ciné+ OCS",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q125936151"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q127344164",
+    "cibleNom": "Société d'exploitation d'un service d'information",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q127344164"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q3078567",
+    "cibleNom": "Fortuneo",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3078567"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q3195884",
+    "cibleNom": "Keytrade Bank",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3195884"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q3409356",
+    "cibleNom": "Younited Credit",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3409356"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q17265920",
+    "cibleNom": "Leetchi",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q17265920"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q18086104",
+    "cibleNom": "Arkéa Assistance",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q18086104"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q48746345",
+    "cibleNom": "Sofiouest",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q48746345"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q56303167",
+    "cibleNom": "Paylib",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q56303167"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q56312082",
+    "cibleNom": "Max",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q56312082"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q86678601",
+    "cibleNom": "Schelcher Prince",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q86678601"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q140323771",
+    "cibleNom": "Q140323771",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140323771"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q20746349",
+    "cibleNom": "Viking Direct",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q20746349"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q132114916",
+    "cibleNom": "Mondoffice France",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q132114916"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q139834524",
+    "cibleNom": "Morplan",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q139834524"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140162104",
+    "cibleNom": "Raja Belgique",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140162104"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140169731",
+    "cibleNom": "Raja Royaume-Uni",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140169731"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140172841",
+    "cibleNom": "Raja Allemagne",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140172841"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140184472",
+    "cibleNom": "Raja Italie",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140184472"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140185063",
+    "cibleNom": "Raja Espagne",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140185063"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140231570",
+    "cibleNom": "Mondoffice Espagne",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140231570"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140288103",
+    "cibleNom": "Raja Hongrie",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140288103"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140332194",
+    "cibleNom": "RAJA Suède",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140332194"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140332248",
+    "cibleNom": "RAJA Norvège",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140332248"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140353966",
+    "cibleNom": "Mondoffice Italie",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140353966"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140362890",
+    "cibleNom": "Viking",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140362890"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140593590",
+    "cibleNom": "Raja Danemark",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140593590"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140593698",
+    "cibleNom": "Rajapack Pologne",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140593698"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q141711673",
+    "cibleNom": "Raja Pays-Bas",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q141711673"
+  },
+  {
+    "source": "Q3551621",
+    "cible": "Q28041254",
+    "cibleNom": "Lilliad Learning Center Innovation",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3551621",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q28041254"
+  },
+  {
+    "source": "Q3551621",
+    "cible": "Q131438206",
+    "cibleNom": "System for treatment by photodynamic therapy of a cavity of a patient's body and method for preparation of such system",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3551621",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131438206"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q125876521",
+    "cibleNom": "Method for process analysis",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q125876521"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q132797172",
+    "cibleNom": "Pulsar",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q132797172"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q309867",
+    "cibleNom": "Arianespace",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q309867"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q590589",
+    "cibleNom": "Starsem",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q590589"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q3488772",
+    "cibleNom": "Sodern",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3488772"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q28873015",
+    "cibleNom": "Europropulsion",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q28873015"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q30742191",
+    "cibleNom": "Regulus",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30742191"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q113581567",
+    "cibleNom": "Q113581567",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q113581567"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q126874157",
+    "cibleNom": "Pyroalliance",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q126874157"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130454327",
+    "cibleNom": "Method and device for the connection and linear separation of two elements stuck together",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130454327"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130454366",
+    "cibleNom": "Patch antenna for equipping a spacecraft",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130454366"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130454869",
+    "cibleNom": "Tank for a spacecraft engine",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130454869"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130455116",
+    "cibleNom": "Regulating valve with integrated purge function",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130455116"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130455150",
+    "cibleNom": "Multipoint separation system",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130455150"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130455168",
+    "cibleNom": "Fire extinguisher",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130455168"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130455187",
+    "cibleNom": "Supply system for supplying a rocket engine",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130455187"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130455246",
+    "cibleNom": "Differential pressure sensor",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130455246"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130456283",
+    "cibleNom": "Connection device with separation controlled by non-pyrotechnic thermal effect with reduced reaction time",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130456283"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130456286",
+    "cibleNom": "Method and an installation for winding a pre-impregnated fabric strip onto a sloping surface",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130456286"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130456539",
+    "cibleNom": "Local connection device with controlled separation comprising a multidirectional bonding layer",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130456539"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130456592",
+    "cibleNom": "Modular interface system for an antenna reflector, in particular for an antenna of a space craft, such as a satellite, in particular",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130456592"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130457050",
+    "cibleNom": "Pyrotechnical gas generator for an airbag",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130457050"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q130463004",
+    "cibleNom": "Difunctional biphenyl compounds, preparation, and uses",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q130463004"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q131106524",
+    "cibleNom": "Polyepoxidized biphenyl compounds, preparation and uses",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131106524"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q131106616",
+    "cibleNom": "Pyrotechnic cut-off device",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131106616"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q131851238",
+    "cibleNom": "Method for joining by bonding of parts, in particular composite parts having fibrous reinforcement",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131851238"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q134573158",
+    "cibleNom": "Combustion chamber structure, particularly for a rocket engine",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134573158"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q134573286",
+    "cibleNom": "Mounting assembly for a rocket engine and rocket",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134573286"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q134573735",
+    "cibleNom": "Catalyst chamber with a catalyst bed embedded therein for a monopropellant thruster of a rocket engine",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134573735"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q134574234",
+    "cibleNom": "Rocket propulsion system and method for operating a rocket propulsion system",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134574234"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q112630626",
+    "cibleNom": "De humani corporis fabrica libri septem",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q112630626"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131106408",
+    "cibleNom": "Method for preparing porous scaffold for tissue engineering, cell culture and cell delivery",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131106408"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131106912",
+    "cibleNom": "Selective organic cation transporters inhibitors for the treatment of depressive disorders",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131106912"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131173124",
+    "cibleNom": "Amphiphilic and mesogenic organic dyes for tailor-made reflective low-dimensional materials",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131173124"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131173130",
+    "cibleNom": "Compounds and their use as selective inhibitors of caspase-2",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131173130"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131183986",
+    "cibleNom": "Radio frequency oscillator",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131183986"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131283515",
+    "cibleNom": "Structure comprising a strained semiconductor layer on a heat sink",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131283515"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131287735",
+    "cibleNom": "Polymers, methods for preparing same, and uses thereof particularly for metal capture",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131287735"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131311295",
+    "cibleNom": "Microbiota composition, as a marker of responsiveness to chemotherapy, and use of microbial modulators (pre-, pro- or synbiotics) for improving the ef",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131311295"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131311313",
+    "cibleNom": "Anti-dengue vaccines and antibodies",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131311313"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131467303",
+    "cibleNom": "Compositions useful for mucosal healing",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131467303"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131467309",
+    "cibleNom": "Methods for predicting the survival time of patients suffering from a lung cancer",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131467309"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131467424",
+    "cibleNom": "Use of a cyclic tripeptide for improving cellular energy metabolism",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131467424"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131467442",
+    "cibleNom": "Immunological signatures and parameters predicting therapeutic responses to anti-TNF therapy",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131467442"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131467455",
+    "cibleNom": "Methods for predicting the survival time and treatment responsiveness of a patient suffering from a solid cancer with a signature of at least 7 genes",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131467455"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131467576",
+    "cibleNom": "Compositions comprising secreted extracellular vesicles of cells expressing NFATC4 useful for the treatment of cancer",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131467576"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131755914",
+    "cibleNom": "Cryogenic device for magnetic resonance imagery scanner and magnetic resonance imagery assembly comprising such cryogenic device",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131755914"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131756089",
+    "cibleNom": "System for measuring the absorption of a laser emission by a sample",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131756089"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q131756120",
+    "cibleNom": "Method for labeling specifically living microorganisms comprising the use of modified monosaccharide compounds",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131756120"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q133521608",
+    "cibleNom": "Microfluidic device for controlling the geometry of living bodies",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q133521608"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q140379774",
+    "cibleNom": "Allergen desensitization method",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140379774"
+  },
+  {
+    "source": "Q111546",
+    "cible": "Q29109892",
+    "cibleNom": "Ipsen (Ireland)",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q111546",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q29109892"
+  },
+  {
+    "source": "Q111546",
+    "cible": "Q29109893",
+    "cibleNom": "Ipsen (United Kingdom)",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q111546",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q29109893"
+  },
+  {
+    "source": "Q111546",
+    "cible": "Q30269108",
+    "cibleNom": "Ipsen",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q111546",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30269108"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q1075773",
+    "cibleNom": "ChoicePoint",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1075773"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q6502903",
+    "cibleNom": "Law360",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q6502903"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q6537889",
+    "cibleNom": "LexisNexis Butterworths",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q6537889"
+  },
+  {
+    "source": "Q683146",
+    "cible": "Q22908985",
+    "cibleNom": "HPCC Systems",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q683146",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q22908985"
+  },
+  {
+    "source": "Q762953",
+    "cible": "Q112178344",
+    "cibleNom": "Perenco France",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q762953",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q112178344"
+  },
+  {
+    "source": "Q1052684",
+    "cible": "Q72295531",
+    "cibleNom": "Shine",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1052684",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q72295531"
+  },
+  {
+    "source": "Q1052684",
+    "cible": "Q135438699",
+    "cibleNom": "sevDesk GmbH",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1052684",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q135438699"
+  },
+  {
+    "source": "Q1329463",
+    "cible": "Q862718",
+    "cibleNom": "Billabong",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1329463",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q862718"
+  },
+  {
+    "source": "Q1329463",
+    "cible": "Q1130577",
+    "cibleNom": "DC Shoes",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1329463",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1130577"
+  },
+  {
+    "source": "Q1329463",
+    "cible": "Q1327775",
+    "cibleNom": "Element (marque)",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1329463",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1327775"
+  },
+  {
+    "source": "Q1329463",
+    "cible": "Q3445719",
+    "cibleNom": "Roxy",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1329463",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3445719"
+  },
+  {
+    "source": "Q1329463",
+    "cible": "Q7278004",
+    "cibleNom": "RVCA",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1329463",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7278004"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q3045837",
+    "cibleNom": "Fives ECL",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3045837"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q30255786",
+    "cibleNom": "Fives Landis (United Kingdom)",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30255786"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q48754380",
+    "cibleNom": "Q48754380",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q48754380"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q105700850",
+    "cibleNom": "Q105700850",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q105700850"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131255953",
+    "cibleNom": "Fives Intralogistics S.P.A.",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131255953"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131641836",
+    "cibleNom": "Fives Celes",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131641836"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131641837",
+    "cibleNom": "Fives North American Combustion France Sas",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131641837"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131641838",
+    "cibleNom": "Fives Pillard",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131641838"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131641840",
+    "cibleNom": "Fives Stein",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131641840"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131642175",
+    "cibleNom": "Fives Conveying",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131642175"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131642177",
+    "cibleNom": "Fives Intralogistics Sas",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131642177"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131645347",
+    "cibleNom": "Fives Machining",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131645347"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131645582",
+    "cibleNom": "Fives Cinetic",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131645582"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131787920",
+    "cibleNom": "Q131787920",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131787920"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131789111",
+    "cibleNom": "Fives Maintenance",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131789111"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131808444",
+    "cibleNom": "Fives Syleps",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131808444"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131809148",
+    "cibleNom": "Fives Filling & Sealing",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131809148"
+  },
+  {
+    "source": "Q1421914",
+    "cible": "Q131809680",
+    "cibleNom": "Fives Xcella",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q1421914",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q131809680"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q2945402",
+    "cibleNom": "centre de recherche en cancérologie de Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2945402"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q2945983",
+    "cibleNom": "OpenEdition Center",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2945983"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q3151741",
+    "cibleNom": "Institut Fresnel",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3151741"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q3214382",
+    "cibleNom": "Laboratoire Parole et Langage",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3214382"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q3214412",
+    "cibleNom": "Laboratoire d'astrophysique de Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3214412"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q3497442",
+    "cibleNom": "Station marine d'Endoume",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3497442"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q5062335",
+    "cibleNom": "Centre d'immunologie de Marseille-Luminy",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q5062335"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q16508582",
+    "cibleNom": "Laboratoire des sciences de l'information et des systèmes",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q16508582"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q16643728",
+    "cibleNom": "Institut des mondes africains",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q16643728"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q16652995",
+    "cibleNom": "Laboratoire de mécanique et d'acoustique",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q16652995"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261323",
+    "cibleNom": "INMED",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261323"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261379",
+    "cibleNom": "Institut de Biologie du Développement Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261379"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261393",
+    "cibleNom": "Institut de Recherche sur les Phénomènes Hors Équilibre",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261393"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261463",
+    "cibleNom": "Institut de Chimie Radicalaire",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261463"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261469",
+    "cibleNom": "INT",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261469"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261471",
+    "cibleNom": "INS",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261471"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261578",
+    "cibleNom": "Laboratoire d'Informatique Fondamentale de Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261578"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261587",
+    "cibleNom": "Laboratoire de Neurosciences Cognitives",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261587"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30261606",
+    "cibleNom": "Groupement de Recherche en Économie Quantitative d'Aix-Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261606"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262128",
+    "cibleNom": "Laboratoire de psychologie cognitive",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262128"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262160",
+    "cibleNom": "AFMB",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262160"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262173",
+    "cibleNom": "Bioénergétique et Ingénierie des Protéines",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262173"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262242",
+    "cibleNom": "Centre de Recherche en Neurobiologie - Neurophysiologie de Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262242"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262256",
+    "cibleNom": "Fédération de recherche photovoltaïque",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262256"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262258",
+    "cibleNom": "Génétique et Immunologie des Maladies Parasitaires",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262258"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262259",
+    "cibleNom": "Génétique Médicale & Génomique Fonctionnelle",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262259"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262263",
+    "cibleNom": "Laboratoire Chimie Environnement",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262263"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262302",
+    "cibleNom": "Physique des interactions ioniques et moléculaires",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262302"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262337",
+    "cibleNom": "Laboratoire de Neurosciences Intégratives et Adaptatives",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262337"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262343",
+    "cibleNom": "LAMPEA",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262343"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262367",
+    "cibleNom": "Institut Universitaire des Systèmes Thermiques Industriels",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262367"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262410",
+    "cibleNom": "Neurobiologie des Interactions Cellulaires et Neurophysiopathologie",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262410"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262423",
+    "cibleNom": "Sciences Economiques & Sociales de la Santé & Traitement de l'Information Médicale",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262423"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262459",
+    "cibleNom": "Centre Paul-Albert Février",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262459"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262474",
+    "cibleNom": "Unité de Neurobiologie des canaux Ioniques et de la Synapse",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262474"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262492",
+    "cibleNom": "Unité de Recherche sur les Maladies Infectieuses et Tropicales Emergentes",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262492"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30262669",
+    "cibleNom": "Service de biologie végétale et microbiologie environnementales",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262669"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30264814",
+    "cibleNom": "Centre de physique théorique",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30264814"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30264835",
+    "cibleNom": "Laboratoire de Chimie Bactérienne",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30264835"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30264841",
+    "cibleNom": "Centre Camille Jullian",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30264841"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30265181",
+    "cibleNom": "Centre de physique des particules de Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30265181"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30265862",
+    "cibleNom": "Institut Pythéas Observatoire des Sciences de l’Univers",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30265862"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30267033",
+    "cibleNom": "I2M",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30267033"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30274355",
+    "cibleNom": "Institut de recherche sur l'architecture antique",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30274355"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q30295259",
+    "cibleNom": "Institut des Sciences Moléculaires de Marseille",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30295259"
+  },
+  {
+    "source": "Q2302586",
+    "cible": "Q111311088",
+    "cibleNom": "Centre méditerranéen de sociologie, de science politique et d’histoire",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2302586",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q111311088"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q1032540",
+    "cibleNom": "Canal+",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1032540"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2450848",
+    "cibleNom": "StudioCanal",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2450848"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2596455",
+    "cibleNom": "Canal+ Thématiques",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2596455"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q2935852",
+    "cibleNom": "Canal+ International",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2935852"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q16678046",
+    "cibleNom": "Studio Bagel",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q16678046"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q28493748",
+    "cibleNom": "Canal+ Brand Solutions",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q28493748"
+  },
+  {
+    "source": "Q2663746",
+    "cible": "Q55391931",
+    "cibleNom": "Viaplay Group",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q2663746",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q55391931"
+  },
+  {
+    "source": "Q3006236",
+    "cible": "Q3078567",
+    "cibleNom": "Fortuneo",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3006236",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3078567"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q20746349",
+    "cibleNom": "Viking Direct",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q20746349"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q132114916",
+    "cibleNom": "Mondoffice France",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q132114916"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q139834524",
+    "cibleNom": "Morplan",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q139834524"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q139859592",
+    "cibleNom": "Cenpac",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q139859592"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140162104",
+    "cibleNom": "Raja Belgique",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140162104"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140169731",
+    "cibleNom": "Raja Royaume-Uni",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140169731"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140172841",
+    "cibleNom": "Raja Allemagne",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140172841"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140184472",
+    "cibleNom": "Raja Italie",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140184472"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140185063",
+    "cibleNom": "Raja Espagne",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140185063"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140231570",
+    "cibleNom": "Mondoffice Espagne",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140231570"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140288103",
+    "cibleNom": "Raja Hongrie",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140288103"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140332194",
+    "cibleNom": "RAJA Suède",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140332194"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140332248",
+    "cibleNom": "RAJA Norvège",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140332248"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140353966",
+    "cibleNom": "Mondoffice Italie",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140353966"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140362890",
+    "cibleNom": "Viking",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140362890"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140593590",
+    "cibleNom": "Raja Danemark",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140593590"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140593698",
+    "cibleNom": "Rajapack Pologne",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140593698"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q140884391",
+    "cibleNom": "Q140884391",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q140884391"
+  },
+  {
+    "source": "Q3417934",
+    "cible": "Q141711673",
+    "cibleNom": "Raja Pays-Bas",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3417934",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q141711673"
+  },
+  {
+    "source": "Q3551621",
+    "cible": "Q3402591",
+    "cibleNom": "Presses universitaires du Septentrion",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q3551621",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3402591"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q2845219",
+    "cibleNom": "Analyse et traitement informatique de la langue française",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2845219"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q2945401",
+    "cibleNom": "CRAN",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2945401"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q3117751",
+    "cibleNom": "Groupe de recherche en électrotechnique et électronique de Nancy",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3117751"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q3214499",
+    "cibleNom": "Laboratoire lorrain de recherche en informatique et ses applications",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3214499"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q16507426",
+    "cibleNom": "centre de recherches pétrographiques et géochimiques",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q16507426"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q24731172",
+    "cibleNom": "Laboratoire Matériaux, Optique, Photonique et Systèmes",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q24731172"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30261346",
+    "cibleNom": "Institut Jean-Lamour",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261346"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30261377",
+    "cibleNom": "Institut Élie-Cartan de Lorraine",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261377"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30261564",
+    "cibleNom": "Bureau d'économie théorique et appliquée",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261564"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30261585",
+    "cibleNom": "Laboratoire de Chimie Physique et Microbiologie pour les Matériaux et l'Environnement",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261585"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30261598",
+    "cibleNom": "Laboratoire Énergies & Mécanique Théorique et Appliquée",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30261598"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262136",
+    "cibleNom": "LRGP",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262136"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262145",
+    "cibleNom": "Maison des Sciences sociales et des Humanités Lorraine",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262145"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262190",
+    "cibleNom": "Laboratoire Interdisciplinaire des Environnements Continentaux",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262190"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262205",
+    "cibleNom": "Centre d'Investigation clinique plurithématique Pierre Drouin",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262205"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262278",
+    "cibleNom": "Ingénierie Moléculaire, Cellulaire et Physiopathologie",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262278"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262304",
+    "cibleNom": "Laboratoire de Cristallographie, Résonance Magnétique et Modélisations",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262304"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262486",
+    "cibleNom": "Écologie et Écophysiologie Forestières",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262486"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30262491",
+    "cibleNom": "Laboratoire Sols et Environnement",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30262491"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30267170",
+    "cibleNom": "Labex ARBRE",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30267170"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30274347",
+    "cibleNom": "Diplomatique",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30274347"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q30274354",
+    "cibleNom": "Institut de linguistique française",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30274354"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q36875379",
+    "cibleNom": "Zone Atelier Moselle",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q36875379"
+  },
+  {
+    "source": "Q4173330",
+    "cible": "Q111415006",
+    "cibleNom": "Laboratoire Lorrain de Chimie Moléculaire",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q4173330",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q111415006"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q309867",
+    "cibleNom": "Arianespace",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q309867"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q2990202",
+    "cibleNom": "Compagnie industrielle des lasers",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2990202"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q3060593",
+    "cibleNom": "Eurockot",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3060593"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q3488772",
+    "cibleNom": "Sodern",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3488772"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q48774715",
+    "cibleNom": "Orbital Propulsion Centre",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q48774715"
+  },
+  {
+    "source": "Q19951610",
+    "cible": "Q110680517",
+    "cibleNom": "MaiaSpace",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q19951610",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q110680517"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q28494051",
+    "cibleNom": "Astrophysique, interprétation, modélisation",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q28494051"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q30263348",
+    "cibleNom": "Institut Necker Enfants Malades",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q30263348"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q109042505",
+    "cibleNom": "Laboratoire de physique des deux infinis Irène-Joliot-Curie",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q109042505"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q109583955",
+    "cibleNom": "Centre Borelli",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q109583955"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q109587149",
+    "cibleNom": "Cohortes épidémiologiques en population",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q109587149"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q109621117",
+    "cibleNom": "Médicaments et technologies pour la santé",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q109621117"
+  },
+  {
+    "source": "Q55849612",
+    "cible": "Q109621801",
+    "cibleNom": "Stabilité génétique, cellules souches et radiations",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q55849612",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q109621801"
+  },
+  {
+    "source": "Q126620187",
+    "cible": "Q134639158",
+    "cibleNom": "Comafranc",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q126620187",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134639158"
+  },
+  {
+    "source": "Q126620187",
+    "cible": "Q134639424",
+    "cibleNom": "Compagnie Orleanaise de Matériel Électrique et Thermique Comet",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q126620187",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134639424"
+  },
+  {
+    "source": "Q126620187",
+    "cible": "Q134639689",
+    "cibleNom": "Comtat & Allardet-Servent",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q126620187",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134639689"
+  },
+  {
+    "source": "Q126620187",
+    "cible": "Q134646801",
+    "cibleNom": "Établissements Guiraud",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q126620187",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134646801"
+  },
+  {
+    "source": "Q126620187",
+    "cible": "Q134646931",
+    "cibleNom": "Établissements Maillard",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q126620187",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134646931"
+  },
+  {
+    "source": "Q126620187",
+    "cible": "Q134677284",
+    "cibleNom": "SAS Siehr",
+    "type": "filiale",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q126620187",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q134677284"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q166953",
+    "cibleNom": "RedLynx",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q166953"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q172323",
+    "cibleNom": "Ubisoft Bucarest",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q172323"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q500799",
+    "cibleNom": "Ubisoft Toronto",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q500799"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q514059",
+    "cibleNom": "Nadeo",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q514059"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q569343",
+    "cibleNom": "Blue Byte Mainz",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q569343"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q610824",
+    "cibleNom": "Ubisoft Kyiv",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q610824"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q769354",
+    "cibleNom": "Red Storm Entertainment",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q769354"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q846884",
+    "cibleNom": "Ubisoft Shanghai",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q846884"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q903621",
+    "cibleNom": "Ubisoft Montréal",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q903621"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q945060",
+    "cibleNom": "Ubisoft Reflections",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q945060"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q1041320",
+    "cibleNom": "Ubisoft Paris",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1041320"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q2083518",
+    "cibleNom": "Q2083518",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2083518"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q2807996",
+    "cibleNom": "Ubisoft Milan",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2807996"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q3040938",
+    "cibleNom": "Ubisoft Sao Paulo",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3040938"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q3066925",
+    "cibleNom": "Q3066925",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3066925"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q3087263",
+    "cibleNom": "FreeStyleGames",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3087263"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q3143654",
+    "cibleNom": "Hybride Technologies",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3143654"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q3547645",
+    "cibleNom": "Ubisoft Annecy",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3547645"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q3547646",
+    "cibleNom": "Ubisoft Sofia",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3547646"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q4052309",
+    "cibleNom": "Ubisoft Casablanca",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q4052309"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q4052312",
+    "cibleNom": "Ubisoft Singapour",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q4052312"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q4052313",
+    "cibleNom": "Q4052313",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q4052313"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q6674337",
+    "cibleNom": "Q6674337",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q6674337"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q7269628",
+    "cibleNom": "Quazal",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7269628"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q7898372",
+    "cibleNom": "Q7898372",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7898372"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q15070370",
+    "cibleNom": "Ivory Tower",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q15070370"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q15635619",
+    "cibleNom": "Ubisoft Pune",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q15635619"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q15647504",
+    "cibleNom": "Ubisoft Film & Television",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q15647504"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q51540919",
+    "cibleNom": "Q51540919",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q51540919"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q93671170",
+    "cibleNom": "1492 Studio",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q93671170"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q93671484",
+    "cibleNom": "Blue Mammoth Games",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q93671484"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q93671545",
+    "cibleNom": "Green Panda Games",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q93671545"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q107257663",
+    "cibleNom": "Ubisoft Blue Byte",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q107257663"
+  },
+  {
+    "source": "Q188273",
+    "cible": "Q113946210",
+    "cibleNom": "Ubisoft Odesa",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q188273",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q113946210"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q691162",
+    "cibleNom": "Mövenpick Hotels & Resorts",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q691162"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q920166",
+    "cibleNom": "Ibis",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q920166"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q1393345",
+    "cibleNom": "Fairmont Hotels and Resorts",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1393345"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q1630895",
+    "cibleNom": "Hotel F1",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1630895"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q1700291",
+    "cibleNom": "FRHI Hotels & Resorts",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1700291"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q1709809",
+    "cibleNom": "Mercure",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1709809"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q1810868",
+    "cibleNom": "Lido",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q1810868"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q2376935",
+    "cibleNom": "Tour Sequana",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2376935"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q2823880",
+    "cibleNom": "Adagio",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q2823880"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q3087291",
+    "cibleNom": "Free Time",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3087291"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q3147425",
+    "cibleNom": "Ibis Styles",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q3147425"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q6075716",
+    "cibleNom": "Rixos Hotels",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q6075716"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q7093629",
+    "cibleNom": "Onefinestay",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7093629"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q7553760",
+    "cibleNom": "Sofitel Alger Hamma Garden",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7553760"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q7553769",
+    "cibleNom": "Pullman Bangkok Hotel G",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7553769"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q7829836",
+    "cibleNom": "Towers of Chevron Renaissance",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q7829836"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q12716714",
+    "cibleNom": "Mama Shelter",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q12716714"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q16707754",
+    "cibleNom": "Norfolk Hotel",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q16707754"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q18086674",
+    "cibleNom": "Potel et Chabot",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q18086674"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q21188208",
+    "cibleNom": "Fairmont Sonoma Mission Inn & Spa",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q21188208"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q22976283",
+    "cibleNom": "hôtel de la Cité",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q22976283"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q24039229",
+    "cibleNom": "The Hoxton",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q24039229"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q28404263",
+    "cibleNom": "40 Marsh Wall",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q28404263"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q47503819",
+    "cibleNom": "25hours Hotels",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q47503819"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q52983914",
+    "cibleNom": "hôtel Ibis Erevan",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q52983914"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q84600897",
+    "cibleNom": "JO&JOE",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q84600897"
+  },
+  {
+    "source": "Q212599",
+    "cible": "Q85847658",
+    "cibleNom": "Thalassa Sea & Spa",
+    "type": "propriétaire",
+    "confiance": 1,
+    "interne": false,
+    "sourceWikidata": "http://www.wikidata.org/entity/Q212599",
+    "cibleWikidata": "http://www.wikidata.org/entity/Q85847658"
+  }
+]

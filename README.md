@@ -1,0 +1,62 @@
+# ◈ Situation Room France
+
+**Cartographie et graphe de connaissances des filières industrielles françaises.**
+
+Deux vues, un seul jeu de données :
+
+| Vue | Usage | Habillage |
+|---|---|---|
+| **Vue analyse** (`/`) | exploration sobre : carte géographique, tableau, briefing | 100 % DSFR (Système de Design de l'État) |
+| **Situation room** (`/situation`) | démonstration / communication : HUD sombre, couches activables, graphe interactif | DSFR + habillage console custom |
+
+La vue analyse est la contribution « culture des outils publics » (propre, accessible, réutilisable
+par une administration) ; la situation room est le facteur d'attention. Les deux consomment
+exactement le même graphe.
+
+## Démarrage
+
+```bash
+npm install          # copie aussi les assets DSFR dans public/dsfr (postinstall)
+npm run data:fetch   # extrait le jeu de données d'amorçage depuis Wikidata (SPARQL)
+npm run dev          # http://localhost:3000
+```
+
+Checks : `npm run typecheck` && `npm run build`.
+
+## D'où viennent les données ?
+
+Le squelette est alimenté par une **extraction réelle de Wikidata** (script
+[`scripts/fetch-wikidata.mjs`](scripts/fetch-wikidata.mjs)) : entreprises industrielles françaises
+de plus de 5 000 salariés, avec secteur, effectif, chiffre d'affaires, coordonnées de siège
+et relations filiales / propriétaires (propriétés `P1128`, `P2139`, `P625`, `P355`, `P127`).
+Voir [docs/DATA.md](docs/DATA.md) pour les sources et le cadre légal.
+
+## Architecture (cible)
+
+```
+Wikidata (SPARQL) ─┐
+Sirene / INPI ─────┼─→ pipeline d'ingestion (Python) ─→ Postgres (Neon) + pgvector
+Sites web (scraping)│                                   │
+BODACC / presse ───┘         extraction LLM (relations fournisseurs/technologies)
+                                     │
+                              Neo4j (projection graphe)
+                                     │
+                     API sous-graphes JSON (Next.js route handlers)
+                                     │
+                 ┌───────────────────┴───────────────────┐
+          Vue analyse (DSFR)                      Situation room (HUD)
+```
+
+Détails : [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) ·
+feuille de route : [docs/ROADMAP.md](docs/ROADMAP.md)
+
+## Avertissement bloc-marque
+
+Le header utilise la structure DSFR mais ce service **n'est pas un site officiel de l'État**.
+L'usage du bloc-marque « République Française » est réglementé : à réserver au cas où le projet
+serait hébergé ou endossé par une administration.
+
+## Licence
+
+Code : MIT (voir [LICENSE](LICENSE)).
+Données extraites : Wikidata (CC0), à citer selon la politique Wikimedia.

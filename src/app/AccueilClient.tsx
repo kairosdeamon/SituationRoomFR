@@ -1,0 +1,106 @@
+"use client";
+
+import { useMemo, useState } from "react";
+import dynamic from "next/dynamic";
+import { Button } from "@codegouvfr/react-dsfr/Button";
+import { Badge } from "@codegouvfr/react-dsfr/Badge";
+import { CallOut } from "@codegouvfr/react-dsfr/CallOut";
+import { Table } from "@codegouvfr/react-dsfr/Table";
+import { AppHeader, AppFooter } from "@/components/AppChrome";
+import LayerPanel from "@/components/LayerPanel";
+import { genererBriefing } from "@/components/Briefing";
+import { formatCA, formatEffectif, type GraphData } from "@/lib/types";
+
+const MapView = dynamic(() => import("@/components/MapView"), {
+  ssr: false,
+  loading: () => <div className="sr-carte-conteneur" style={{ display: "grid", placeItems: "center" }}>Chargement de la carte…</div>
+});
+
+export default function AccueilClient({ data }: { data: GraphData }) {
+  const [actives, setActives] = useState<Set<string>>(
+    () => new Set(data.filieres.filter((f) => f.id !== "autre").map((f) => f.id))
+  );
+
+  const toggle = (id: string) =>
+    setActives((prev) => {
+      const next = new Set(prev);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next;
+    });
+
+  const visibles = useMemo(
+    () => data.entreprises.filter((e) => actives.has(e.filiere)),
+    [data.entreprises, actives]
+  );
+
+  const lignes = useMemo(
+    () =>
+      [...visibles]
+        .sort((a, b) => (b.employes ?? 0) - (a.employes ?? 0))
+        .slice(0, 15)
+        .map((e) => [
+          e.nom,
+          e.secteur,
+          formatEffectif(e.employes),
+          formatCA(e.chiffreAffaires),
+          <a key={e.id} href={e.wikidata} target="_blank" rel="noreferrer">
+            {e.id}
+          </a>
+        ]),
+    [visibles]
+  );
+
+  const headers = ["Entreprise", "Secteur (Wikidata)", "Effectif", "Chiffre d'affaires", "ID"];
+
+  return (
+    <>
+      <AppHeader />
+      <main role="main" id="main" style={{ maxWidth: 1200, margin: "0 auto", padding: "0 1rem 3rem" }}>
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: "1rem", marginTop: "1.5rem" }}>
+          <h1 style={{ marginBottom: 0 }}>Vue analyse</h1>
+          <Button linkProps={{ href: "/situation" }} iconId="fr-icon-eye-line">
+            Ouvrir la situation room
+          </Button>
+        </div>
+
+        <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap", margin: "1rem 0" }}>
+          <Badge severity="info" noIcon>{data.entreprises.length} entreprises</Badge>
+          <Badge severity="info" noIcon>{data.relations.length} relations</Badge>
+          <Badge severity="info" noIcon>{data.filieres.length - 1} filières</Badge>
+          <Badge noIcon>Source : extraction Wikidata {new Date().getFullYear()}</Badge>
+        </div>
+
+        <CallOut
+          iconId="fr-icon-information-line"
+          title="Jeu de données d'amorçage"
+        >
+          Les entités et relations affichées proviennent d'un extrait SPARQL de Wikidata
+          (effectifs, chiffres d'affaires, coordonnées de siège, filiales). Les données sont
+          régénérées via <code>npm run data:fetch</code>. Le pipeline complet (Sirene, INPI,
+          extraction LLM fournisseurs/technologies) est décrit dans la roadmap.
+        </CallOut>
+
+        <div style={{ display: "grid", gridTemplateColumns: "minmax(0, 1fr) 280px", gap: "1.5rem", alignItems: "start" }}>
+          <MapView entreprises={data.entreprises} filieres={data.filieres} filieresActives={actives} />
+          <aside>
+            <LayerPanel filieres={data.filieres} entreprises={data.entreprises} actives={actives} onToggle={toggle} />
+          </aside>
+        </div>
+
+        <section style={{ marginTop: "2rem" }}>
+          <h2>Principaux employeurs de la sélection</h2>
+          <Table headers={headers} data={lignes} fixed={false} />
+        </section>
+
+        <section style={{ marginTop: "2rem" }}>
+          <h2>Briefing</h2>
+          <CallOut iconId="fr-icon-flashlight-line" title="Synthèse automatique du jeu courant">
+            <span style={{ whiteSpace: "pre-line" }}>{genererBriefing(visibles, data.relations.length)}</span>
+          </CallOut>
+        </section>
+      </main>
+      <AppFooter />
+    </>
+  );
+}

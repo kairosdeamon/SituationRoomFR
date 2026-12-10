@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# generated DSFR assets (copied from @codegouvfr/react-dsfr at install time)
+public/dsfr/
+
+# misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env
+.env.*
+!.env.example
+.vercel
+*.tsbuildinfo

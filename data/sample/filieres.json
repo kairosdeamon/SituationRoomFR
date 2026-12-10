@@ -1,0 +1,47 @@
+[
+  {
+    "id": "aeronautique",
+    "nom": "Aéronautique & spatial",
+    "couleur": "#000091"
+  },
+  {
+    "id": "automobile",
+    "nom": "Automobile & mobilité",
+    "couleur": "#E1000F"
+  },
+  {
+    "id": "energie",
+    "nom": "Énergie & nucléaire",
+    "couleur": "#FFCA00"
+  },
+  {
+    "id": "defense",
+    "nom": "Défense & sécurité",
+    "couleur": "#18753C"
+  },
+  {
+    "id": "chimie",
+    "nom": "Chimie & matériaux",
+    "couleur": "#6E445A"
+  },
+  {
+    "id": "metallurgie",
+    "nom": "Métallurgie & acier",
+    "couleur": "#3A3A3A"
+  },
+  {
+    "id": "ferroviaire",
+    "nom": "Ferroviaire",
+    "couleur": "#0063CB"
+  },
+  {
+    "id": "agro",
+    "nom": "Agroalimentaire",
+    "couleur": "#C8AA39"
+  },
+  {
+    "id": "autre",
+    "nom": "Autre industrie",
+    "couleur": "#666666"
+  }
+]
