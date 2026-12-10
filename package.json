@@ -4,7 +4,6 @@
   "private": true,
   "description": "Situation Room FR — cartographie et graphe des filières industrielles françaises, charte DSFR",
   "scripts": {
-    "postinstall": "react-dsfr copy-static-assets",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",

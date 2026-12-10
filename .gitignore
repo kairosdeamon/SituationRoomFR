@@ -5,9 +5,6 @@ node_modules/
 .next/
 out/
 
-# generated DSFR assets (copied from @codegouvfr/react-dsfr at install time)
-public/dsfr/
-
 # misc
 .DS_Store
 *.pem

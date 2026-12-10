@@ -16,7 +16,7 @@ exactement le même graphe.
 ## Démarrage
 
 ```bash
-npm install          # copie aussi les assets DSFR dans public/dsfr (postinstall)
+npm install          # les assets DSFR sont bundlés via react-dsfr (aucune copie manuelle)
 npm run data:fetch   # extrait le jeu de données d'amorçage depuis Wikidata (SPARQL)
 npm run dev          # http://localhost:3000
 ```
