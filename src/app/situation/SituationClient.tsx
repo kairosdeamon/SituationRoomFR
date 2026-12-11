@@ -56,11 +56,11 @@ export default function SituationClient({ data }: { data: GraphData }) {
       <div className="situation-room">
         <aside className="situation-room__panel">
           <span className="situation-room__badge">◈ Situation room</span>
-          <p style={{ marginTop: "0.5rem" }}>
+          <div style={{ marginTop: "0.5rem" }}>
             <Badge noIcon severity="new">
               Mode démonstration
             </Badge>
-          </p>
+          </div>
           <LayerPanel
             modeSombre
             filieres={data.filieres}

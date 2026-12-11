@@ -62,3 +62,13 @@ poser ? »
   ```json
   [{ "id": "Q…", "siren": "380129866", "motif": "France Télécom = Orange SA" }]
   ```
+
+### Itération 3 du rapprochement (retours sur données réelles)
+
+Premier passage réel : 55/95 (57,9 %) avec des faux positifs (« Groupe PSA » ↔ entreprise agricole via le sigle ; « Airbus Group » en NAF 94.20Z) et des homonymes résolus à tort ou non résolus (Vinci, AXA, Renault, Accor…).
+
+- **Le sigle n'est plus un nom** ; « SCI » n'est plus une forme juridique ignorée ; les NAF d'association, de location immobilière ou de SCI (94, 96–99, 68) sont écartés pour une entreprise de plus de 1 000 salariés.
+- **Échelle de départage des homonymes**, appliquée dans l'ordre, chaque indice ne comptant que s'il réduit la liste sans la vider : nom strict (« Cegid » ≠ « Cegid Group »), siège ≤ 25 km, catégorie GE/ETI, NAF de holding (70.10Z, 64.20Z). Un candidat unique obtenu ainsi a la confiance 0,8 à 0,9 et l'alerte `homonymes-arbitres`. Sans conclusion : `ambigu`.
+- **Une PME au siège lointain n'est jamais un match** (statut `probable`), même au nom identique.
+- Alertes : `effectif-sirene-faible` ignoré pour les GE/ETI et les holdings (un holding déclare peu de salariés).
+- `validations-manuelles.json` accepte `nom` (nom Wikidata exact) en plus de `id` ; le journal liste chaque validation avec le nom Sirene retrouvé (`validations`) pour contrôle visuel. Les propositions livrées sont **à vérifier** avant commit.

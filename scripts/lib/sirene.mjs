@@ -3,8 +3,9 @@
  * Fonctions pures + petit client HTTP, testables hors réseau (cf. sirene.test.mjs).
  *
  * Principe : ne jamais inventer un match. Un candidat n'est retenu que si son nom
- * normalisé est identique à celui de l'entreprise Wikidata ; la proximité du siège
- * sert à départager ou à graduer la confiance. Tout le reste part au journal.
+ * correspond à celui de l'entreprise Wikidata ET qu'aucun indice ne le contredit
+ * (NAF d'association/SCI, PME lointaine pour un grand groupe…). Les homonymes sont
+ * départagés par une échelle d'indices explicites ; sinon le cas va au journal.
  */
 
 export const API_PAR_DEFAUT = "https://recherche-entreprises.api.gouv.fr";
@@ -19,10 +20,18 @@ export const TRANCHES_EFFECTIF = {
   "53": "10 000 et plus"
 };
 
+/** NAF des sièges sociaux / holdings : c'est la forme juridique « tête de groupe ». */
+export const NAF_HOLDING = new Set(["70.10Z", "64.20Z"]);
+
+/** NAF incompatibles avec un grand groupe industriel (associations, SCI, location immobilière…). */
+const PREFIXES_NAF_IMPROBABLES = ["94", "96", "97", "98", "99", "68"];
+
 const MOTS_VIDES = new Set([
-  "sa", "sas", "sasu", "se", "sarl", "eurl", "snc", "sca", "sci", "scop", "gie", "nv", "plc",
+  "sa", "sas", "sasu", "se", "sarl", "eurl", "snc", "sca", "scop", "gie", "nv", "plc",
   "groupe", "group", "anonyme", "de", "du", "des", "la", "le", "les", "et", "d", "l"
 ]);
+
+const MOTS_INITIAUX = new Set(["societe", "ste", "compagnie", "automobiles", "groupe"]);
 
 /** minuscules, sans accents ni ponctuation, sans formes juridiques courantes. */
 export function normaliser(nom) {
@@ -39,6 +48,25 @@ export function normaliser(nom) {
     .join(" ");
 }
 
+/** Comme normaliser, mais SANS retirer les formes juridiques (« cegid » ≠ « cegid group »). */
+export function normaliserStrict(nom) {
+  if (!nom) return "";
+  return String(nom)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/\./g, "")
+    .replace(/&/g, " et ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+/** « societe air france » → « air france » (jamais réduit à rien). */
+function sansMotInitial(nom) {
+  const t = nom.split(" ");
+  return t.length > 1 && MOTS_INITIAUX.has(t[0]) ? t.slice(1).join(" ") : nom;
+}
+
 export function distanceKm(lat1, lon1, lat2, lon2) {
   if ([lat1, lon1, lat2, lon2].some((v) => v === null || v === undefined || Number.isNaN(Number(v)))) return null;
   const R = 6371;
@@ -49,19 +77,13 @@ export function distanceKm(lat1, lon1, lat2, lon2) {
   return 2 * R * Math.asin(Math.sqrt(a));
 }
 
-const MOTS_INITIAUX = new Set(["societe", "ste", "compagnie", "automobiles", "groupe"]);
-
-/** « societe air france » → « air france » (jamais réduit à rien). */
-function sansMotInitial(nom) {
-  const t = nom.split(" ");
-  return t.length > 1 && MOTS_INITIAUX.has(t[0]) ? t.slice(1).join(" ") : nom;
-}
-
-/** Noms sous lesquels un candidat Sirene peut légitimement être reconnu (normalisés). */
+/**
+ * Noms sous lesquels un candidat Sirene peut légitimement être reconnu (normalisés).
+ * Le SIGLE n'en fait PAS partie : il produisait « Groupe PSA » ↔ une entreprise agricole.
+ */
 export function nomsCandidat(c) {
-  const bruts = [c.nom_complet, c.nom_raison_sociale, c.sigle];
   const variantes = new Set();
-  for (const b of bruts) {
+  for (const b of [c.nom_complet, c.nom_raison_sociale]) {
     if (!b) continue;
     for (const v of [normaliser(b), normaliser(String(b).replace(/\(.*?\)/g, ""))]) { // « NOM (SIGLE) » → « NOM »
       variantes.add(v);
@@ -72,13 +94,32 @@ export function nomsCandidat(c) {
   return [...variantes];
 }
 
-function resume(c, distance) {
+export function nomsStrictsCandidat(c) {
+  const out = new Set();
+  for (const b of [c.nom_complet, c.nom_raison_sociale]) {
+    if (!b) continue;
+    out.add(normaliserStrict(b));
+    out.add(normaliserStrict(String(b).replace(/\(.*?\)/g, "")));
+  }
+  out.delete("");
+  return [...out];
+}
+
+/** Un candidat dont le NAF est celui d'une association/SCI/location n'est pas un groupe industriel. */
+export function nafImprobable(c, entreprise) {
+  if ((entreprise.employes ?? 0) < 1000) return false;
+  const naf = c.activite_principale ?? "";
+  return PREFIXES_NAF_IMPROBABLES.some((p) => naf.startsWith(p));
+}
+
+function resume(e) {
+  const c = e.c;
   return {
     siren: c.siren,
     nom: c.nom_complet,
     naf: c.activite_principale ?? null,
     commune: c.siege?.libelle_commune ?? null,
-    distanceKm: distance === null ? null : Math.round(distance),
+    distanceKm: e.d === null ? null : Math.round(e.d),
     categorie: c.categorie_entreprise ?? null,
     tranche: c.tranche_effectif_salarie ?? null,
     natureJuridique: c.nature_juridique ?? null,
@@ -86,46 +127,86 @@ function resume(c, distance) {
   };
 }
 
+const ETAPES = [
+  { nom: "strict", garde: (e) => e.strict, confiance: 0.9 },
+  { nom: "siege-proche", garde: (e) => e.proche, confiance: 0.9 },
+  { nom: "ge-eti", garde: (e) => e.grande, confiance: 0.8 },
+  { nom: "holding", garde: (e) => e.holding, confiance: 0.8 }
+];
+
 /**
  * Évalue les candidats Sirene pour une entreprise Wikidata.
- * @returns {{ statut: "match"|"probable"|"ambigu"|"aucun", candidat?: object, methode?: string, confiance?: number, motif?: string, candidats: object[] }}
+ * @returns {{ statut: "match"|"probable"|"ambigu"|"aucun", candidat?: object, methode?: string, confiance?: number,
+ *             siege?: "proche"|"distant"|"inconnu", arbitrage?: string[], motif?: string, candidats: object[] }}
  */
 export function evaluerCandidats(entreprise, candidats) {
   const cible = normaliser(entreprise.nom);
-  const evalues = (candidats ?? []).map((c) => {
-    const d = distanceKm(entreprise.latitude, entreprise.longitude, c.siege?.latitude, c.siege?.longitude);
-    const noms = nomsCandidat(c);
-    const exact = cible !== "" && noms.includes(cible);
-    const contient = !exact && cible !== "" && noms.some((n) => n.includes(cible) || (n.length >= 4 && cible.includes(n)));
-    const proche = d !== null && d <= SEUIL_PROXIMITE_KM;
-    return { c, d, exact, contient, proche };
-  });
-  const apercu = evalues.slice(0, 3).map((e) => resume(e.c, e.d));
-
+  const cibleStricte = normaliserStrict(entreprise.nom);
+  const evalues = (candidats ?? [])
+    .filter((c) => !nafImprobable(c, entreprise))
+    .map((c) => {
+      const d = distanceKm(entreprise.latitude, entreprise.longitude, c.siege?.latitude, c.siege?.longitude);
+      const noms = nomsCandidat(c);
+      const strict = cibleStricte !== "" && nomsStrictsCandidat(c).includes(cibleStricte);
+      const exact = strict || (cible !== "" && noms.includes(cible));
+      const contient = !exact && cible !== "" && noms.some((n) => n.includes(cible) || (n.length >= 4 && cible.includes(n)));
+      return {
+        c, d, strict, exact, contient,
+        proche: d !== null && d <= SEUIL_PROXIMITE_KM,
+        grande: ["GE", "ETI"].includes(c.categorie_entreprise),
+        holding: NAF_HOLDING.has(c.activite_principale)
+      };
+    });
+  const apercu = evalues.slice(0, 3).map(resume);
   const exacts = evalues.filter((e) => e.exact);
-  if (exacts.length === 1) {
-    const e = exacts[0];
-    return e.proche
-      ? { statut: "match", candidat: e.c, methode: "nom-exact+siege-proche", confiance: 1, candidats: apercu }
-      : {
-          statut: "match", candidat: e.c, confiance: 0.8, candidats: apercu,
-          methode: e.d === null ? "nom-exact+siege-inconnu" : "nom-exact+siege-distant"
-        };
-  }
-  if (exacts.length > 1) {
-    const proches = exacts.filter((e) => e.proche);
-    if (proches.length === 1) {
-      return { statut: "match", candidat: proches[0].c, methode: "nom-exact+siege-proche", confiance: 1, candidats: apercu };
-    }
-    const detail = [...exacts].sort((a, b) => (a.d ?? 1e9) - (b.d ?? 1e9)).slice(0, 10).map((e) => resume(e.c, e.d));
-    return { statut: "ambigu", motif: `${exacts.length} unités légales au nom identique`, candidats: detail };
+
+  if (exacts.length === 0) {
+    const probables = evalues.filter((e) => e.contient && e.proche);
+    return probables.length
+      ? { statut: "probable", motif: "nom partiel + siège proche : à valider manuellement", candidats: apercu }
+      : { statut: "aucun", motif: evalues.length ? "aucun nom identique" : "aucun résultat", candidats: apercu };
   }
 
-  const probables = evalues.filter((e) => e.contient && e.proche);
-  if (probables.length >= 1) {
-    return { statut: "probable", motif: "nom partiel + siège proche : à valider manuellement", candidats: apercu };
+  // Départage des homonymes par une échelle d'indices explicites.
+  let restants = exacts;
+  const appliquees = [];
+  let confiance = 1;
+  if (exacts.length > 1) {
+    for (const etape of ETAPES) {
+      const sous = restants.filter(etape.garde);
+      if (sous.length >= 1 && sous.length < restants.length) {
+        restants = sous;
+        appliquees.push(etape.nom);
+        confiance = Math.min(confiance, etape.confiance);
+        if (restants.length === 1) break;
+      }
+    }
+    if (restants.length > 1) {
+      const detail = [...restants].sort((a, b) => (a.d ?? 1e9) - (b.d ?? 1e9)).slice(0, 10).map(resume);
+      return { statut: "ambigu", motif: `${exacts.length} homonymes, ${restants.length} après départage`, candidats: detail };
+    }
   }
-  return { statut: "aucun", motif: evalues.length ? "aucun nom identique" : "aucun résultat", candidats: apercu };
+
+  const e = restants[0];
+  const siege = e.proche ? "proche" : e.d === null ? "inconnu" : "distant";
+  // Une PME sans indice de grande taille, ou un siège lointain non confirmé, n'est pas un match.
+  const plausible = e.grande || e.holding;
+  if (siege === "distant" && !plausible) {
+    return { statut: "probable", motif: `nom identique mais siège à ${Math.round(e.d)} km et pas de signe de grande entreprise`, candidats: [resume(e)] };
+  }
+  if (siege === "inconnu" && !plausible && appliquees.length === 0 && exacts.length === 1 && !e.strict) {
+    return { statut: "probable", motif: "nom identique à une mention près, sans coordonnées ni signe de grande entreprise", candidats: [resume(e)] };
+  }
+  if (appliquees.length > 0 && siege === "distant") {
+    return { statut: "ambigu", motif: "départagé, mais le siège retenu est loin de celui de Wikidata", candidats: [resume(e)] };
+  }
+  if (siege !== "proche") confiance = Math.min(confiance, 0.8);
+  const methode = ["nom-exact", ...appliquees, ...(appliquees.includes("siege-proche") ? [] : [`siege-${siege}`])].join("+");
+  return {
+    statut: "match", candidat: e.c, methode, confiance, siege,
+    arbitrage: appliquees.filter((n) => n === "ge-eti" || n === "holding"),
+    candidats: apercu
+  };
 }
 
 /** Enregistrement du référentiel pour un match accepté. */
@@ -179,19 +260,20 @@ export async function rechercherParSiren(siren, options = {}) {
 
 const RANG = { match: 3, ambigu: 2, probable: 1, aucun: 0 };
 
-/** Garde le meilleur verdict ; en cas d'égalité, le premier. Les candidats du perdant ne sont pas perdus pour le journal. */
+/** Garde le meilleur verdict ; en cas d'égalité, le premier. */
 export function meilleurVerdict(a, b) {
-  if ((RANG[b.statut] ?? 0) > (RANG[a.statut] ?? 0)) return b;
-  return a;
+  return (RANG[b.statut] ?? 0) > (RANG[a.statut] ?? 0) ? b : a;
 }
 
 /** Alertes de plausibilité sur un match accepté : à relire, pas à rejeter. */
 export function alertes(entreprise, evaluation) {
   const c = evaluation.candidat;
   const a = [];
-  if (evaluation.methode?.includes("siege-distant")) a.push("siege-distant");
-  if (evaluation.methode?.includes("siege-inconnu")) a.push("siege-inconnu");
+  if (evaluation.siege === "distant") a.push("siege-distant");
+  if (evaluation.siege === "inconnu") a.push("siege-inconnu");
+  if (evaluation.arbitrage?.length) a.push("homonymes-arbitres");
   const tranche = c.tranche_effectif_salarie;
-  if ((entreprise.employes ?? 0) >= 5000 && tranche && tranche < "41") a.push("effectif-sirene-faible");
+  const grand = ["GE", "ETI"].includes(c.categorie_entreprise) || NAF_HOLDING.has(c.activite_principale);
+  if ((entreprise.employes ?? 0) >= 5000 && tranche && tranche < "41" && !grand) a.push("effectif-sirene-faible");
   return a;
 }

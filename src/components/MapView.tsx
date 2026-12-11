@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef } from "react";
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { fondDePlan, POLICE_OSM } from "@/lib/fond-de-plan";
+import { configurerWorkerMapLibre } from "@/lib/maplibre-worker";
 import { formatSiren, urlAnnuaire, type Entreprise, type Filiere } from "@/lib/types";
 
 type Props = {
@@ -87,6 +88,7 @@ export default function MapView({ entreprises, filieres, filieresActives }: Prop
 
   useEffect(() => {
     if (!conteneur.current) return;
+    configurerWorkerMapLibre();
     const { style } = fondDePlan();
     const map = new maplibregl.Map({ container: conteneur.current, style, center: [2.6, 46.8], zoom: 5 });
     carte.current = map;

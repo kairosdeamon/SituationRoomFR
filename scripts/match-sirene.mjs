@@ -3,7 +3,7 @@
  * Jointure Wikidata ↔ Sirene par SIREN (Phase 1).
  *
  * Lit    data/sample/entreprises.json
- *        data/sample/validations-manuelles.json (optionnel) : [{ "id": "Q…", "siren": "9 chiffres", "motif": "…" }]
+ *        data/sample/validations-manuelles.json (optionnel) : [{ "id"|"nom": …, "siren": "9 chiffres", "motif": "…" }]
  * Écrit  data/sample/referentiel.json     — matchs acceptés (automatiques puis validations manuelles)
  *        data/sample/journal-match.json   — statistiques, matchs à relire, doublons, non-retenus avec candidats détaillés
  *
@@ -73,12 +73,18 @@ for (const [i, e] of entreprises.entries()) {
 }
 
 // Validations manuelles : décision humaine, prioritaire sur l'automatique.
+// Entrée : { "id": "Q…" } ou { "nom": "nom exact Wikidata" }, plus "siren" et "motif".
 const fichierValidations = join(DIR, "validations-manuelles.json");
 const validations = existsSync(fichierValidations) ? JSON.parse(readFileSync(fichierValidations, "utf-8")) : [];
+const validationsJournal = [];
 let validationsAppliquees = 0;
 for (const v of validations) {
-  const e = entreprises.find((x) => x.id === v.id);
-  if (!e) continue;
+  const candidats = entreprises.filter((x) => (v.id ? x.id === v.id : x.nom === v.nom));
+  const e = candidats[0];
+  if (!e || candidats.length > 1) {
+    console.warn(`\n⚠ validation ${v.id ?? v.nom} : ${e ? "plusieurs entreprises de ce nom, utiliser id" : "entreprise introuvable"}`);
+    continue;
+  }
   try {
     const c = await rechercherParSiren(v.siren, { base });
     if (!c) throw new Error(`SIREN ${v.siren} introuvable`);
@@ -90,8 +96,9 @@ for (const v of validations) {
     nonMatches.delete(e.id);
     parMethode["validation-manuelle"] = (parMethode["validation-manuelle"] ?? 0) + 1;
     validationsAppliquees++;
+    validationsJournal.push({ id: e.id, nom: e.nom, siren: c.siren, nomSirene: c.nom_complet, naf: c.activite_principale ?? null, motif: v.motif ?? null });
   } catch (err) {
-    console.warn(`\n⚠ validation ${v.id} : ${err.message}`);
+    console.warn(`\n⚠ validation ${v.id ?? v.nom} : ${err.message}`);
   }
   await attendre(pause);
 }
@@ -120,6 +127,6 @@ const statistiques = {
 writeFileSync(join(DIR, "referentiel.json"), JSON.stringify(referentiel, null, 2) + "\n");
 writeFileSync(
   join(DIR, "journal-match.json"),
-  JSON.stringify({ genereLe: dateISO, source: `${base}/search`, statistiques, aVerifier, doublonsSiren, nonMatches: liste }, null, 2) + "\n"
+  JSON.stringify({ genereLe: dateISO, source: `${base}/search`, statistiques, validations: validationsJournal, aVerifier, doublonsSiren, nonMatches: liste }, null, 2) + "\n"
 );
 console.log(`\n\n${referentiel.length}/${total} rapprochés (${statistiques.tauxMatch} %)`, statistiques.nonRetenus, `· à relire : ${aVerifier.length}`);
