@@ -5,7 +5,7 @@ import { execFile } from "node:child_process";
 import { mkdtempSync, readFileSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { evaluerCandidats, normaliser, rechercher } from "./sirene.mjs";
+import { alertes, evaluerCandidats, meilleurVerdict, normaliser, rechercher } from "./sirene.mjs";
 
 const airbus = { id: "Q67", nom: "Airbus", latitude: 43.6, longitude: 1.37 };
 const cand = (siren, nom, lat, lon, extra = {}) => ({
@@ -51,6 +51,32 @@ test("nom exact sans coordonnées : accepté avec confiance réduite", () => {
   assert.equal(r.confiance, 0.8);
 });
 
+test("« Société Air France » est reconnue comme « Air France »", () => {
+  const r = evaluerCandidats({ id: "Q1", nom: "Air France", latitude: 49.0, longitude: 2.55 }, [cand("420495178", "SOCIETE AIR FRANCE", 48.98, 2.57)]);
+  assert.equal(r.statut, "match");
+  assert.equal(r.candidat.siren, "420495178");
+});
+
+test("ambigu : tous les candidats exacts sont détaillés (catégorie, tranche) pour arbitrage", () => {
+  const r = evaluerCandidats(airbus, [
+    cand("1", "AIRBUS", 43.6, 1.4, { categorie_entreprise: "PME", tranche_effectif_salarie: "11" }),
+    cand("2", "AIRBUS", 43.7, 1.4, { categorie_entreprise: "GE", tranche_effectif_salarie: "53" })
+  ]);
+  assert.equal(r.statut, "ambigu");
+  assert.deepEqual(r.candidats.map((c) => [c.siren, c.categorie, c.tranche]), [["1", "PME", "11"], ["2", "GE", "53"]]);
+});
+
+test("meilleurVerdict préfère match > ambigu > probable > aucun", () => {
+  assert.equal(meilleurVerdict({ statut: "aucun" }, { statut: "ambigu" }).statut, "ambigu");
+  assert.equal(meilleurVerdict({ statut: "match" }, { statut: "ambigu" }).statut, "match");
+});
+
+test("alertes : siège distant et effectif Sirene incohérent avec Wikidata", () => {
+  const ev = { methode: "nom-exact+siege-distant", candidat: { tranche_effectif_salarie: "12" } };
+  assert.deepEqual(alertes({ employes: 9000 }, ev), ["siege-distant", "effectif-sirene-faible"]);
+  assert.deepEqual(alertes({ employes: 100 }, ev), ["siege-distant"]);
+});
+
 test("rechercher réessaie sur 429 puis réussit", async () => {
   let appels = 0;
   const srv = createServer((_req, res) => {
@@ -90,4 +116,28 @@ test("CLI de bout en bout contre une API simulée : référentiel + journal coh�
   assert.equal(journal.statistiques.matches, 1);
   assert.equal(journal.statistiques.tauxMatch, 50);
   assert.equal(journal.nonMatches[0].id, "Q2");
+});
+
+test("validation manuelle : hydratée par SIREN, prioritaire, retirée des non-matchés", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "sr-"));
+  writeFileSync(join(dir, "entreprises.json"), JSON.stringify([{ id: "Q2", nom: "France Télécom", employes: 9000, latitude: 48.8, longitude: 2.3 }]));
+  writeFileSync(join(dir, "validations-manuelles.json"), JSON.stringify([{ id: "Q2", siren: "380129866", motif: "France Télécom = Orange SA" }]));
+  const srv = createServer((req, res) => {
+    const q = new URL(req.url, "http://x").searchParams.get("q");
+    res.setHeader("content-type", "application/json");
+    res.end(JSON.stringify({ results: q === "380129866" ? [cand("380129866", "ORANGE", 48.82, 2.27)] : [] }));
+  });
+  await new Promise((r) => srv.listen(0, r));
+  await new Promise((resolve, reject) =>
+    execFile("node", ["scripts/match-sirene.mjs"], {
+      env: { ...process.env, SR_DATA_DIR: dir, SIRENE_PAUSE_MS: "0", SIRENE_API_BASE: `http://127.0.0.1:${srv.address().port}` }
+    }, (err) => (err ? reject(err) : resolve()))
+  );
+  srv.close();
+  const ref = JSON.parse(readFileSync(join(dir, "referentiel.json"), "utf-8"));
+  const journal = JSON.parse(readFileSync(join(dir, "journal-match.json"), "utf-8"));
+  assert.equal(ref[0].methode, "validation-manuelle");
+  assert.equal(ref[0].motifValidation, "France Télécom = Orange SA");
+  assert.equal(journal.nonMatches.length, 0);
+  assert.equal(journal.statistiques.validationsManuelles, 1);
 });

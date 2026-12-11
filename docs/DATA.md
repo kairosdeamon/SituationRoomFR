@@ -52,3 +52,13 @@ poser ? »
 - Un nom seulement contenu dans l'autre (« Airbus » / « Airbus Defence and Space ») est classé `probable` et **jamais retenu** : il reste dans `journal-match.json` pour validation humaine.
 - Sorties commitées et régénérables : `data/sample/referentiel.json` (SIREN, NAF, tranche d'effectif, siège, méthode, confiance, URL source) et `data/sample/journal-match.json` (statistiques + non-matchés avec candidats).
 - Décision : `NEXT_PUBLIC_IGN_KEY` sert d'interrupteur du fond IGN ; les services « essentiels » de data.geopf.fr (style `PLAN.IGN/standard.json`) ne demandent pas de clé dans l'URL.
+
+### Itération 2 du rapprochement
+
+- Recherche élargie à 25 résultats, puis seconde passe restreinte aux grandes entreprises et ETI (`categorie_entreprise=GE,ETI`) quand la première ne conclut pas : les homonymes de PME noient sinon les grands groupes. Un match obtenu ainsi a la confiance 0,9 et la méthode `…+ge-eti`.
+- Un mot initial générique (« Société », « Compagnie », « Automobiles »…) est ignoré côté Sirene : « Société Air France » ↔ « Air France ».
+- `journal-match.json` liste les matchs **à relire** (`aVerifier` : siège distant ou inconnu, effectif Sirene incohérent avec Wikidata), les SIREN attribués à plusieurs entités (`doublonsSiren`) et, pour chaque cas ambigu, tous les candidats exacts avec catégorie, tranche d'effectif, nature juridique et date de création.
+- **Validations manuelles** : `data/sample/validations-manuelles.json`, décision humaine prioritaire sur l'automatique, hydratée par SIREN auprès de l'API :
+  ```json
+  [{ "id": "Q…", "siren": "380129866", "motif": "France Télécom = Orange SA" }]
+  ```

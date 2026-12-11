@@ -49,14 +49,24 @@ export function distanceKm(lat1, lon1, lat2, lon2) {
   return 2 * R * Math.asin(Math.sqrt(a));
 }
 
+const MOTS_INITIAUX = new Set(["societe", "ste", "compagnie", "automobiles", "groupe"]);
+
+/** « societe air france » → « air france » (jamais réduit à rien). */
+function sansMotInitial(nom) {
+  const t = nom.split(" ");
+  return t.length > 1 && MOTS_INITIAUX.has(t[0]) ? t.slice(1).join(" ") : nom;
+}
+
 /** Noms sous lesquels un candidat Sirene peut légitimement être reconnu (normalisés). */
 export function nomsCandidat(c) {
   const bruts = [c.nom_complet, c.nom_raison_sociale, c.sigle];
   const variantes = new Set();
   for (const b of bruts) {
     if (!b) continue;
-    variantes.add(normaliser(b));
-    variantes.add(normaliser(String(b).replace(/\(.*?\)/g, ""))); // « NOM (SIGLE) » → « NOM »
+    for (const v of [normaliser(b), normaliser(String(b).replace(/\(.*?\)/g, ""))]) { // « NOM (SIGLE) » → « NOM »
+      variantes.add(v);
+      variantes.add(sansMotInitial(v));
+    }
   }
   variantes.delete("");
   return [...variantes];
@@ -68,7 +78,11 @@ function resume(c, distance) {
     nom: c.nom_complet,
     naf: c.activite_principale ?? null,
     commune: c.siege?.libelle_commune ?? null,
-    distanceKm: distance === null ? null : Math.round(distance)
+    distanceKm: distance === null ? null : Math.round(distance),
+    categorie: c.categorie_entreprise ?? null,
+    tranche: c.tranche_effectif_salarie ?? null,
+    natureJuridique: c.nature_juridique ?? null,
+    creation: c.date_creation ?? null
   };
 }
 
@@ -103,7 +117,8 @@ export function evaluerCandidats(entreprise, candidats) {
     if (proches.length === 1) {
       return { statut: "match", candidat: proches[0].c, methode: "nom-exact+siege-proche", confiance: 1, candidats: apercu };
     }
-    return { statut: "ambigu", motif: `${exacts.length} unités légales au nom identique`, candidats: apercu };
+    const detail = [...exacts].sort((a, b) => (a.d ?? 1e9) - (b.d ?? 1e9)).slice(0, 10).map((e) => resume(e.c, e.d));
+    return { statut: "ambigu", motif: `${exacts.length} unités légales au nom identique`, candidats: detail };
   }
 
   const probables = evalues.filter((e) => e.contient && e.proche);
@@ -142,8 +157,8 @@ export function versReferentiel(entreprise, evaluation, dateISO) {
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /** Recherche textuelle (unités légales actives). Réessais sur 429/5xx avec backoff. */
-export async function rechercher(nom, { base = API_PAR_DEFAUT, reessais = 3, pause = 3000 } = {}) {
-  const url = `${base}/search?${new URLSearchParams({ q: nom, per_page: "10", etat_administratif: "A" })}`;
+export async function rechercher(nom, { base = API_PAR_DEFAUT, reessais = 3, pause = 3000, filtres = {} } = {}) {
+  const url = `${base}/search?${new URLSearchParams({ q: nom, per_page: "25", etat_administratif: "A", ...filtres })}`;
   for (let essai = 0; ; essai++) {
     const res = await fetch(url, { headers: { "User-Agent": USER_AGENT, Accept: "application/json" } });
     if (res.ok) return (await res.json()).results ?? [];
@@ -152,4 +167,31 @@ export async function rechercher(nom, { base = API_PAR_DEFAUT, reessais = 3, pau
     }
     await attendre(pause * (essai + 1));
   }
+}
+
+/** Recherche par numéro SIREN (sert à hydrater une validation manuelle). */
+export async function rechercherParSiren(siren, options = {}) {
+  const url = `${options.base ?? API_PAR_DEFAUT}/search?${new URLSearchParams({ q: siren, per_page: "5" })}`;
+  const res = await fetch(url, { headers: { "User-Agent": USER_AGENT, Accept: "application/json" } });
+  if (!res.ok) throw new Error(`Recherche d'Entreprises ${res.status} pour le SIREN ${siren}`);
+  return ((await res.json()).results ?? []).find((c) => c.siren === siren) ?? null;
+}
+
+const RANG = { match: 3, ambigu: 2, probable: 1, aucun: 0 };
+
+/** Garde le meilleur verdict ; en cas d'égalité, le premier. Les candidats du perdant ne sont pas perdus pour le journal. */
+export function meilleurVerdict(a, b) {
+  if ((RANG[b.statut] ?? 0) > (RANG[a.statut] ?? 0)) return b;
+  return a;
+}
+
+/** Alertes de plausibilité sur un match accepté : à relire, pas à rejeter. */
+export function alertes(entreprise, evaluation) {
+  const c = evaluation.candidat;
+  const a = [];
+  if (evaluation.methode?.includes("siege-distant")) a.push("siege-distant");
+  if (evaluation.methode?.includes("siege-inconnu")) a.push("siege-inconnu");
+  const tranche = c.tranche_effectif_salarie;
+  if ((entreprise.employes ?? 0) >= 5000 && tranche && tranche < "41") a.push("effectif-sirene-faible");
+  return a;
 }
