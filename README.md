@@ -21,7 +21,20 @@ npm run data:fetch   # extrait le jeu de données d'amorçage depuis Wikidata (S
 npm run dev          # http://localhost:3000
 ```
 
-Checks : `npm run typecheck` && `npm run build`.
+Checks : `npm run typecheck` && `npm test` && `npm run build`.
+
+### Variables d'environnement
+
+Aucune n'est obligatoire : le build et la preview fonctionnent sans clé. Voir [`.env.example`](.env.example).
+`NEXT_PUBLIC_IGN_KEY` (non vide) active le fond Plan IGN (Géoplateforme) ; sans elle, repli sur OpenStreetMap.
+
+### Rapprochement Sirene (SIREN / NAF)
+
+```
+npm run data:match   # ~1-2 min, API Recherche d'Entreprises (sans clé) → referentiel.json + journal-match.json
+```
+
+Seuls les noms strictement identiques sont retenus ; les cas ambigus ou partiels restent dans `data/sample/journal-match.json` pour revue manuelle.
 
 ## D'où viennent les données ?
 

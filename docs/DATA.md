@@ -44,3 +44,11 @@ Le squelette utilise OpenStreetMap raster (démo). Cible : **tuiles vecteur IGN 
 Règle de conception : **une vue par question stratégique**, pas un catalogue de sources. Toute
 nouvelle donnée doit répondre à : « quelle question d'analyse sectorielle cela permet-elle de
 poser ? »
+
+## Rapprochement Wikidata ↔ Sirene (Phase 1)
+
+- Source : API Recherche d'Entreprises (`recherche-entreprises.api.gouv.fr`, licence ouverte), requêtes sur le nom, unités légales actives uniquement.
+- Règle de décision (`scripts/lib/sirene.mjs`) : nom normalisé identique (accents, ponctuation et formes juridiques ignorés). Siège à ≤ 25 km des coordonnées Wikidata → confiance 1 ; siège distant ou coordonnées absentes → confiance 0,8 ; homonymes départagés par la proximité, sinon `ambigu`.
+- Un nom seulement contenu dans l'autre (« Airbus » / « Airbus Defence and Space ») est classé `probable` et **jamais retenu** : il reste dans `journal-match.json` pour validation humaine.
+- Sorties commitées et régénérables : `data/sample/referentiel.json` (SIREN, NAF, tranche d'effectif, siège, méthode, confiance, URL source) et `data/sample/journal-match.json` (statistiques + non-matchés avec candidats).
+- Décision : `NEXT_PUBLIC_IGN_KEY` sert d'interrupteur du fond IGN ; les services « essentiels » de data.geopf.fr (style `PLAN.IGN/standard.json`) ne demandent pas de clé dans l'URL.

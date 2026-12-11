@@ -10,6 +10,8 @@
 
 ## Phase 1 — Amorçage complet
 
+> Livré en revue (branche `feat/phase1-sirene-ign`) : script `data:match`, SIREN/NAF dans les vues et `/api/graph`, fond IGN avec repli OSM, `.env.example`. Cases cochées après validation humaine et exécution réelle du rapprochement.
+
 - [ ] Requête Wikidata élargie (prédécesseurs `P155`, consortiums, produits `P1056`)
 - [ ] Jointure Wikidata ↔ Sirene via l'API Recherche d'Entreprises (SIREN comme clé)
 - [ ] Couche établissements Sirene (parquet → Postgres/Neon), clusters viewport sur la carte

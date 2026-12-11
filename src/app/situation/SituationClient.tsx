@@ -6,7 +6,7 @@ import { Badge } from "@codegouvfr/react-dsfr/Badge";
 import { AppHeader, AppFooter } from "@/components/AppChrome";
 import LayerPanel from "@/components/LayerPanel";
 import { genererBriefing } from "@/components/Briefing";
-import { formatCA, formatEffectif, type Entreprise, type GraphData } from "@/lib/types";
+import { formatCA, formatEffectif, formatSiren, urlAnnuaire, type Entreprise, type GraphData } from "@/lib/types";
 
 const MapView = dynamic(() => import("@/components/MapView"), { ssr: false });
 const GraphView = dynamic(() => import("@/components/GraphView"), { ssr: false });
@@ -31,7 +31,8 @@ export default function SituationClient({ data }: { data: GraphData }) {
 
   useEffect(() => {
     const onKey = (ev: KeyboardEvent) => {
-      if (ev.target instanceof HTMLInputElement) return;
+      if (ev.target instanceof HTMLInputElement || ev.target instanceof HTMLTextAreaElement) return;
+      if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
       if (ev.key.toLowerCase() === "c") setVue("carte");
       if (ev.key.toLowerCase() === "g") setVue("graphe");
     };
@@ -126,6 +127,17 @@ export default function SituationClient({ data }: { data: GraphData }) {
               <ul style={{ listStyle: "none", padding: 0, lineHeight: 1.8, fontSize: "0.9rem" }}>
                 <li>Effectif : {formatEffectif(selection.employes)}</li>
                 <li>CA : {formatCA(selection.chiffreAffaires)}</li>
+                <li>
+                  SIREN :{" "}
+                  {selection.siren ? (
+                    <a href={urlAnnuaire(selection.siren)} target="_blank" rel="noreferrer" style={{ color: "#5dc0cf" }}>
+                      {formatSiren(selection.siren)}
+                    </a>
+                  ) : (
+                    "n/d"
+                  )}
+                </li>
+                <li>NAF : {selection.naf ?? "n/d"}</li>
                 <li>Filière : {data.filieres.find((f) => f.id === selection.filiere)?.nom ?? selection.filiere}</li>
               </ul>
               <a

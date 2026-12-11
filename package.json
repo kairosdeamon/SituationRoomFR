@@ -8,7 +8,9 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "data:fetch": "node scripts/fetch-wikidata.mjs"
+    "data:fetch": "node scripts/fetch-wikidata.mjs",
+    "data:match": "node scripts/match-sirene.mjs",
+    "test": "node --test \"scripts/**/*.test.mjs\""
   },
   "dependencies": {
     "@codegouvfr/react-dsfr": "^1.36.2",
