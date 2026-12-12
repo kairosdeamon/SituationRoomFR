@@ -1,0 +1,631 @@
+{
+  "genereLe": "2026-12-12",
+  "source": "https://recherche-entreprises.api.gouv.fr/search",
+  "statistiques": {
+    "total": 95,
+    "matches": 75,
+    "tauxMatch": 78.9,
+    "horsPerimetre": 10,
+    "tauxMatchPerimetre": 88.2,
+    "parMethode": {
+      "nom-exact+strict+siege-proche": 6,
+      "nom-exact+siege-inconnu": 2,
+      "nom-exact+siege-proche": 44,
+      "nom-exact+ge-eti+siege-proche": 2,
+      "nom-exact+strict+ge-eti+siege-proche": 1,
+      "nom-exact+siege-proche+holding": 1,
+      "nom-exact+siege-proche+ge-eti": 4,
+      "nom-exact+strict+siege-proche+holding": 1,
+      "nom-exact+strict+siege-proche+ge-eti": 1,
+      "nom-exact+siege-proche+ge-eti+holding": 1,
+      "validation-manuelle": 14
+    },
+    "nonRetenus": {
+      "probable": 5,
+      "ambigu": 0,
+      "aucun": 5,
+      "erreur": 0
+    },
+    "aRelire": 10,
+    "validationsManuelles": 14
+  },
+  "validations": [
+    {
+      "id": "Q912413",
+      "nom": "France Télécom",
+      "siren": "380129866",
+      "nomSirene": "ORANGE",
+      "naf": "61.10Z",
+      "motif": "Proposition à vérifier : France Télécom a été renommée Orange (Orange SA)"
+    },
+    {
+      "id": "Q504998",
+      "nom": "LVMH",
+      "siren": "775670417",
+      "nomSirene": "LVMH MOET HENNESSY LOUIS VUITTON",
+      "naf": "70.10Z",
+      "motif": "Proposition à vérifier : LVMH Moët Hennessy Louis Vuitton SE"
+    },
+    {
+      "id": "Q151107",
+      "nom": "Michelin",
+      "siren": "855200507",
+      "nomSirene": "MANUFACTURE FRANCAISE DES PNEUMATIQUES MICHELIN",
+      "naf": "70.10Z",
+      "motif": "Proposition à vérifier : Compagnie Générale des Établissements Michelin"
+    },
+    {
+      "id": "Q794563",
+      "nom": "Groupe ADP",
+      "siren": "552016628",
+      "nomSirene": "AEROPORTS DE PARIS (ADP)",
+      "naf": "52.23Z",
+      "motif": "Proposition à vérifier : Aéroports de Paris SA"
+    },
+    {
+      "id": "Q154037",
+      "nom": "TotalEnergies",
+      "siren": "542051180",
+      "nomSirene": "TOTALENERGIES SE (TOTALENERGIE SE)",
+      "naf": "70.10Z",
+      "motif": "Proposition à vérifier : TotalEnergies SE"
+    },
+    {
+      "id": "Q407448",
+      "nom": "Air liquide",
+      "siren": "552096281",
+      "nomSirene": "L'AIR LIQUIDE SOCIETE ANONYME POUR L'ETUDE ET L'EXPLOITATION DES PROCEDES GEORGES CLAUDE",
+      "naf": "78.30Z",
+      "motif": "Proposition à vérifier : L'Air Liquide SA"
+    },
+    {
+      "id": "Q3117359",
+      "nom": "Groupe Carrefour",
+      "siren": "652014051",
+      "nomSirene": "CARREFOUR",
+      "naf": "64.20Z",
+      "motif": "Proposition à vérifier : Carrefour SA"
+    },
+    {
+      "id": "Q1632461",
+      "nom": "Veolia",
+      "siren": "403210032",
+      "nomSirene": "VEOLIA ENVIRONNEMENT (VE)",
+      "naf": "82.99Z",
+      "motif": "Proposition à vérifier : Veolia Environnement"
+    },
+    {
+      "id": "Q889624",
+      "nom": "Leroy Merlin",
+      "siren": "384560942",
+      "nomSirene": "LEROY MERLIN FRANCE",
+      "naf": "47.52B",
+      "motif": "Proposition à vérifier : Leroy Merlin France"
+    },
+    {
+      "id": "Q6746",
+      "nom": "Citroën",
+      "siren": "642050199",
+      "nomSirene": "AUTOMOBILES CITROEN",
+      "naf": "45.11Z",
+      "motif": "Proposition à vérifier : Automobiles Citroën"
+    },
+    {
+      "id": "Q3198944",
+      "nom": "Korian",
+      "siren": "447800475",
+      "nomSirene": "CLARIANE",
+      "naf": "70.22Z",
+      "motif": "Proposition à vérifier : Korian est devenue Clariane SE"
+    },
+    {
+      "id": "Q676585",
+      "nom": "Fnac",
+      "siren": "055800296",
+      "nomSirene": "FNAC DARTY",
+      "naf": "70.10Z",
+      "motif": "Proposition à vérifier : Fnac Darty SA"
+    },
+    {
+      "id": "Q843887",
+      "nom": "Hermès",
+      "siren": "572076396",
+      "nomSirene": "HERMES INTERNATIONAL",
+      "naf": "70.10Z",
+      "motif": "Proposition à vérifier : Hermès International SCA"
+    },
+    {
+      "id": "Q49053",
+      "nom": "Schneider Electric",
+      "siren": "542048574",
+      "nomSirene": "SCHNEIDER ELECTRIC SE",
+      "naf": "64.20Z",
+      "motif": "Proposition à vérifier : Schneider Electric SE (tête de groupe, NAF 64.20Z)"
+    }
+  ],
+  "horsPerimetre": [
+    {
+      "id": "Q750619",
+      "nom": "Chugai Pharmaceutical Co.",
+      "motif": "Société japonaise, pas d'unité légale française"
+    },
+    {
+      "id": "Q688893",
+      "nom": "ALSTOM Transportation Germany",
+      "motif": "Filiale allemande d'Alstom"
+    },
+    {
+      "id": "Q749431",
+      "nom": "Sofitel",
+      "motif": "Marque hôtelière du groupe Accor, pas une unité légale"
+    },
+    {
+      "id": "Q275623",
+      "nom": "Groupe PSA",
+      "motif": "Devenu Stellantis N.V. (société néerlandaise) ; à rapprocher du groupe si besoin"
+    },
+    {
+      "id": "Q420822",
+      "nom": "Gap",
+      "motif": "Gap Inc., société américaine"
+    },
+    {
+      "id": "Q696061",
+      "nom": "Amadeus",
+      "motif": "Amadeus IT Group, société espagnole (siège à 957 km)"
+    },
+    {
+      "id": "Q131267433",
+      "nom": "Saint Gobain Innovative Materials Polska Sp Zoo",
+      "motif": "Filiale polonaise"
+    },
+    {
+      "id": "Q1329463",
+      "nom": "Quiksilver",
+      "motif": "Marque (Boardriders), pas une unité légale française de ce nom"
+    },
+    {
+      "id": "Q136564607",
+      "nom": "Project Bromo",
+      "motif": "Nom de projet d'acquisition, pas une entreprise"
+    },
+    {
+      "id": "Q188273",
+      "nom": "Q188273",
+      "motif": "Entité Wikidata sans libellé"
+    }
+  ],
+  "aVerifier": [
+    {
+      "id": "Q111546",
+      "nom": "Ipsen",
+      "siren": "419838529",
+      "nomSirene": "IPSEN",
+      "naf": "70.10Z",
+      "tranche": "6 à 9",
+      "distanceKm": null,
+      "alertes": [
+        "siege-inconnu"
+      ]
+    },
+    {
+      "id": "Q1161666",
+      "nom": "Thales",
+      "siren": "552059024",
+      "nomSirene": "THALES",
+      "naf": "70.10Z",
+      "tranche": "1 000 à 1 999",
+      "distanceKm": 1,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    },
+    {
+      "id": "Q137821265",
+      "nom": "Pluxee",
+      "siren": "982425704",
+      "nomSirene": "PLUXEE N.V.",
+      "naf": "64.20Z",
+      "tranche": "10 à 19",
+      "distanceKm": null,
+      "alertes": [
+        "siege-inconnu"
+      ]
+    },
+    {
+      "id": "Q138871099",
+      "nom": "Talan",
+      "siren": "534514930",
+      "nomSirene": "TALAN",
+      "naf": "64.20Z",
+      "tranche": null,
+      "distanceKm": 6,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    },
+    {
+      "id": "Q1431486",
+      "nom": "Orange",
+      "siren": "380129866",
+      "nomSirene": "ORANGE",
+      "naf": "61.10Z",
+      "tranche": "10 000 et plus",
+      "distanceKm": 1,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    },
+    {
+      "id": "Q1475312",
+      "nom": "Vinci",
+      "siren": "552037806",
+      "nomSirene": "VINCI",
+      "naf": "70.10Z",
+      "tranche": "250 à 499",
+      "distanceKm": 2,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    },
+    {
+      "id": "Q1475554",
+      "nom": "Sodexo",
+      "siren": "301940219",
+      "nomSirene": "SODEXO",
+      "naf": "56.29B",
+      "tranche": "500 à 999",
+      "distanceKm": 1,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    },
+    {
+      "id": "Q160054",
+      "nom": "AXA",
+      "siren": "572093920",
+      "nomSirene": "AXA",
+      "naf": "64.30Z",
+      "tranche": "3 à 5",
+      "distanceKm": 3,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    },
+    {
+      "id": "Q212599",
+      "nom": "Accor",
+      "siren": "602036444",
+      "nomSirene": "ACCOR (ACCOR)",
+      "naf": "70.10Z",
+      "tranche": "1 000 à 1 999",
+      "distanceKm": 1,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    },
+    {
+      "id": "Q3071473",
+      "nom": "Fiducial",
+      "siren": "328084074",
+      "nomSirene": "FIDUCIAL",
+      "naf": "70.10Z",
+      "tranche": "6 à 9",
+      "distanceKm": 1,
+      "alertes": [
+        "homonymes-arbitres"
+      ]
+    }
+  ],
+  "doublonsSiren": [
+    {
+      "siren": "380129866",
+      "ids": [
+        "Q1431486",
+        "Q912413"
+      ]
+    }
+  ],
+  "nonMatches": [
+    {
+      "id": "Q115804008",
+      "nom": "Ampère",
+      "statut": "probable",
+      "motif": "nom identique mais siège à 443 km de celui de Wikidata",
+      "candidats": [
+        {
+          "siren": "452314800",
+          "nom": "AMPERE",
+          "naf": "64.20Z",
+          "commune": "SAINT-GENIX-LES-VILLAGES",
+          "distanceKm": 443,
+          "categorie": "ETI",
+          "tranche": "21",
+          "natureJuridique": "5710",
+          "creation": "2004-02-26"
+        }
+      ]
+    },
+    {
+      "id": "Q126620187",
+      "nom": "Espace Aubade",
+      "statut": "aucun",
+      "motif": "aucun nom identique",
+      "candidats": [
+        {
+          "siren": "904760766",
+          "nom": "ESPACE AUBADE PROJETS EN LIGNE (ESPACE AUBADE PROJETS EN LIGNE)",
+          "naf": "62.01Z",
+          "commune": "METZ",
+          "distanceKm": 126,
+          "categorie": "PME",
+          "tranche": "03",
+          "natureJuridique": "6220",
+          "creation": "2021-09-29"
+        },
+        {
+          "siren": "392251518",
+          "nom": "MOY SANITAIRE CHAUFFAGE (NIORTAISE DE CARRELAGES)",
+          "naf": "46.74B",
+          "commune": "SAINT-SYMPHORIEN",
+          "distanceKm": 671,
+          "categorie": "GE",
+          "tranche": "32",
+          "natureJuridique": "5710",
+          "creation": "1993-09-01"
+        },
+        {
+          "siren": "343086591",
+          "nom": "CHADAPAUX (PCH)",
+          "naf": "46.74B",
+          "commune": "BOBIGNY",
+          "distanceKm": 392,
+          "categorie": "GE",
+          "tranche": "31",
+          "natureJuridique": "5710",
+          "creation": "1987-11-19"
+        }
+      ]
+    },
+    {
+      "id": "Q131276145",
+      "nom": "Unimétal",
+      "statut": "probable",
+      "motif": "nom identique sans coordonnées ni signe de grande entreprise",
+      "candidats": [
+        {
+          "siren": "522460740",
+          "nom": "UNIMETAL",
+          "naf": "25.11Z",
+          "commune": "ORLY",
+          "distanceKm": null,
+          "categorie": "PME",
+          "tranche": "12",
+          "natureJuridique": "5710",
+          "creation": "2010-06-01"
+        }
+      ]
+    },
+    {
+      "id": "Q1880676",
+      "nom": "L'Occitane en Provence",
+      "statut": "aucun",
+      "motif": "aucun nom identique",
+      "candidats": [
+        {
+          "siren": "923129019",
+          "nom": "PROVENCE OCCITANE VTT",
+          "naf": "93.12Z",
+          "commune": "SAINT-ANDRE-DE-ROQUEPERTUIS",
+          "distanceKm": 115,
+          "categorie": null,
+          "tranche": "NN",
+          "natureJuridique": "9220",
+          "creation": "2021-01-22"
+        },
+        {
+          "siren": "317097350",
+          "nom": "M&L DISTRIBUTION (FRANCE) S.A.R.L.",
+          "naf": "47.75Z",
+          "commune": "MANOSQUE",
+          "distanceKm": 5,
+          "categorie": "ETI",
+          "tranche": "41",
+          "natureJuridique": "5499",
+          "creation": "1979-01-01"
+        },
+        {
+          "siren": "324074152",
+          "nom": "CENTRE REGIONAL ETUDES OCCITANE PROVENCE (CREO)",
+          "naf": "90.04Z",
+          "commune": "PORT-DE-BOUC",
+          "distanceKm": 79,
+          "categorie": null,
+          "tranche": "NN",
+          "natureJuridique": "9220",
+          "creation": "1982-03-03"
+        }
+      ]
+    },
+    {
+      "id": "Q20724520",
+      "nom": "SNCF Mobilités",
+      "statut": "aucun",
+      "motif": "aucun nom identique",
+      "candidats": [
+        {
+          "siren": "850821356",
+          "nom": "TRY&CERT",
+          "naf": "71.20B",
+          "commune": "SAINT-DENIS",
+          "distanceKm": 2,
+          "categorie": "PME",
+          "tranche": "NN",
+          "natureJuridique": "6220",
+          "creation": "2018-12-18"
+        },
+        {
+          "siren": "519037584",
+          "nom": "SNCF VOYAGEURS",
+          "naf": "49.10Z",
+          "commune": "SAINT-DENIS",
+          "distanceKm": 2,
+          "categorie": "GE",
+          "tranche": "53",
+          "natureJuridique": "5599",
+          "creation": "2009-12-15"
+        },
+        {
+          "siren": "552049447",
+          "nom": "SOCIETE NATIONALE SNCF (SNCF)",
+          "naf": "49.10Z",
+          "commune": "SAINT-DENIS",
+          "distanceKm": 2,
+          "categorie": "GE",
+          "tranche": "52",
+          "natureJuridique": "5599",
+          "creation": "1955-01-01"
+        }
+      ]
+    },
+    {
+      "id": "Q2311",
+      "nom": "Airbus Group",
+      "statut": "aucun",
+      "motif": "aucun nom identique",
+      "candidats": [
+        {
+          "siren": "829769710",
+          "nom": "AIRBUS GROUP INDIA",
+          "naf": "71.12B",
+          "commune": null,
+          "distanceKm": null,
+          "categorie": "PME",
+          "tranche": "NN",
+          "natureJuridique": "3220",
+          "creation": "2017-04-01"
+        },
+        {
+          "siren": "338253230",
+          "nom": "SODEXO ENTREPRISES",
+          "naf": "56.29A",
+          "commune": "GUYANCOURT",
+          "distanceKm": 413,
+          "categorie": "GE",
+          "tranche": "52",
+          "natureJuridique": "5710",
+          "creation": "1986-07-01"
+        },
+        {
+          "siren": "834895930",
+          "nom": "HANA GROUP FRANCE",
+          "naf": "56.21Z",
+          "commune": "LEVALLOIS-PERRET",
+          "distanceKm": 395,
+          "categorie": "ETI",
+          "tranche": "51",
+          "natureJuridique": "5710",
+          "creation": "2021-02-28"
+        }
+      ]
+    },
+    {
+      "id": "Q24930415",
+      "nom": "Saint Frères",
+      "statut": "probable",
+      "motif": "nom identique mais siège à 336 km de celui de Wikidata",
+      "candidats": [
+        {
+          "siren": "408448850",
+          "nom": "SAINT FRERES",
+          "naf": "13.96Z",
+          "commune": "FLIXECOURT",
+          "distanceKm": 336,
+          "categorie": "ETI",
+          "tranche": "21",
+          "natureJuridique": "5599",
+          "creation": "1996-07-17"
+        }
+      ]
+    },
+    {
+      "id": "Q3417934",
+      "nom": "Groupe Raja",
+      "statut": "aucun",
+      "motif": "aucun nom identique",
+      "candidats": [
+        {
+          "siren": "802022434",
+          "nom": "OFFICIUM ASSET MANAGEMENT",
+          "naf": "66.30Z",
+          "commune": "PARIS",
+          "distanceKm": 23,
+          "categorie": "PME",
+          "tranche": "11",
+          "natureJuridique": "5710",
+          "creation": "2014-04-23"
+        },
+        {
+          "siren": "822310082",
+          "nom": "OFFICIUM ADVISORS",
+          "naf": "66.19B",
+          "commune": "PARIS",
+          "distanceKm": 23,
+          "categorie": "PME",
+          "tranche": "NN",
+          "natureJuridique": "5710",
+          "creation": "2016-09-01"
+        },
+        {
+          "siren": "380201228",
+          "nom": "AUCH PESSAC INVEST HOTELS",
+          "naf": "55.10Z",
+          "commune": "PARIS",
+          "distanceKm": 22,
+          "categorie": "PME",
+          "tranche": "11",
+          "natureJuridique": "5202",
+          "creation": "1990-11-26"
+        }
+      ]
+    },
+    {
+      "id": "Q683146",
+      "nom": "LexisNexis",
+      "statut": "probable",
+      "motif": "nom identique mais siège à 5834 km de celui de Wikidata",
+      "candidats": [
+        {
+          "siren": "552029431",
+          "nom": "LEXISNEXIS SA",
+          "naf": "58.14Z",
+          "commune": "PARIS",
+          "distanceKm": 5834,
+          "categorie": "ETI",
+          "tranche": "41",
+          "natureJuridique": "5599",
+          "creation": "1955-01-01"
+        }
+      ]
+    },
+    {
+      "id": "Q885235",
+      "nom": "Alcatel",
+      "statut": "probable",
+      "motif": "nom identique sans coordonnées ni signe de grande entreprise",
+      "candidats": [
+        {
+          "siren": "341425676",
+          "nom": "ALCATEL N.V.",
+          "naf": "43.21A",
+          "commune": null,
+          "distanceKm": null,
+          "categorie": "PME",
+          "tranche": "NN",
+          "natureJuridique": "3220",
+          "creation": "1987-01-01"
+        }
+      ]
+    }
+  ]
+}
