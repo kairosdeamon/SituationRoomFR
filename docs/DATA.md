@@ -82,3 +82,9 @@ Relecture du journal réel : trois faux matchs résiduels (« Gap » ↔ concess
 - **La passe GE/ETI ne peut conclure que par la proximité** du siège.
 - `aVerifier` et `referentiel.json` portent `distanceKm` / `distanceSiegeKm` pour juger d'un coup d'œil.
 - `validations-manuelles.json` accepte `{ "nom": "…", "horsPerimetre": true, "motif": "…" }` : l'entité sort des non-matchés et `tauxMatchPerimetre` est calculé hors ces entités.
+
+### Itération 5 du rapprochement (73/95, 76,8 % ; 80,2 % hors périmètre)
+
+- La relecture confirme que la baisse du taux vient d'un tri plus strict : les 10 matchs « à relire » restants (Thales, Vinci, AXA, Accor, Orange, Sodexo, Ipsen, Pluxee, Talan, Fiducial) sont tous cohérents.
+- Les cas qui restent sont des décisions humaines : homonymes étrangers (Gap Inc.), groupes dont la tête est hors de France (Amadeus), marques (Sofitel, Quiksilver), libellés manquants. Ils sont déclarés `horsPerimetre` dans `validations-manuelles.json`.
+- À rechercher à la main sur l'annuaire des entreprises : SNCF Mobilités (SNCF Voyageurs), Airbus Group, Groupe Raja, L'Occitane, Espace Aubade, Ampère, Saint Frères, Unimétal, Alcatel.

@@ -60,11 +60,6 @@
     "motif": "Proposition à vérifier : Fnac Darty SA"
   },
   {
-    "nom": "SNCF Mobilités",
-    "siren": "519037670",
-    "motif": "Proposition à vérifier : SNCF Mobilités est devenue SNCF Voyageurs"
-  },
-  {
     "nom": "Chugai Pharmaceutical Co.",
     "horsPerimetre": true,
     "motif": "Société japonaise, pas d'unité légale française"
@@ -83,5 +78,45 @@
     "nom": "Groupe PSA",
     "horsPerimetre": true,
     "motif": "Devenu Stellantis N.V. (société néerlandaise) ; à rapprocher du groupe si besoin"
+  },
+  {
+    "nom": "Hermès",
+    "siren": "572076396",
+    "motif": "Proposition à vérifier : Hermès International SCA"
+  },
+  {
+    "nom": "Schneider Electric",
+    "siren": "542048574",
+    "motif": "Proposition à vérifier : Schneider Electric SE (tête de groupe, NAF 64.20Z)"
+  },
+  {
+    "nom": "Gap",
+    "horsPerimetre": true,
+    "motif": "Gap Inc., société américaine"
+  },
+  {
+    "nom": "Amadeus",
+    "horsPerimetre": true,
+    "motif": "Amadeus IT Group, société espagnole (siège à 957 km)"
+  },
+  {
+    "nom": "Saint Gobain Innovative Materials Polska Sp Zoo",
+    "horsPerimetre": true,
+    "motif": "Filiale polonaise"
+  },
+  {
+    "nom": "Quiksilver",
+    "horsPerimetre": true,
+    "motif": "Marque (Boardriders), pas une unité légale française de ce nom"
+  },
+  {
+    "nom": "Project Bromo",
+    "horsPerimetre": true,
+    "motif": "Nom de projet d'acquisition, pas une entreprise"
+  },
+  {
+    "nom": "Q188273",
+    "horsPerimetre": true,
+    "motif": "Entité Wikidata sans libellé"
   }
 ]

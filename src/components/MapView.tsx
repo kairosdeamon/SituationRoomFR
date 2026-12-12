@@ -3,9 +3,10 @@
 import { useEffect, useMemo, useRef } from "react";
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import { fondDePlan, fondSombre, POLICE_OSM } from "@/lib/fond-de-plan";
+import { fondDePlan, POLICE_OSM, STYLE_GLOBE_SECOURS, STYLE_GLOBE_URL } from "@/lib/fond-de-plan";
 import { arcGrandCercle } from "@/lib/geo";
 import { configurerWorkerMapLibre } from "@/lib/maplibre-worker";
+import { CIEL, modificationsSombres } from "@/lib/style-sombre";
 import { formatSiren, urlAnnuaire, type Entreprise, type Filiere, type Relation } from "@/lib/types";
 
 type Props = {
@@ -135,7 +136,7 @@ export default function MapView({
   useEffect(() => {
     if (!conteneur.current) return;
     configurerWorkerMapLibre();
-    const style = situation ? fondSombre() : fondDePlan().style;
+    const style = situation ? STYLE_GLOBE_URL : fondDePlan().style;
     const map = new maplibregl.Map({
       container: conteneur.current,
       style,
@@ -150,7 +151,31 @@ export default function MapView({
     const arreterRotation = () => etat.current.onRotationChange?.(false);
     for (const ev of ["mousedown", "touchstart", "wheel"] as const) map.on(ev, arreterRotation);
 
-    map.on("load", () => {
+    // Si le fond principal est injoignable avant son chargement, repli sur le style de démonstration MapLibre.
+    let styleCharge = false;
+    let secoursUtilise = false;
+    map.on("error", (ev) => {
+      if (!situation || styleCharge || secoursUtilise) return;
+      secoursUtilise = true;
+      console.warn("Fond du globe indisponible, repli sur le style de démonstration MapLibre.", ev.error);
+      map.setStyle(STYLE_GLOBE_SECOURS);
+    });
+
+    // Installé à chaque chargement de style (le repli ci-dessus recharge un style : nos couches sont à remettre).
+    map.on("style.load", () => {
+      styleCharge = true;
+      if (map.getSource(SOURCE)) return;
+      if (situation) {
+        for (const m of modificationsSombres(map.getStyle().layers as never)) {
+          try {
+            if (m.type === "paint") map.setPaintProperty(m.id, m.prop as never, m.valeur as never);
+            else map.setLayoutProperty(m.id, m.prop as never, m.valeur as never);
+          } catch {
+            /* propriété non applicable à cette couche : on l'ignore */
+          }
+        }
+        map.setSky(CIEL as unknown as Parameters<maplibregl.Map["setSky"]>[0]);
+      }
       map.addSource(SOURCE, { type: "geojson", data: versGeoJSON(etat.current.points) });
       map.addSource(SOURCE_LIENS, { type: "geojson", data: etat.current.arcs });
 
@@ -198,7 +223,7 @@ export default function MapView({
         layout: {
           visibility: etat.current.etiquettes ? "visible" : "none",
           "text-field": ["get", "nom"],
-          "text-font": situation ? POLICE_OSM : policeDuStyle(map),
+          "text-font": policeDuStyle(map),
           "text-size": 11,
           "text-offset": [0, 1.2],
           "text-anchor": "top",
@@ -211,25 +236,27 @@ export default function MapView({
         }
       } as unknown as maplibregl.AddLayerObject);
 
-      map.on("click", (ev: maplibregl.MapMouseEvent) => {
-        const f = map.queryRenderedFeatures(ev.point, { layers: ["entreprises-cercles"] })[0];
-        if (!f) return etat.current.onSelection?.(null);
-        const p = f.properties as Record<string, unknown>;
-        etat.current.onSelection?.(etat.current.entreprises.find((e) => e.id === p.id) ?? null);
-        new maplibregl.Popup({ maxWidth: "300px", className: situation ? "sr-popup-hud" : "sr-popup-clair" })
-          .setLngLat(ev.lngLat)
-          .setDOMContent(contenuPopup(p))
-          .addTo(map);
-      });
-      map.on("mouseenter", "entreprises-cercles", () => (map.getCanvas().style.cursor = "pointer"));
-      map.on("mouseleave", "entreprises-cercles", () => (map.getCanvas().style.cursor = ""));
-
       if (situation) map.setProjection({ type: etat.current.globe ? "globe" : "mercator" });
       chargee.current = true;
       // les filtres ont pu changer pendant le chargement du style
       (map.getSource(SOURCE) as maplibregl.GeoJSONSource).setData(versGeoJSON(etat.current.points));
       (map.getSource(SOURCE_LIENS) as maplibregl.GeoJSONSource).setData(etat.current.arcs);
     });
+
+    // Enregistrés une fois : un changement de style (repli) ne les duplique pas.
+    map.on("click", (ev: maplibregl.MapMouseEvent) => {
+      if (!map.getLayer("entreprises-cercles")) return;
+      const f = map.queryRenderedFeatures(ev.point, { layers: ["entreprises-cercles"] })[0];
+      if (!f) return etat.current.onSelection?.(null);
+      const p = f.properties as Record<string, unknown>;
+      etat.current.onSelection?.(etat.current.entreprises.find((e) => e.id === p.id) ?? null);
+      new maplibregl.Popup({ maxWidth: "300px", className: situation ? "sr-popup-hud" : "sr-popup-clair" })
+        .setLngLat(ev.lngLat)
+        .setDOMContent(contenuPopup(p))
+        .addTo(map);
+    });
+    map.on("mouseenter", "entreprises-cercles", () => (map.getCanvas().style.cursor = "pointer"));
+    map.on("mouseleave", "entreprises-cercles", () => (map.getCanvas().style.cursor = ""));
 
     return () => {
       chargee.current = false;

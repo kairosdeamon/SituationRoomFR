@@ -34,40 +34,13 @@ export function fondDePlan(): { style: string | StyleSpecification; fournisseur:
     : { style: STYLE_OSM, fournisseur: "osm" };
 }
 
-/** Tuiles raster sombres du fond « situation room » (surchargeables : NEXT_PUBLIC_FOND_SOMBRE_URL). */
-const TUILES_SOMBRES =
-  process.env.NEXT_PUBLIC_FOND_SOMBRE_URL || "https://basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}.png";
-
 /**
- * Fond sombre en projection globe pour la situation room : sources raster sans étiquettes
- * (les étiquettes sont les nôtres), ciel/atmosphère, glyphes pour nos propres textes.
+ * Fond du globe « situation room » : 100 % open source (MapLibre + OpenFreeMap, données OpenStreetMap, schéma OpenMapTiles).
+ * Aucune clé. Le style est recoloré en sombre côté client (cf. style-sombre.ts).
+ * Surchargeable : NEXT_PUBLIC_FOND_GLOBE_STYLE_URL (autre style MapLibre, par exemple auto-hébergé).
  */
-export function fondSombre(): StyleSpecification {
-  return {
-    version: 8,
-    glyphs: GLYPHES_OSM,
-    projection: { type: "globe" },
-    sky: {
-      "sky-color": "#05080c",
-      "horizon-color": "#1d5a66",
-      "fog-color": "#05080c",
-      "sky-horizon-blend": 0.6,
-      "horizon-fog-blend": 0.6,
-      "fog-ground-blend": 0.4,
-      "atmosphere-blend": ["interpolate", ["linear"], ["zoom"], 0, 1, 5, 1, 7, 0]
-    },
-    sources: {
-      sombre: {
-        type: "raster",
-        tiles: [TUILES_SOMBRES],
-        tileSize: 256,
-        maxzoom: 18,
-        attribution: "© OpenStreetMap contributors © CARTO"
-      }
-    },
-    layers: [
-      { id: "espace", type: "background", paint: { "background-color": "#05080c" } },
-      { id: "fond-sombre", type: "raster", source: "sombre" }
-    ]
-  };
-}
+export const STYLE_GLOBE_URL =
+  process.env.NEXT_PUBLIC_FOND_GLOBE_STYLE_URL || "https://tiles.openfreemap.org/styles/positron";
+
+/** Style de démonstration du projet MapLibre (pays uniquement), utilisé si le fond principal est injoignable. */
+export const STYLE_GLOBE_SECOURS = "https://demotiles.maplibre.org/style.json";
