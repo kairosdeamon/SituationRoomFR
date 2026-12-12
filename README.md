@@ -73,3 +73,11 @@ serait hébergé ou endossé par une administration.
 
 Code : MIT (voir [LICENSE](LICENSE)).
 Données extraites : Wikidata (CC0), à citer selon la politique Wikimedia.
+
+
+### Situation room : globe et calques
+
+La situation room (`/situation`) affiche par défaut un **globe 3D** (MapLibre, projection globe) sur fond sombre, avec étiquettes, arcs de grand cercle entre entreprises liées et rotation douce jusqu'à la première interaction.
+Raccourcis : `C` carte · `G` graphe · `P` globe/plat · `L` liens · `E` étiquettes · `R` recentrer · `Échap` désélectionner.
+Le fond sombre utilise des tuiles CARTO « dark_nolabels » (attribution affichée) ; `NEXT_PUBLIC_FOND_SOMBRE_URL` permet d'en changer.
+La conception en couches activables avec compteurs s'inspire d'OSIRIS (MIT, https://github.com/simplifaisoul/osiris) ; aucun code n'en est repris, et ses couches sensibles (CCTV, Telegram, scans) ne sont volontairement pas reprises.

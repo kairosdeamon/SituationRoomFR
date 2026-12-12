@@ -97,6 +97,29 @@ test("PME lointaine au nom identique → pas un match (Groupe ADP, Ampère)", ()
   assert.notEqual(ampere.statut, "match");
 });
 
+test("v4 : siège à plus de 300 km → jamais un match, même pour une GE (Gap Inc., Amadeus IT Group)", () => {
+  const gap = evaluerCandidats(e("Q20", "Gap", 100000, 37.78, -122.41), [
+    cand("398483222", "SAS GAP (JEAN LAIN MOBILITES)", 45.7, 4.9, { categorie_entreprise: "ETI", activite_principale: "45.11Z" })
+  ]);
+  assert.equal(gap.statut, "probable");
+  assert.match(gap.motif, /km/);
+});
+
+test("v4 : siège inconnu sans signe de grande entreprise → probable (Hermès en 47.72B, 1-2 salariés)", () => {
+  const sans = { id: "Q21", nom: "Hermès", employes: 20000, latitude: null, longitude: null };
+  const r = evaluerCandidats(sans, [cand("983146655", "HERMES", 48.8, 2.3, { activite_principale: "47.72B", tranche_effectif_salarie: "01" })]);
+  assert.equal(r.statut, "probable");
+});
+
+test("v4 : une holding au siège inconnu reste acceptée (Ipsen en 70.10Z), avec distance dans le résultat", () => {
+  const sans = { id: "Q22", nom: "Ipsen", employes: 5000, latitude: null, longitude: null };
+  const r = evaluerCandidats(sans, [cand("419838529", "IPSEN", 48.8, 2.3, { activite_principale: "70.10Z" })]);
+  assert.equal(r.statut, "match");
+  assert.equal(r.siege, "inconnu");
+  const proche = evaluerCandidats(e("Q23", "Cegid", 5000, 45.76, 4.83), [cand("410218010", "CEGID", 45.77, 4.84)]);
+  assert.equal(typeof proche.distanceKm, "number");
+});
+
 test("« Société Air France » est reconnue comme « Air France »", () => {
   const r = evaluerCandidats(e("Q12", "Air France", 50000, 49.0, 2.55), [cand("420495178", "SOCIETE AIR FRANCE", 48.98, 2.57, { categorie_entreprise: "GE" })]);
   assert.equal(r.statut, "match");
@@ -189,4 +212,18 @@ test("validation manuelle par nom : hydratée par SIREN, prioritaire, listée da
   assert.equal(journal.nonMatches.length, 0);
   assert.equal(journal.statistiques.validationsManuelles, 1);
   assert.equal(journal.validations[0].nomSirene, "ORANGE");
+});
+
+test("validation « hors périmètre » : retirée des non-matchés, taux recalculé sur le périmètre", async () => {
+  const dir = mkdtempSync(join(tmpdir(), "sr-"));
+  writeFileSync(join(dir, "entreprises.json"), JSON.stringify([
+    e("Q1", "Airbus", 130000, 43.6, 1.37),
+    e("Q2", "Chugai Pharmaceutical Co.", 7000, 35.7, 139.7)
+  ]));
+  writeFileSync(join(dir, "validations-manuelles.json"), JSON.stringify([{ nom: "Chugai Pharmaceutical Co.", horsPerimetre: true, motif: "société japonaise" }]));
+  const { journal } = await lancerCli(dir, (q) => (q === "Airbus" ? [cand("383474814", "AIRBUS SAS", 43.61, 1.36)] : []));
+  assert.equal(journal.nonMatches.length, 0);
+  assert.equal(journal.horsPerimetre[0].nom, "Chugai Pharmaceutical Co.");
+  assert.equal(journal.statistiques.tauxMatch, 50);
+  assert.equal(journal.statistiques.tauxMatchPerimetre, 100);
 });

@@ -1,12 +1,87 @@
 [
-  { "nom": "France Télécom", "siren": "380129866", "motif": "Proposition à vérifier : France Télécom a été renommée Orange (Orange SA)" },
-  { "nom": "LVMH", "siren": "775670417", "motif": "Proposition à vérifier : LVMH Moët Hennessy Louis Vuitton SE" },
-  { "nom": "Michelin", "siren": "855200507", "motif": "Proposition à vérifier : Compagnie Générale des Établissements Michelin" },
-  { "nom": "Groupe ADP", "siren": "552016628", "motif": "Proposition à vérifier : Aéroports de Paris SA" },
-  { "nom": "TotalEnergies", "siren": "542051180", "motif": "Proposition à vérifier : TotalEnergies SE" },
-  { "nom": "Air liquide", "siren": "552096281", "motif": "Proposition à vérifier : L'Air Liquide SA" },
-  { "nom": "Groupe Carrefour", "siren": "652014051", "motif": "Proposition à vérifier : Carrefour SA" },
-  { "nom": "Veolia", "siren": "403210032", "motif": "Proposition à vérifier : Veolia Environnement" },
-  { "nom": "Leroy Merlin", "siren": "384560942", "motif": "Proposition à vérifier : Leroy Merlin France" },
-  { "nom": "Citroën", "siren": "642050199", "motif": "Proposition à vérifier : Automobiles Citroën" }
+  {
+    "nom": "France Télécom",
+    "siren": "380129866",
+    "motif": "Proposition à vérifier : France Télécom a été renommée Orange (Orange SA)"
+  },
+  {
+    "nom": "LVMH",
+    "siren": "775670417",
+    "motif": "Proposition à vérifier : LVMH Moët Hennessy Louis Vuitton SE"
+  },
+  {
+    "nom": "Michelin",
+    "siren": "855200507",
+    "motif": "Proposition à vérifier : Compagnie Générale des Établissements Michelin"
+  },
+  {
+    "nom": "Groupe ADP",
+    "siren": "552016628",
+    "motif": "Proposition à vérifier : Aéroports de Paris SA"
+  },
+  {
+    "nom": "TotalEnergies",
+    "siren": "542051180",
+    "motif": "Proposition à vérifier : TotalEnergies SE"
+  },
+  {
+    "nom": "Air liquide",
+    "siren": "552096281",
+    "motif": "Proposition à vérifier : L'Air Liquide SA"
+  },
+  {
+    "nom": "Groupe Carrefour",
+    "siren": "652014051",
+    "motif": "Proposition à vérifier : Carrefour SA"
+  },
+  {
+    "nom": "Veolia",
+    "siren": "403210032",
+    "motif": "Proposition à vérifier : Veolia Environnement"
+  },
+  {
+    "nom": "Leroy Merlin",
+    "siren": "384560942",
+    "motif": "Proposition à vérifier : Leroy Merlin France"
+  },
+  {
+    "nom": "Citroën",
+    "siren": "642050199",
+    "motif": "Proposition à vérifier : Automobiles Citroën"
+  },
+  {
+    "nom": "Korian",
+    "siren": "447800475",
+    "motif": "Proposition à vérifier : Korian est devenue Clariane SE"
+  },
+  {
+    "nom": "Fnac",
+    "siren": "055800296",
+    "motif": "Proposition à vérifier : Fnac Darty SA"
+  },
+  {
+    "nom": "SNCF Mobilités",
+    "siren": "519037670",
+    "motif": "Proposition à vérifier : SNCF Mobilités est devenue SNCF Voyageurs"
+  },
+  {
+    "nom": "Chugai Pharmaceutical Co.",
+    "horsPerimetre": true,
+    "motif": "Société japonaise, pas d'unité légale française"
+  },
+  {
+    "nom": "ALSTOM Transportation Germany",
+    "horsPerimetre": true,
+    "motif": "Filiale allemande d'Alstom"
+  },
+  {
+    "nom": "Sofitel",
+    "horsPerimetre": true,
+    "motif": "Marque hôtelière du groupe Accor, pas une unité légale"
+  },
+  {
+    "nom": "Groupe PSA",
+    "horsPerimetre": true,
+    "motif": "Devenu Stellantis N.V. (société néerlandaise) ; à rapprocher du groupe si besoin"
+  }
 ]

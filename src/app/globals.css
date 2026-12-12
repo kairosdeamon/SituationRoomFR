@@ -94,3 +94,58 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ---- Carte : popups lisibles quelle que soit l'habillage (le texte hérité de .situation-room est clair) ---- */
+
+.sr-popup-clair .maplibregl-popup-content {
+  color: #161616;
+}
+
+.sr-popup-hud .maplibregl-popup-content {
+  background: #242424;
+  color: #f6f6f6;
+  border: 1px solid #5dc0cf;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.sr-popup-hud .maplibregl-popup-content a {
+  color: #5dc0cf;
+}
+
+.sr-popup-hud .maplibregl-popup-close-button {
+  color: #f6f6f6;
+}
+
+.sr-popup-hud.maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.sr-popup-hud.maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.sr-popup-hud.maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip {
+  border-top-color: #242424;
+}
+
+.sr-popup-hud.maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.sr-popup-hud.maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.sr-popup-hud.maplibregl-popup-anchor-top-right .maplibregl-popup-tip {
+  border-bottom-color: #242424;
+}
+
+.sr-popup-hud.maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: #242424;
+}
+
+.sr-popup-hud.maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: #242424;
+}
+
+.situation-room__main .sr-carte-conteneur,
+.situation-room__main .sr-graphe-conteneur {
+  background: #05080c;
+}
+
+.situation-room kbd {
+  background: #242424;
+  border: 1px solid #3a3a3a;
+  border-radius: 3px;
+  padding: 0 0.3rem;
+  font-family: monospace;
+}

@@ -15,8 +15,13 @@ export default function SituationClient({ data }: { data: GraphData }) {
   const [actives, setActives] = useState<Set<string>>(
     () => new Set(data.filieres.filter((f) => f.id !== "autre").map((f) => f.id))
   );
-  const [vue, setVue] = useState<"carte" | "graphe">("graphe");
+  const [vue, setVue] = useState<"carte" | "graphe">("carte");
   const [selection, setSelection] = useState<Entreprise | null>(null);
+  const [globe, setGlobe] = useState(true);
+  const [liens, setLiens] = useState(true);
+  const [etiquettes, setEtiquettes] = useState(true);
+  const [rotation, setRotation] = useState(true);
+  const [recentrage, setRecentrage] = useState(0);
 
   const toggle = useCallback(
     (id: string) =>
@@ -33,8 +38,17 @@ export default function SituationClient({ data }: { data: GraphData }) {
     const onKey = (ev: KeyboardEvent) => {
       if (ev.target instanceof HTMLInputElement || ev.target instanceof HTMLTextAreaElement) return;
       if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
-      if (ev.key.toLowerCase() === "c") setVue("carte");
-      if (ev.key.toLowerCase() === "g") setVue("graphe");
+      const k = ev.key.toLowerCase();
+      if (k === "c") setVue("carte");
+      if (k === "g") setVue("graphe");
+      if (k === "p") setGlobe((v) => !v);
+      if (k === "l") setLiens((v) => !v);
+      if (k === "e") setEtiquettes((v) => !v);
+      if (k === "r") {
+        setRotation(false);
+        setRecentrage((n) => n + 1);
+      }
+      if (ev.key === "Escape") setSelection(null);
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -44,6 +58,8 @@ export default function SituationClient({ data }: { data: GraphData }) {
     () => data.entreprises.filter((e) => actives.has(e.filiere)),
     [data.entreprises, actives]
   );
+
+  const nbLiensInternes = useMemo(() => data.relations.filter((r) => r.interne).length, [data.relations]);
 
   const briefing = useMemo(
     () => genererBriefing(visibles, data.relations.length),
@@ -68,8 +84,26 @@ export default function SituationClient({ data }: { data: GraphData }) {
             actives={actives}
             onToggle={toggle}
           />
-          <p style={{ fontSize: "0.8rem", color: "#929292", marginTop: "1rem" }}>
-            Raccourcis : <kbd>C</kbd> carte · <kbd>G</kbd> graphe
+          <h2 style={{ marginTop: "1.25rem" }}>Calques</h2>
+          <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
+            {[
+              { id: "globe", label: "Globe 3D", etat: globe, bascule: () => setGlobe((v) => !v), compte: null as number | null },
+              { id: "liens", label: "Liens entre entreprises", etat: liens, bascule: () => setLiens((v) => !v), compte: nbLiensInternes },
+              { id: "etiquettes", label: "Étiquettes", etat: etiquettes, bascule: () => setEtiquettes((v) => !v), compte: null },
+              { id: "rotation", label: "Rotation automatique", etat: rotation, bascule: () => setRotation((v) => !v), compte: null }
+            ].map((c) => (
+              <li key={c.id} className="sr-item-filiere">
+                <label style={{ display: "flex", alignItems: "center", gap: "0.5rem", cursor: "pointer" }}>
+                  <input type="checkbox" checked={c.etat} onChange={c.bascule} style={{ accentColor: "#5dc0cf" }} />
+                  {c.label}
+                </label>
+                {c.compte !== null && <span className="situation-room__badge">{c.compte}</span>}
+              </li>
+            ))}
+          </ul>
+          <p style={{ fontSize: "0.8rem", color: "#929292", marginTop: "1rem", lineHeight: 1.8 }}>
+            Raccourcis : <kbd>C</kbd> carte · <kbd>G</kbd> graphe · <kbd>P</kbd> globe/plat · <kbd>L</kbd> liens ·{" "}
+            <kbd>E</kbd> étiquettes · <kbd>R</kbd> recentrer · <kbd>Échap</kbd> désélectionner
           </p>
         </aside>
 
@@ -107,7 +141,20 @@ export default function SituationClient({ data }: { data: GraphData }) {
           </div>
 
           {vue === "carte" ? (
-            <MapView entreprises={data.entreprises} filieres={data.filieres} filieresActives={actives} />
+            <MapView
+              mode="situation"
+              entreprises={data.entreprises}
+              filieres={data.filieres}
+              relations={data.relations}
+              filieresActives={actives}
+              globe={globe}
+              liens={liens}
+              etiquettes={etiquettes}
+              rotation={rotation}
+              recentrage={recentrage}
+              onSelection={setSelection}
+              onRotationChange={setRotation}
+            />
           ) : (
             <GraphView
               entreprises={data.entreprises}
@@ -115,6 +162,7 @@ export default function SituationClient({ data }: { data: GraphData }) {
               relations={data.relations}
               filieresActives={actives}
               onSelection={setSelection}
+              modeSombre
             />
           )}
         </div>

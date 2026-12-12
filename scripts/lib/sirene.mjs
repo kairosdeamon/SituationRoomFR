@@ -11,6 +11,8 @@
 export const API_PAR_DEFAUT = "https://recherche-entreprises.api.gouv.fr";
 export const USER_AGENT = "SituationRoomFR/0.1 (https://github.com/kairosdeamon/SituationRoomFR)";
 export const SEUIL_PROXIMITE_KM = 25;
+/** Au-delà, un siège n'est plus « un peu décalé » mais une autre entité (Gap Inc., Amadeus IT Group…). */
+export const DISTANCE_MAX_KM = 300;
 
 /** Nomenclature INSEE des tranches d'effectif salarié (unité légale). */
 export const TRANCHES_EFFECTIF = {
@@ -189,13 +191,17 @@ export function evaluerCandidats(entreprise, candidats) {
 
   const e = restants[0];
   const siege = e.proche ? "proche" : e.d === null ? "inconnu" : "distant";
-  // Une PME sans indice de grande taille, ou un siège lointain non confirmé, n'est pas un match.
+  const distanceArrondie = e.d === null ? null : Math.round(e.d);
   const plausible = e.grande || e.holding;
-  if (siege === "distant" && !plausible) {
-    return { statut: "probable", motif: `nom identique mais siège à ${Math.round(e.d)} km et pas de signe de grande entreprise`, candidats: [resume(e)] };
+  // Un siège lointain ou inconnu n'est accepté que s'il y a un signe de grande entreprise (GE/ETI ou holding).
+  if (siege === "distant" && e.d > DISTANCE_MAX_KM) {
+    return { statut: "probable", motif: `nom identique mais siège à ${distanceArrondie} km de celui de Wikidata`, candidats: [resume(e)] };
   }
-  if (siege === "inconnu" && !plausible && appliquees.length === 0 && exacts.length === 1 && !e.strict) {
-    return { statut: "probable", motif: "nom identique à une mention près, sans coordonnées ni signe de grande entreprise", candidats: [resume(e)] };
+  if (siege === "distant" && !plausible) {
+    return { statut: "probable", motif: `nom identique mais siège à ${distanceArrondie} km et pas de signe de grande entreprise`, candidats: [resume(e)] };
+  }
+  if (siege === "inconnu" && !plausible) {
+    return { statut: "probable", motif: "nom identique sans coordonnées ni signe de grande entreprise", candidats: [resume(e)] };
   }
   if (appliquees.length > 0 && siege === "distant") {
     return { statut: "ambigu", motif: "départagé, mais le siège retenu est loin de celui de Wikidata", candidats: [resume(e)] };
@@ -203,7 +209,7 @@ export function evaluerCandidats(entreprise, candidats) {
   if (siege !== "proche") confiance = Math.min(confiance, 0.8);
   const methode = ["nom-exact", ...appliquees, ...(appliquees.includes("siege-proche") ? [] : [`siege-${siege}`])].join("+");
   return {
-    statut: "match", candidat: e.c, methode, confiance, siege,
+    statut: "match", candidat: e.c, methode, confiance, siege, distanceKm: distanceArrondie,
     arbitrage: appliquees.filter((n) => n === "ge-eti" || n === "holding"),
     candidats: apercu
   };
@@ -230,6 +236,7 @@ export function versReferentiel(entreprise, evaluation, dateISO) {
       : null,
     methode: evaluation.methode,
     confiance: evaluation.confiance,
+    distanceSiegeKm: evaluation.distanceKm ?? null,
     source: `https://annuaire-entreprises.data.gouv.fr/entreprise/${c.siren}`,
     recupereLe: dateISO
   };

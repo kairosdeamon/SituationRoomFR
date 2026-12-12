@@ -12,6 +12,7 @@
  *         SIRENE_PAUSE_MS  (défaut 200 ms entre requêtes ; l'API tolère ~7 req/s)
  *         SR_DATA_DIR      (défaut data/sample ; utile pour les tests)
  *
+ * Une validation peut aussi déclarer une entité hors périmètre : { "nom": "…", "horsPerimetre": true, "motif": "…" }.
  * Aucun match n'est inventé : sans nom identique (et départage fiable), le cas est journalisé.
  * Deuxième passe : si la recherche libre ne conclut pas, on relance restreinte aux GE/ETI
  * (les homonymes de PME noient sinon les grands groupes).
@@ -47,7 +48,7 @@ for (const [i, e] of entreprises.entries()) {
       await attendre(pause);
       try {
         const v2 = evaluerCandidats(e, await rechercher(e.nom, { base, filtres: { categorie_entreprise: "GE,ETI" } }));
-        if (v2.statut === "match") {
+        if (v2.statut === "match" && v2.siege === "proche") { // la passe GE/ETI ne peut conclure que par la proximité
           verdict = { ...v2, methode: `${v2.methode}+ge-eti`, confiance: Math.min(v2.confiance, 0.9) };
         } else {
           const meilleur = meilleurVerdict(verdict, v2);
@@ -77,12 +78,19 @@ for (const [i, e] of entreprises.entries()) {
 const fichierValidations = join(DIR, "validations-manuelles.json");
 const validations = existsSync(fichierValidations) ? JSON.parse(readFileSync(fichierValidations, "utf-8")) : [];
 const validationsJournal = [];
+const horsPerimetre = [];
 let validationsAppliquees = 0;
 for (const v of validations) {
   const candidats = entreprises.filter((x) => (v.id ? x.id === v.id : x.nom === v.nom));
   const e = candidats[0];
   if (!e || candidats.length > 1) {
     console.warn(`\n⚠ validation ${v.id ?? v.nom} : ${e ? "plusieurs entreprises de ce nom, utiliser id" : "entreprise introuvable"}`);
+    continue;
+  }
+  if (v.horsPerimetre) { // décision humaine : entité hors du champ Sirene (étrangère, marque, libellé manquant…)
+    parId.delete(e.id);
+    nonMatches.delete(e.id);
+    horsPerimetre.push({ id: e.id, nom: e.nom, motif: v.motif ?? null });
     continue;
   }
   try {
@@ -106,7 +114,7 @@ for (const v of validations) {
 const referentiel = [...parId.values()].sort((a, b) => a.id.localeCompare(b.id));
 for (const r of referentiel) {
   if (r.alertes.length) {
-    aVerifier.push({ id: r.id, nom: entreprises.find((x) => x.id === r.id)?.nom, siren: r.siren, nomSirene: r.nomSirene, naf: r.naf, tranche: r.trancheEffectifLibelle, alertes: r.alertes });
+    aVerifier.push({ id: r.id, nom: entreprises.find((x) => x.id === r.id)?.nom, siren: r.siren, nomSirene: r.nomSirene, naf: r.naf, tranche: r.trancheEffectifLibelle, distanceKm: r.distanceSiegeKm, alertes: r.alertes });
   }
 }
 const parSiren = Map.groupBy(referentiel, (r) => r.siren);
@@ -118,6 +126,8 @@ const statistiques = {
   total,
   matches: referentiel.length,
   tauxMatch: total ? Math.round((referentiel.length / total) * 1000) / 10 : 0,
+  horsPerimetre: horsPerimetre.length,
+  tauxMatchPerimetre: total - horsPerimetre.length ? Math.round((referentiel.length / (total - horsPerimetre.length)) * 1000) / 10 : 0,
   parMethode,
   nonRetenus: Object.fromEntries(["probable", "ambigu", "aucun", "erreur"].map((s) => [s, liste.filter((n) => n.statut === s).length])),
   aRelire: aVerifier.length,
@@ -127,6 +137,6 @@ const statistiques = {
 writeFileSync(join(DIR, "referentiel.json"), JSON.stringify(referentiel, null, 2) + "\n");
 writeFileSync(
   join(DIR, "journal-match.json"),
-  JSON.stringify({ genereLe: dateISO, source: `${base}/search`, statistiques, validations: validationsJournal, aVerifier, doublonsSiren, nonMatches: liste }, null, 2) + "\n"
+  JSON.stringify({ genereLe: dateISO, source: `${base}/search`, statistiques, validations: validationsJournal, horsPerimetre, aVerifier, doublonsSiren, nonMatches: liste }, null, 2) + "\n"
 );
 console.log(`\n\n${referentiel.length}/${total} rapprochés (${statistiques.tauxMatch} %)`, statistiques.nonRetenus, `· à relire : ${aVerifier.length}`);

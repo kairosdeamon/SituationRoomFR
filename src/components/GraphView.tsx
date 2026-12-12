@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import Graph from "graphology";
-import Sigma from "sigma";
+import Sigma, { DEFAULT_STYLES } from "sigma";
 import type { Attributes } from "graphology-types";
 import type { Entreprise, Filiere, Relation } from "@/lib/types";
 
@@ -12,6 +12,8 @@ type Props = {
   relations: Relation[];
   filieresActives: Set<string>;
   onSelection?: (e: Entreprise | null) => void;
+  /** Habillage console : étiquettes claires (Sigma les dessine en noir par défaut). */
+  modeSombre?: boolean;
 };
 
 /** Décalage pseudo-aléatoire stable dérivé de l'identifiant (le rendu ne « saute » plus à chaque filtre). */
@@ -26,7 +28,7 @@ function jitter(id: string, amplitude: number): number {
  * Positionnement : projection équirectangulaire des coordonnées de siège,
  * les nœuds sans coordonnée (filiales externes) sont placés autour de leur parent.
  */
-export default function GraphView({ entreprises, filieres, relations, filieresActives, onSelection }: Props) {
+export default function GraphView({ entreprises, filieres, relations, filieresActives, onSelection, modeSombre = false }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const couleurParFiliere = useMemo(
     () => Object.fromEntries(filieres.map((f) => [f.id, f.couleur])),
@@ -72,7 +74,7 @@ export default function GraphView({ entreprises, filieres, relations, filieresAc
       }
       if (graph.hasNode(r.source) && graph.hasNode(r.cible) && !graph.hasEdge(r.source, r.cible)) {
         graph.addDirectedEdge(r.source, r.cible, {
-          color: r.type === "filiale" ? "#AAAAAA" : "#000091",
+          color: r.type === "filiale" ? (modeSombre ? "#6b7b8c" : "#AAAAAA") : modeSombre ? "#8c8cff" : "#000091",
           size: 1,
           label: r.type
         });
@@ -80,6 +82,12 @@ export default function GraphView({ entreprises, filieres, relations, filieresAc
     }
 
     const renderer = new Sigma(graph, container, {
+      styles: modeSombre
+        ? {
+            nodes: { ...DEFAULT_STYLES.nodes, labelColor: "#f6f6f6", backdropColor: "#242424" },
+            edges: DEFAULT_STYLES.edges
+          }
+        : undefined,
       settings: {
         renderEdgeLabels: false,
         labelDensity: 0.6,
@@ -96,7 +104,7 @@ export default function GraphView({ entreprises, filieres, relations, filieresAc
     renderer.on("clickStage", () => onSelection?.(null));
 
     return () => renderer.kill();
-  }, [entreprises, relations, filieresActives, couleurParFiliere, onSelection]);
+  }, [entreprises, relations, filieresActives, couleurParFiliere, onSelection, modeSombre]);
 
   return <div ref={containerRef} className="sr-graphe-conteneur" />;
 }

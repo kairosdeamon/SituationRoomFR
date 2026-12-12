@@ -72,3 +72,13 @@ Premier passage réel : 55/95 (57,9 %) avec des faux positifs (« Groupe PSA » 
 - **Une PME au siège lointain n'est jamais un match** (statut `probable`), même au nom identique.
 - Alertes : `effectif-sirene-faible` ignoré pour les GE/ETI et les holdings (un holding déclare peu de salariés).
 - `validations-manuelles.json` accepte `nom` (nom Wikidata exact) en plus de `id` ; le journal liste chaque validation avec le nom Sirene retrouvé (`validations`) pour contrôle visuel. Les propositions livrées sont **à vérifier** avant commit.
+
+### Itération 4 du rapprochement (80/95, 84,2 % au passage v3)
+
+Relecture du journal réel : trois faux matchs résiduels (« Gap » ↔ concessionnaire de Gap, « Ampère » ↔ ETI à 443 km, « Hermès » ↔ unité de commerce de détail de 1-2 salariés) et deux sources de bruit (entités étrangères, libellés manquants).
+
+- **Distance maximale de 300 km** entre le siège Sirene et les coordonnées Wikidata : au-delà, `probable` (jamais accepté), même pour une GE (Gap Inc., Amadeus IT Group).
+- **Siège inconnu** : accepté seulement avec un signe de grande entreprise (GE/ETI ou NAF holding).
+- **La passe GE/ETI ne peut conclure que par la proximité** du siège.
+- `aVerifier` et `referentiel.json` portent `distanceKm` / `distanceSiegeKm` pour juger d'un coup d'œil.
+- `validations-manuelles.json` accepte `{ "nom": "…", "horsPerimetre": true, "motif": "…" }` : l'entité sort des non-matchés et `tauxMatchPerimetre` est calculé hors ces entités.
