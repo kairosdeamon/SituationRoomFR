@@ -1,0 +1,1611 @@
+[
+  {
+    "id": "Q1023867",
+    "siren": "562024422",
+    "naf": "50.20Z",
+    "nomSirene": "CMA CGM",
+    "trancheEffectif": "51",
+    "trancheEffectifLibelle": "2 000 à 4 999",
+    "siege": {
+      "adresse": "4 BOULEVARD SAADE - QUAI ARENC 13002 MARSEILLE",
+      "codePostal": "13002",
+      "commune": "MARSEILLE",
+      "latitude": 43.315058937,
+      "longitude": 5.3658442593
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/562024422",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q1034621",
+    "siren": "330703844",
+    "naf": "70.10Z",
+    "nomSirene": "CAPGEMINI",
+    "trancheEffectif": "NN",
+    "trancheEffectifLibelle": null,
+    "siege": {
+      "adresse": "11 RUE DE TILSITT 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS",
+      "latitude": 48.874693367,
+      "longitude": 2.2936562012
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/330703844",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q104185516",
+    "siren": "542104377",
+    "naf": "70.10Z",
+    "nomSirene": "TRANSDEV (TRANSDEV)",
+    "trancheEffectif": "41",
+    "trancheEffectifLibelle": "500 à 999",
+    "siege": {
+      "adresse": "3 ALLEE DE GRENELLE 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX",
+      "latitude": 48.828045,
+      "longitude": 2.2642047006
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542104377",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q1052684",
+    "siren": "410218010",
+    "naf": "63.11Z",
+    "nomSirene": "CEGID",
+    "trancheEffectif": "51",
+    "trancheEffectifLibelle": "2 000 à 4 999",
+    "siege": {
+      "adresse": "52 QUAI PAUL SEDALLIAN 69009 LYON",
+      "codePostal": "69009",
+      "commune": "LYON",
+      "latitude": 45.787721595,
+      "longitude": 4.8145617545
+    },
+    "methode": "nom-exact+strict+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 3,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/410218010",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q111546",
+    "siren": "419838529",
+    "naf": "70.10Z",
+    "nomSirene": "IPSEN",
+    "trancheEffectif": "03",
+    "trancheEffectifLibelle": "6 à 9",
+    "siege": {
+      "adresse": "70 RUE BALARD 75015 PARIS",
+      "codePostal": "75015",
+      "commune": "PARIS",
+      "latitude": 48.8399612633401,
+      "longitude": 2.27789298303827
+    },
+    "methode": "nom-exact+siege-inconnu",
+    "confiance": 0.8,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/419838529",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "siege-inconnu"
+    ]
+  },
+  {
+    "id": "Q1124861",
+    "siren": "432766947",
+    "naf": "60.20A",
+    "nomSirene": "FRANCE TELEVISIONS",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "7 ESPLANADE HENRI DE FRANCE 75015 PARIS",
+      "codePostal": "75015",
+      "commune": "PARIS",
+      "latitude": 48.838563173,
+      "longitude": 2.2709661333
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/432766947",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q1127887",
+    "siren": "343134763",
+    "naf": "70.10Z",
+    "nomSirene": "VIVENDI SE",
+    "trancheEffectif": "22",
+    "trancheEffectifLibelle": "100 à 199",
+    "siege": {
+      "adresse": "42 AVENUE DE FRIEDLAND 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.874191673,
+      "longitude": 2.2976231362
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 4,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/343134763",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q1144929",
+    "siren": "542105572",
+    "naf": "70.10Z",
+    "nomSirene": "LAFARGE",
+    "trancheEffectif": "22",
+    "trancheEffectifLibelle": "100 à 199",
+    "siege": {
+      "adresse": "14-16 14 BOULEVARD GARIBALDI 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX",
+      "latitude": 48.8225713800445,
+      "longitude": 2.26162828787134
+    },
+    "methode": "nom-exact+strict+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 8,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542105572",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q1161666",
+    "siren": "552059024",
+    "naf": "70.10Z",
+    "nomSirene": "THALES",
+    "trancheEffectif": "42",
+    "trancheEffectifLibelle": "1 000 à 1 999",
+    "siege": {
+      "adresse": "4 RUE DE LA VERRERIE 92190 MEUDON",
+      "codePostal": "92190",
+      "commune": "MEUDON",
+      "latitude": 48.8200380252949,
+      "longitude": 2.23631835548475
+    },
+    "methode": "nom-exact+siege-proche+ge-eti",
+    "confiance": 0.8,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552059024",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q131005",
+    "siren": "420495178",
+    "naf": "51.10Z",
+    "nomSirene": "SOCIETE AIR FRANCE",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "45 RUE DE PARIS 93290 TREMBLAY-EN-FRANCE",
+      "codePostal": "93290",
+      "commune": "TREMBLAY-EN-FRANCE",
+      "latitude": 49.009046971,
+      "longitude": 2.5646898013
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 6,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/420495178",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q13344",
+    "siren": "130018351",
+    "naf": "85.42Z",
+    "nomSirene": "UNIVERSITE DE BORDEAUX",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "35 PLACE PEY BERLAND 33000 BORDEAUX",
+      "codePostal": "33000",
+      "commune": "BORDEAUX",
+      "latitude": 44.837074362,
+      "longitude": -0.578177257
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 3,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130018351",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q13416787",
+    "siren": "542107651",
+    "naf": "35.23Z",
+    "nomSirene": "ENGIE",
+    "trancheEffectif": "51",
+    "trancheEffectifLibelle": "2 000 à 4 999",
+    "siege": {
+      "adresse": "67 RUE JULES FERRY 92250 LA GARENNE-COLOMBES",
+      "codePostal": "92250",
+      "commune": "LA GARENNE-COLOMBES",
+      "latitude": 48.9030957281366,
+      "longitude": 2.23450475474252
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 10,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542107651",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q134562647",
+    "siren": "854800745",
+    "naf": "43.22B",
+    "nomSirene": "AXIMA CONCEPT (AXIMA CONTRACTING - AXIMA ACTIS - AXIMA SERVICES-OMEGA CONCEPT-AXIMA SEITHA)",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "49-51 49 RUE LOUIS BLANC 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE",
+      "latitude": 48.8920189423803,
+      "longitude": 2.2527704948181
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/854800745",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q137821265",
+    "siren": "982425704",
+    "naf": "64.20Z",
+    "nomSirene": "PLUXEE N.V.",
+    "trancheEffectif": "11",
+    "trancheEffectifLibelle": "10 à 19",
+    "siege": {
+      "adresse": "INCONNUE AMSTERDAM PAYS-BAS",
+      "codePostal": null,
+      "commune": null,
+      "latitude": null,
+      "longitude": null
+    },
+    "methode": "nom-exact+siege-inconnu",
+    "confiance": 0.8,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/982425704",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "siege-inconnu"
+    ]
+  },
+  {
+    "id": "Q138871099",
+    "siren": "534514930",
+    "naf": "64.20Z",
+    "nomSirene": "TALAN",
+    "trancheEffectif": "NN",
+    "trancheEffectifLibelle": null,
+    "siege": {
+      "adresse": "21 RUE DE LA FAISANDERIE 75016 PARIS",
+      "codePostal": "75016",
+      "commune": "PARIS",
+      "latitude": 48.870368399,
+      "longitude": 2.2771125647
+    },
+    "methode": "nom-exact+strict+siege-proche+holding",
+    "confiance": 0.8,
+    "distanceSiegeKm": 6,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/534514930",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q1421914",
+    "siren": "542023841",
+    "naf": "70.10Z",
+    "nomSirene": "FIVES",
+    "trancheEffectif": "22",
+    "trancheEffectifLibelle": "100 à 199",
+    "siege": {
+      "adresse": "3 RUE DROUOT 75009 PARIS",
+      "codePostal": "75009",
+      "commune": "PARIS",
+      "latitude": 48.87248219,
+      "longitude": 2.3400057972
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542023841",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q1431486",
+    "siren": "380129866",
+    "naf": "61.10Z",
+    "nomSirene": "ORANGE",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "111 QUAI DU PRESIDENT ROOSEVELT 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX",
+      "latitude": 48.830171856,
+      "longitude": 2.2616941534
+    },
+    "methode": "nom-exact+siege-proche+ge-eti",
+    "confiance": 0.8,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q1475312",
+    "siren": "552037806",
+    "naf": "70.10Z",
+    "nomSirene": "VINCI",
+    "trancheEffectif": "32",
+    "trancheEffectifLibelle": "250 à 499",
+    "siege": {
+      "adresse": "1973 BOULEVARD DE LA DEFENSE 92000 NANTERRE",
+      "codePostal": "92000",
+      "commune": "NANTERRE",
+      "latitude": 48.8971494011327,
+      "longitude": 2.22653088089135
+    },
+    "methode": "nom-exact+siege-proche+ge-eti+holding",
+    "confiance": 0.8,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552037806",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q1475554",
+    "siren": "301940219",
+    "naf": "56.29B",
+    "nomSirene": "SODEXO",
+    "trancheEffectif": "41",
+    "trancheEffectifLibelle": "500 à 999",
+    "siege": {
+      "adresse": "255 QUAI DE LA BATAILLE DE STALINGRAD 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX",
+      "latitude": 48.821828508,
+      "longitude": 2.2511894995
+    },
+    "methode": "nom-exact+ge-eti+siege-proche",
+    "confiance": 0.8,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/301940219",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q151107",
+    "siren": "855200507",
+    "naf": "70.10Z",
+    "nomSirene": "MANUFACTURE FRANCAISE DES PNEUMATIQUES MICHELIN",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "23 PLACE DES CARMES DECHAUX 63000 CLERMONT-FERRAND",
+      "codePostal": "63000",
+      "commune": "CLERMONT-FERRAND",
+      "latitude": 45.783412445,
+      "longitude": 3.0932797959
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/855200507",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Compagnie Générale des Établissements Michelin"
+  },
+  {
+    "id": "Q1537378",
+    "siren": "542080601",
+    "naf": "70.10Z",
+    "nomSirene": "PUBLICIS GROUPE S.A.",
+    "trancheEffectif": "01",
+    "trancheEffectifLibelle": "1 ou 2",
+    "siege": {
+      "adresse": "133 AVENUE DES CHAMPS ELYSEES 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.872784435,
+      "longitude": 2.2972337855
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542080601",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q154037",
+    "siren": "542051180",
+    "naf": "70.10Z",
+    "nomSirene": "TOTALENERGIES SE (TOTALENERGIE SE)",
+    "trancheEffectif": "51",
+    "trancheEffectifLibelle": "2 000 à 4 999",
+    "siege": {
+      "adresse": "LA DEFENSE 6 2 PLACE JEAN MILLIER 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE",
+      "latitude": 48.892593777,
+      "longitude": 2.2430590926
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542051180",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : TotalEnergies SE"
+  },
+  {
+    "id": "Q155573",
+    "siren": "352383715",
+    "naf": "30.30Z",
+    "nomSirene": "AIRBUS HELICOPTERS",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "AEROP INTERNATIONAL MARSEILLE PROVENCE AEROPORT MARSEILLE PROVENCE 13700 MARIGNANE",
+      "codePostal": "13700",
+      "commune": "MARIGNANE",
+      "latitude": 43.43564139,
+      "longitude": 5.2299326478
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/352383715",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q156077",
+    "siren": "632012100",
+    "naf": "77.40Z",
+    "nomSirene": "L'OREAL (KERASTASE ; MIZANI ; L'OREAL PROFESSIONNEL PARIS ; ESSIE PROFESSIONNEL ; BAXTER OF CALIFORNIA ; BIOL)",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "14 RUE ROYALE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.868060158,
+      "longitude": 2.3235480163
+    },
+    "methode": "nom-exact+strict+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/632012100",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q157575",
+    "siren": "130005457",
+    "naf": "85.42Z",
+    "nomSirene": "UNIVERSITE DE STRASBOURG",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "4 RUE BLAISE PASCAL 67000 STRASBOURG",
+      "codePostal": "67000",
+      "commune": "STRASBOURG",
+      "latitude": 48.580713766,
+      "longitude": 7.7667906451
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130005457",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q158205",
+    "siren": "395030844",
+    "naf": "70.10Z",
+    "nomSirene": "SANOFI",
+    "trancheEffectif": "11",
+    "trancheEffectifLibelle": "10 à 19",
+    "siege": {
+      "adresse": "46 AVENUE DE LA GRANDE ARMEE 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS",
+      "latitude": 48.876574323,
+      "longitude": 2.2880362664
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 5,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/395030844",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q160054",
+    "siren": "572093920",
+    "naf": "64.30Z",
+    "nomSirene": "AXA",
+    "trancheEffectif": "02",
+    "trancheEffectifLibelle": "3 à 5",
+    "siege": {
+      "adresse": "DIRECTION JURIDIQUE CENTRALE 25 AVENUE MATIGNON 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.871385503,
+      "longitude": 2.3132860434
+    },
+    "methode": "nom-exact+strict+siege-proche+ge-eti",
+    "confiance": 0.8,
+    "distanceSiegeKm": 3,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/572093920",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q1632461",
+    "siren": "403210032",
+    "naf": "82.99Z",
+    "nomSirene": "VEOLIA ENVIRONNEMENT (VE)",
+    "trancheEffectif": "42",
+    "trancheEffectifLibelle": "1 000 à 1 999",
+    "siege": {
+      "adresse": "21 RUE LA BOETIE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.873987726,
+      "longitude": 2.3168813557
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/403210032",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Veolia Environnement"
+  },
+  {
+    "id": "Q1799825",
+    "siren": "331142554",
+    "naf": "46.33Z",
+    "nomSirene": "GROUPE LACTALIS",
+    "trancheEffectif": "NN",
+    "trancheEffectifLibelle": null,
+    "siege": {
+      "adresse": "10 RUE ADOLPHE BECK 53000 LAVAL",
+      "codePostal": "53000",
+      "commune": "LAVAL",
+      "latitude": 48.0590514914355,
+      "longitude": -0.758735842463959
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/331142554",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q19951610",
+    "siren": "519032247",
+    "naf": "30.30Z",
+    "nomSirene": "ARIANEGROUP SAS",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "51-61 51 ROUTE DE VERNEUIL 78130 LES MUREAUX",
+      "codePostal": "78130",
+      "commune": "LES MUREAUX",
+      "latitude": 48.99925842,
+      "longitude": 1.9232828206
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/519032247",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q2074255",
+    "siren": "332110097",
+    "naf": "20.52Z",
+    "nomSirene": "BOSTIK SA",
+    "trancheEffectif": "42",
+    "trancheEffectifLibelle": "1 000 à 1 999",
+    "siege": {
+      "adresse": "LA DEFENSE 51 ESPLANADE DU GENERAL DE GAULLE 92800 PUTEAUX",
+      "codePostal": "92800",
+      "commune": "PUTEAUX",
+      "latitude": 48.8889980530772,
+      "longitude": 2.24550919039797
+    },
+    "methode": "nom-exact+siege-proche+ge-eti",
+    "confiance": 0.9,
+    "distanceSiegeKm": 4,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/332110097",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q212599",
+    "siren": "602036444",
+    "naf": "70.10Z",
+    "nomSirene": "ACCOR (ACCOR)",
+    "trancheEffectif": "42",
+    "trancheEffectifLibelle": "1 000 à 1 999",
+    "siege": {
+      "adresse": "82 RUE H FARMAN 92130 ISSY LES MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY LES MOULINEAUX",
+      "latitude": 48.832984015,
+      "longitude": 2.2691439883
+    },
+    "methode": "nom-exact+siege-proche+holding",
+    "confiance": 0.8,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/602036444",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q21605526",
+    "siren": "412280737",
+    "naf": "52.21Z",
+    "nomSirene": "SNCF RESEAU",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "15 AU 17 15 RUE JEAN-PHILIPPE RAMEAU 93200 SAINT-DENIS",
+      "codePostal": "93200",
+      "commune": "SAINT-DENIS",
+      "latitude": 48.92070705,
+      "longitude": 2.3528508605
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/412280737",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q2302586",
+    "siren": "130015332",
+    "naf": "85.42Z",
+    "nomSirene": "UNIVERSITE D'AIX MARSEILLE",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "58 BOULEVARD CHARLES LIVON 13007 MARSEILLE",
+      "codePostal": "13007",
+      "commune": "MARSEILLE",
+      "latitude": 43.293528176,
+      "longitude": 5.3579743988
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015332",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q2392255",
+    "siren": "301292702",
+    "naf": "73.11Z",
+    "nomSirene": "TELEPERFORMANCE SE",
+    "trancheEffectif": "21",
+    "trancheEffectifLibelle": "50 à 99",
+    "siege": {
+      "adresse": "DU N° 21 AU 25 21 RUE BALZAC 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.875493766,
+      "longitude": 2.302395318
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 4,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/301292702",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q2663746",
+    "siren": "835150434",
+    "naf": "59.11A",
+    "nomSirene": "CANAL+",
+    "trancheEffectif": "NN",
+    "trancheEffectifLibelle": null,
+    "siege": {
+      "adresse": "50 RUE CAMILLE DESMOULINS 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX",
+      "latitude": 48.8310708027318,
+      "longitude": 2.26605109595964
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/835150434",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q280413",
+    "siren": "180089013",
+    "naf": "72.19Z",
+    "nomSirene": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE (CNRS)",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "3 RUE MICHEL-ANGE 75016 PARIS",
+      "codePostal": "75016",
+      "commune": "PARIS",
+      "latitude": 48.847613478,
+      "longitude": 2.2640526877
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/180089013",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q3006236",
+    "siren": "775577018",
+    "naf": "64.19Z",
+    "nomSirene": "CREDIT MUTUEL ARKEA",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "1 RUE LOUIS LICHOU 29480 LE RELECQ-KERHUON",
+      "codePostal": "29480",
+      "commune": "LE RELECQ-KERHUON",
+      "latitude": 48.405099519,
+      "longitude": -4.416511092
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/775577018",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q3071473",
+    "siren": "328084074",
+    "naf": "70.10Z",
+    "nomSirene": "FIDUCIAL",
+    "trancheEffectif": "03",
+    "trancheEffectifLibelle": "6 à 9",
+    "siege": {
+      "adresse": "41 RUE DU CAPITAINE GUYNEMER 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE",
+      "latitude": 48.8958269262508,
+      "longitude": 2.24342318719669
+    },
+    "methode": "nom-exact+strict+ge-eti+siege-proche",
+    "confiance": 0.8,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/328084074",
+    "recupereLe": "2026-12-12",
+    "alertes": [
+      "homonymes-arbitres"
+    ]
+  },
+  {
+    "id": "Q309031",
+    "siren": "542011606",
+    "naf": "14.19Z",
+    "nomSirene": "LACOSTE",
+    "trancheEffectif": "NN",
+    "trancheEffectifLibelle": null,
+    "siege": {
+      "adresse": "31-37 31 BOULEVARD DE MONTMORENCY 75016 PARIS",
+      "codePostal": "75016",
+      "commune": "PARIS",
+      "latitude": 48.853716669,
+      "longitude": 2.2630609961
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 7,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542011606",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q309084",
+    "siren": "389058447",
+    "naf": "70.10Z",
+    "nomSirene": "ALSTOM",
+    "trancheEffectif": "01",
+    "trancheEffectifLibelle": "1 ou 2",
+    "siege": {
+      "adresse": "48 RUE ALBERT DHALENNE 93400 SAINT-OUEN-SUR-SEINE",
+      "codePostal": "93400",
+      "commune": "SAINT-OUEN-SUR-SEINE",
+      "latitude": 48.913149942,
+      "longitude": 2.3321870534
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/389058447",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q3117359",
+    "siren": "652014051",
+    "naf": "64.20Z",
+    "nomSirene": "CARREFOUR",
+    "trancheEffectif": "02",
+    "trancheEffectifLibelle": "3 à 5",
+    "siege": {
+      "adresse": "93 AVENUE DE PARIS 91300 MASSY",
+      "codePostal": "91300",
+      "commune": "MASSY",
+      "latitude": 48.7235227823434,
+      "longitude": 2.26539799284538
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/652014051",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Carrefour SA"
+  },
+  {
+    "id": "Q3198944",
+    "siren": "447800475",
+    "naf": "70.22Z",
+    "nomSirene": "CLARIANE",
+    "trancheEffectif": "31",
+    "trancheEffectifLibelle": "200 à 249",
+    "siege": {
+      "adresse": "21-25 21 RUE BALZAC 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.875580244,
+      "longitude": 2.3021417878
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/447800475",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Korian est devenue Clariane SE"
+  },
+  {
+    "id": "Q3391735",
+    "siren": "955512611",
+    "naf": "70.10Z",
+    "nomSirene": "OPMOBILITY SE",
+    "trancheEffectif": "01",
+    "trancheEffectifLibelle": "1 ou 2",
+    "siege": {
+      "adresse": "19 BOULEVARD JULES CARTERET 69007 LYON",
+      "codePostal": "69007",
+      "commune": "LYON",
+      "latitude": 45.72611149,
+      "longitude": 4.8420939342
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/955512611",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q3551621",
+    "siren": "130029754",
+    "naf": "85.42Z",
+    "nomSirene": "UNIVERSITE DE LILLE",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "42 RUE PAUL DUEZ 59800 LILLE",
+      "codePostal": "59800",
+      "commune": "LILLE",
+      "latitude": 50.6317921594333,
+      "longitude": 3.07526034733958
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130029754",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q3587594",
+    "siren": "444608442",
+    "naf": "35.13Z",
+    "nomSirene": "ENEDIS",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "4 PLACE DE LA PYRAMIDE 92800 PUTEAUX",
+      "codePostal": "92800",
+      "commune": "PUTEAUX",
+      "latitude": 48.8896799731327,
+      "longitude": 2.24263853943286
+    },
+    "methode": "nom-exact+strict+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/444608442",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q407448",
+    "siren": "552096281",
+    "naf": "78.30Z",
+    "nomSirene": "L'AIR LIQUIDE SOCIETE ANONYME POUR L'ETUDE ET L'EXPLOITATION DES PROCEDES GEORGES CLAUDE",
+    "trancheEffectif": "42",
+    "trancheEffectifLibelle": "1 000 à 1 999",
+    "siege": {
+      "adresse": "75 QUAI D'ORSAY 75007 PARIS",
+      "codePostal": "75007",
+      "commune": "PARIS",
+      "latitude": 48.862192779,
+      "longitude": 2.3045708888
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552096281",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : L'Air Liquide SA"
+  },
+  {
+    "id": "Q41497113",
+    "siren": "130023385",
+    "naf": "85.42Z",
+    "nomSirene": "SORBONNE UNIVERSITE",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "21 RUE DE L'ECOLE DE MEDECINE 75006 PARIS",
+      "codePostal": "75006",
+      "commune": "PARIS",
+      "latitude": 48.851379048,
+      "longitude": 2.3402447392
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130023385",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q4173330",
+    "siren": "130015506",
+    "naf": "85.42Z",
+    "nomSirene": "UNIVERSITE DE LORRAINE",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "34 COURS LEOPOLD 54000 NANCY",
+      "codePostal": "54000",
+      "commune": "NANCY",
+      "latitude": 48.696296978,
+      "longitude": 6.1768131513
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015506",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q460487",
+    "siren": "712042456",
+    "naf": "30.30Z",
+    "nomSirene": "DASSAULT AVIATION",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "78 QUAI MARCEL DASSAULT 92210 SAINT-CLOUD",
+      "codePostal": "92210",
+      "commune": "SAINT-CLOUD",
+      "latitude": 48.859085625,
+      "longitude": 2.2231549519
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 9,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/712042456",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q49053",
+    "siren": "542048574",
+    "naf": "64.20Z",
+    "nomSirene": "SCHNEIDER ELECTRIC SE",
+    "trancheEffectif": "02",
+    "trancheEffectifLibelle": "3 à 5",
+    "siege": {
+      "adresse": "1884 BOULEVARD DE LA DEFENSE 92000 NANTERRE",
+      "codePostal": "92000",
+      "commune": "NANTERRE",
+      "latitude": 48.8969394236576,
+      "longitude": 2.22535072456706
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542048574",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Schneider Electric SE (tête de groupe, NAF 64.20Z)"
+  },
+  {
+    "id": "Q499707",
+    "siren": "662042449",
+    "naf": "64.19Z",
+    "nomSirene": "BNP PARIBAS (HELLO BANK!)",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "16 BOULEVARD DES ITALIENS 75009 PARIS",
+      "codePostal": "75009",
+      "commune": "PARIS",
+      "latitude": 48.871765842,
+      "longitude": 2.3376732184
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/662042449",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q504998",
+    "siren": "775670417",
+    "naf": "70.10Z",
+    "nomSirene": "LVMH MOET HENNESSY LOUIS VUITTON",
+    "trancheEffectif": "12",
+    "trancheEffectifLibelle": "20 à 49",
+    "siege": {
+      "adresse": "22 AVENUE MONTAIGNE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.866384832,
+      "longitude": 2.3056095709
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/775670417",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : LVMH Moët Hennessy Louis Vuitton SE"
+  },
+  {
+    "id": "Q55849612",
+    "siren": "130025737",
+    "naf": "85.42Z",
+    "nomSirene": "UNIVERSITE PARIS CITE",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "85 BOULEVARD SAINT-GERMAIN 75006 PARIS",
+      "codePostal": "75006",
+      "commune": "PARIS",
+      "latitude": 48.8519043924373,
+      "longitude": 2.34010351023862
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130025737",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q56853086",
+    "siren": "712049618",
+    "naf": "32.50B",
+    "nomSirene": "ESSILORLUXOTTICA",
+    "trancheEffectif": "21",
+    "trancheEffectifLibelle": "50 à 99",
+    "siege": {
+      "adresse": "147 RUE DE PARIS 94220 CHARENTON-LE-PONT",
+      "codePostal": "94220",
+      "commune": "CHARENTON-LE-PONT",
+      "latitude": 48.826890637,
+      "longitude": 2.4050845351
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/712049618",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q590952",
+    "siren": "784608416",
+    "naf": "64.19Z",
+    "nomSirene": "CREDIT AGRICOLE SA",
+    "trancheEffectif": "51",
+    "trancheEffectifLibelle": "2 000 à 4 999",
+    "siege": {
+      "adresse": "12 PLACE DES ETATS UNIS 92120 MONTROUGE",
+      "codePostal": "92120",
+      "commune": "MONTROUGE",
+      "latitude": 48.817712483,
+      "longitude": 2.3158872058
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 5,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/784608416",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q636755",
+    "siren": "421259615",
+    "naf": "70.10Z",
+    "nomSirene": "LEGRAND",
+    "trancheEffectif": "21",
+    "trancheEffectifLibelle": "50 à 99",
+    "siege": {
+      "adresse": "TASSIGNY 128 AVENUE MARECHAL DE LATTRE DE TASSIGNY 87000 LIMOGES",
+      "codePostal": "87000",
+      "commune": "LIMOGES",
+      "latitude": 45.824792015,
+      "longitude": 1.2774603749
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/421259615",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q6686",
+    "siren": "441639465",
+    "naf": "64.20Z",
+    "nomSirene": "RENAULT (RENAULT)",
+    "trancheEffectif": "01",
+    "trancheEffectifLibelle": "1 ou 2",
+    "siege": {
+      "adresse": "122-122 122 B AVENUE DU GENERAL LECLERC 92100 BOULOGNE-BILLANCOURT",
+      "codePostal": "92100",
+      "commune": "BOULOGNE-BILLANCOURT",
+      "latitude": 48.8302579844548,
+      "longitude": 2.23185708439598
+    },
+    "methode": "nom-exact+strict+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/441639465",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q6746",
+    "siren": "642050199",
+    "naf": "45.11Z",
+    "nomSirene": "AUTOMOBILES CITROEN",
+    "trancheEffectif": "NN",
+    "trancheEffectifLibelle": null,
+    "siege": {
+      "adresse": "43 RUE JEAN PIERRE TIMBAUD 78300 POISSY",
+      "codePostal": "78300",
+      "commune": "POISSY",
+      "latitude": 48.9357679876533,
+      "longitude": 2.04475083668509
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/642050199",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Automobiles Citroën"
+  },
+  {
+    "id": "Q676585",
+    "siren": "055800296",
+    "naf": "70.10Z",
+    "nomSirene": "FNAC DARTY",
+    "trancheEffectif": "11",
+    "trancheEffectifLibelle": "10 à 19",
+    "siege": {
+      "adresse": "ZAC PORT D'IVRY 9 RUE DES BATEAUX LAVOIRS 94200 IVRY-SUR-SEINE",
+      "codePostal": "94200",
+      "commune": "IVRY-SUR-SEINE",
+      "latitude": 48.823424059,
+      "longitude": 2.3901861297
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/055800296",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Fnac Darty SA"
+  },
+  {
+    "id": "Q678565",
+    "siren": "542039532",
+    "naf": "70.10Z",
+    "nomSirene": "COMPAGNIE DE SAINT-GOBAIN",
+    "trancheEffectif": "31",
+    "trancheEffectifLibelle": "200 à 249",
+    "siege": {
+      "adresse": "TOUR SAINT-GOBAIN 12 PLACE DE L'IRIS 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE",
+      "latitude": 48.8897234452277,
+      "longitude": 2.2493421805623
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542039532",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q689093",
+    "siren": "429338130",
+    "naf": "58.21Z",
+    "nomSirene": "GAMELOFT SE",
+    "trancheEffectif": "12",
+    "trancheEffectifLibelle": "20 à 49",
+    "siege": {
+      "adresse": "14 RUE AUBER 75009 PARIS",
+      "codePostal": "75009",
+      "commune": "PARIS",
+      "latitude": 48.87311196,
+      "longitude": 2.328422023
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 3,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/429338130",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q757689",
+    "siren": "323623603",
+    "naf": "77.40Z",
+    "nomSirene": "ATOS GROUP",
+    "trancheEffectif": "01",
+    "trancheEffectifLibelle": "1 ou 2",
+    "siege": {
+      "adresse": "RIVER OUEST 80 QUAI VOLTAIRE 95870 BEZONS",
+      "codePostal": "95870",
+      "commune": "BEZONS",
+      "latitude": 48.92462345,
+      "longitude": 2.2221012893
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/323623603",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q762953",
+    "siren": "330416074",
+    "naf": "09.10Z",
+    "nomSirene": "PERENCO",
+    "trancheEffectif": "32",
+    "trancheEffectifLibelle": "250 à 499",
+    "siege": {
+      "adresse": "7 RUE DE LOGELBACH 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS",
+      "latitude": 48.881772733,
+      "longitude": 2.3078750918
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 4,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/330416074",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q773875",
+    "siren": "414815217",
+    "naf": "30.30Z",
+    "nomSirene": "SAFRAN AIRCRAFT ENGINES",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "2 BOULEVARD DU GENERAL MARTIAL VALIN 75015 PARIS",
+      "codePostal": "75015",
+      "commune": "PARIS",
+      "latitude": 48.836691402,
+      "longitude": 2.269434246
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 6,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/414815217",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q794563",
+    "siren": "552016628",
+    "naf": "52.23Z",
+    "nomSirene": "AEROPORTS DE PARIS (ADP)",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "1 RUE DE FRANCE 93290 TREMBLAY-EN-FRANCE",
+      "codePostal": "93290",
+      "commune": "TREMBLAY-EN-FRANCE",
+      "latitude": 49.01017444,
+      "longitude": 2.5555731432
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552016628",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Aéroports de Paris SA"
+  },
+  {
+    "id": "Q795981",
+    "siren": "552008443",
+    "naf": "46.49Z",
+    "nomSirene": "SOCIETE BIC",
+    "trancheEffectif": "NN",
+    "trancheEffectifLibelle": null,
+    "siege": {
+      "adresse": "12-22 12 BOULEVARD VICTOR HUGO 92110 CLICHY",
+      "codePostal": "92110",
+      "commune": "CLICHY",
+      "latitude": 48.8973172604003,
+      "longitude": 2.31071166317604
+    },
+    "methode": "nom-exact+siege-proche+ge-eti",
+    "confiance": 0.9,
+    "distanceSiegeKm": 5,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552008443",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q806950",
+    "siren": "572104891",
+    "naf": "64.11Z",
+    "nomSirene": "BANQUE DE FRANCE (BDF)",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "1 RUE LA VRILLIERE 75001 PARIS",
+      "codePostal": "75001",
+      "commune": "PARIS",
+      "latitude": 48.865397806,
+      "longitude": 2.3402514972
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 1,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/572104891",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q837049",
+    "siren": "582041943",
+    "naf": "70.10Z",
+    "nomSirene": "PERNOD RICARD",
+    "trancheEffectif": "41",
+    "trancheEffectifLibelle": "500 à 999",
+    "siege": {
+      "adresse": "5 COURS PAUL RICARD 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.87742176,
+      "longitude": 2.3265153893
+    },
+    "methode": "nom-exact+strict+siege-proche",
+    "confiance": 0.9,
+    "distanceSiegeKm": 3,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/582041943",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q840045",
+    "siren": "954506077",
+    "naf": "29.10Z",
+    "nomSirene": "RENAULT TRUCKS (RT)",
+    "trancheEffectif": "52",
+    "trancheEffectifLibelle": "5 000 à 9 999",
+    "siege": {
+      "adresse": "99 ROUTE DE LYON 69800 SAINT-PRIEST",
+      "codePostal": "69800",
+      "commune": "SAINT-PRIEST",
+      "latitude": 45.704554179,
+      "longitude": 4.9118116729
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 9,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/954506077",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q843887",
+    "siren": "572076396",
+    "naf": "70.10Z",
+    "nomSirene": "HERMES INTERNATIONAL",
+    "trancheEffectif": "41",
+    "trancheEffectifLibelle": "500 à 999",
+    "siege": {
+      "adresse": "24 RUE DU FAUBOURG SAINT-HONORE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS",
+      "latitude": 48.868904863,
+      "longitude": 2.3217275953
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/572076396",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Hermès International SCA"
+  },
+  {
+    "id": "Q889624",
+    "siren": "384560942",
+    "naf": "47.52B",
+    "nomSirene": "LEROY MERLIN FRANCE",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "RUE CHANZY 59260 LEZENNES",
+      "codePostal": "59260",
+      "commune": "LEZENNES",
+      "latitude": 50.612191666,
+      "longitude": 3.122083734
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/384560942",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : Leroy Merlin France"
+  },
+  {
+    "id": "Q912413",
+    "siren": "380129866",
+    "naf": "61.10Z",
+    "nomSirene": "ORANGE",
+    "trancheEffectif": "53",
+    "trancheEffectifLibelle": "10 000 et plus",
+    "siege": {
+      "adresse": "111 QUAI DU PRESIDENT ROOSEVELT 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX",
+      "latitude": 48.830171856,
+      "longitude": 2.2616941534
+    },
+    "methode": "validation-manuelle",
+    "confiance": 1,
+    "distanceSiegeKm": null,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+    "recupereLe": "2026-12-12",
+    "alertes": [],
+    "motifValidation": "Proposition à vérifier : France Télécom a été renommée Orange (Orange SA)"
+  },
+  {
+    "id": "Q931207",
+    "siren": "552075020",
+    "naf": "70.10Z",
+    "nomSirene": "KERING",
+    "trancheEffectif": "41",
+    "trancheEffectifLibelle": "500 à 999",
+    "siege": {
+      "adresse": "40 RUE DE SEVRES 75007 PARIS",
+      "codePostal": "75007",
+      "commune": "PARIS",
+      "latitude": 48.849332435,
+      "longitude": 2.3220751539
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 2,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  },
+  {
+    "id": "Q962489",
+    "siren": "479973513",
+    "naf": "64.20Z",
+    "nomSirene": "REXEL",
+    "trancheEffectif": "01",
+    "trancheEffectifLibelle": "1 ou 2",
+    "siege": {
+      "adresse": "13 BOULEVARD DU FORT DE VAUX 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS",
+      "latitude": 48.892716895,
+      "longitude": 2.3033979139
+    },
+    "methode": "nom-exact+siege-proche",
+    "confiance": 1,
+    "distanceSiegeKm": 0,
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/479973513",
+    "recupereLe": "2026-12-12",
+    "alertes": []
+  }
+]

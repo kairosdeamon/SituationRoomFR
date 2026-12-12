@@ -9,7 +9,7 @@ import { Table } from "@codegouvfr/react-dsfr/Table";
 import { AppHeader, AppFooter } from "@/components/AppChrome";
 import LayerPanel from "@/components/LayerPanel";
 import { genererBriefing } from "@/components/Briefing";
-import { formatCA, formatEffectif, type GraphData } from "@/lib/types";
+import { formatCA, formatEffectif, formatSiren, urlAnnuaire, type GraphData } from "@/lib/types";
 
 const MapView = dynamic(() => import("@/components/MapView"), {
   ssr: false,
@@ -34,6 +34,8 @@ export default function AccueilClient({ data }: { data: GraphData }) {
     [data.entreprises, actives]
   );
 
+  const rapproches = useMemo(() => data.entreprises.filter((e) => e.siren).length, [data.entreprises]);
+
   const lignes = useMemo(
     () =>
       [...visibles]
@@ -44,6 +46,14 @@ export default function AccueilClient({ data }: { data: GraphData }) {
           e.secteur,
           formatEffectif(e.employes),
           formatCA(e.chiffreAffaires),
+          e.siren ? (
+            <a key={`siren-${e.id}`} href={urlAnnuaire(e.siren)} target="_blank" rel="noreferrer">
+              {formatSiren(e.siren)}
+            </a>
+          ) : (
+            "n/d"
+          ),
+          e.naf ?? "n/d",
           <a key={e.id} href={e.wikidata} target="_blank" rel="noreferrer">
             {e.id}
           </a>
@@ -51,7 +61,7 @@ export default function AccueilClient({ data }: { data: GraphData }) {
     [visibles]
   );
 
-  const headers = ["Entreprise", "Secteur (Wikidata)", "Effectif", "Chiffre d'affaires", "ID"];
+  const headers = ["Entreprise", "Secteur (Wikidata)", "Effectif", "Chiffre d'affaires", "SIREN", "NAF", "ID"];
 
   return (
     <>
@@ -68,7 +78,8 @@ export default function AccueilClient({ data }: { data: GraphData }) {
           <Badge severity="info" noIcon>{data.entreprises.length} entreprises</Badge>
           <Badge severity="info" noIcon>{data.relations.length} relations</Badge>
           <Badge severity="info" noIcon>{data.filieres.length - 1} filières</Badge>
-          <Badge noIcon>Source : extraction Wikidata {new Date().getFullYear()}</Badge>
+          <Badge severity="info" noIcon>{rapproches} / {data.entreprises.length} rapprochées Sirene</Badge>
+          <Badge noIcon>Sources : Wikidata (CC0) · Recherche d&apos;Entreprises (Sirene)</Badge>
         </div>
 
         <CallOut

@@ -1,145 +1,312 @@
 "use client";
 
-import { useEffect, useMemo } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import * as maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import type { Entreprise, Filiere } from "@/lib/types";
+import { fondDePlan, POLICE_OSM, STYLE_GLOBE_SECOURS, STYLE_GLOBE_URL } from "@/lib/fond-de-plan";
+import { arcGrandCercle } from "@/lib/geo";
+import { configurerWorkerMapLibre } from "@/lib/maplibre-worker";
+import { CIEL, modificationsSombres } from "@/lib/style-sombre";
+import { formatSiren, urlAnnuaire, type Entreprise, type Filiere, type Relation } from "@/lib/types";
 
 type Props = {
   entreprises: Entreprise[];
   filieres: Filiere[];
   filieresActives: Set<string>;
+  /** « analyse » : carte plane sobre (DSFR) ; « situation » : globe sombre type console. */
+  mode?: "analyse" | "situation";
+  relations?: Relation[];
+  globe?: boolean;
+  liens?: boolean;
+  etiquettes?: boolean;
+  rotation?: boolean;
+  /** Incrémenter pour recentrer la vue sur la France. */
+  recentrage?: number;
+  onSelection?: (e: Entreprise | null) => void;
+  onRotationChange?: (actif: boolean) => void;
 };
 
+const SOURCE = "entreprises";
+const SOURCE_LIENS = "liens";
+const FRANCE = { center: [2.6, 46.8] as [number, number] };
+
+const versGeoJSON = (points: Entreprise[]) => ({
+  type: "FeatureCollection" as const,
+  features: points.map((e) => ({
+    type: "Feature" as const,
+    geometry: { type: "Point" as const, coordinates: [e.longitude as number, e.latitude as number] },
+    properties: {
+      id: e.id,
+      nom: e.nom,
+      secteur: e.secteur,
+      filiere: e.filiere,
+      employes: e.employes ?? 0,
+      siren: e.siren ?? "",
+      naf: e.naf ?? ""
+    }
+  }))
+});
+
+/** Arcs de grand cercle entre sièges des entreprises liées (relations internes au jeu de données). */
+function versArcs(entreprises: Entreprise[], relations: Relation[], actives: Set<string>) {
+  const parId = new Map(entreprises.map((e) => [e.id, e]));
+  const ok = (e?: Entreprise): e is Entreprise =>
+    !!e && e.latitude !== null && e.longitude !== null && actives.has(e.filiere);
+  return {
+    type: "FeatureCollection" as const,
+    features: relations.flatMap((r) => {
+      const a = parId.get(r.source);
+      const b = parId.get(r.cible);
+      if (!r.interne || !ok(a) || !ok(b)) return [];
+      return [{
+        type: "Feature" as const,
+        properties: { type: r.type },
+        geometry: {
+          type: "LineString" as const,
+          coordinates: arcGrandCercle([a.longitude as number, a.latitude as number], [b.longitude as number, b.latitude as number])
+        }
+      }];
+    })
+  };
+}
+
+/** Police des étiquettes : celle du style IGN s'il en déclare une, sinon celle du fallback OSM. */
+function policeDuStyle(map: maplibregl.Map): string[] {
+  for (const l of map.getStyle().layers ?? []) {
+    const f = (l.layout as Record<string, unknown> | undefined)?.["text-font"];
+    if (Array.isArray(f)) {
+      const liste = f[0] === "literal" ? f[1] : f;
+      if (Array.isArray(liste) && liste.every((x) => typeof x === "string")) return liste as string[];
+    }
+  }
+  return POLICE_OSM;
+}
+
+/** Contenu du popup construit via le DOM : les libellés Wikidata ne sont jamais injectés en HTML. */
+function contenuPopup(p: Record<string, unknown>): HTMLElement {
+  const racine = document.createElement("div");
+  const ligne = (texte: string, gras = false) => {
+    const el = document.createElement(gras ? "strong" : "span");
+    el.textContent = texte;
+    racine.append(el, document.createElement("br"));
+  };
+  const lien = (href: string, texte: string) => {
+    const a = document.createElement("a");
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noreferrer";
+    a.textContent = texte;
+    return a;
+  };
+  ligne(String(p.nom), true);
+  ligne(String(p.secteur));
+  ligne(`Effectif : ${Number(p.employes).toLocaleString("fr-FR")}`);
+  if (p.siren) ligne(`SIREN : ${formatSiren(String(p.siren))}${p.naf ? ` · NAF ${p.naf}` : ""}`);
+  racine.append(lien(`https://www.wikidata.org/wiki/${p.id}`, "Fiche Wikidata"));
+  if (p.siren) racine.append(" · ", lien(urlAnnuaire(String(p.siren)), "Annuaire des entreprises"));
+  return racine;
+}
+
 /**
- * Carte des établissements des entreprises (coordonnées de siège issues de Wikidata).
- * Fonds de plan : OpenStreetMap pour le squelette — à remplacer par les tuiles
- * vecteur de l'IGN Géoplateforme (service public, cf. docs/DATA.md).
+ * Carte des sièges d'entreprises (coordonnées Wikidata).
+ * - mode « analyse » : fond IGN (NEXT_PUBLIC_IGN_KEY) ou OSM, projection plane.
+ * - mode « situation » : globe sombre, étiquettes, arcs entre entreprises liées, rotation douce.
+ * La carte est créée une fois ; filtres et calques ne font que mettre à jour sources et propriétés.
  */
-export default function MapView({ entreprises, filieres, filieresActives }: Props) {
+export default function MapView({
+  entreprises, filieres, filieresActives, mode = "analyse", relations = [],
+  globe = true, liens = true, etiquettes = true, rotation = false, recentrage = 0,
+  onSelection, onRotationChange
+}: Props) {
+  const conteneur = useRef<HTMLDivElement>(null);
+  const carte = useRef<maplibregl.Map | null>(null);
+  const chargee = useRef(false);
+  const situation = mode === "situation";
+
   const points = useMemo(
-    () =>
-      entreprises.filter(
-        (e) =>
-          e.latitude !== null &&
-          e.longitude !== null &&
-          filieresActives.has(e.filiere)
-      ),
+    () => entreprises.filter((e) => e.latitude !== null && e.longitude !== null && filieresActives.has(e.filiere)),
     [entreprises, filieresActives]
   );
+  const arcs = useMemo(() => versArcs(entreprises, relations, filieresActives), [entreprises, relations, filieresActives]);
+
+  // dernières valeurs lisibles depuis les handlers sans recréer la carte
+  const etat = useRef({ points, arcs, entreprises, globe, liens, etiquettes, onSelection, onRotationChange });
+  etat.current = { points, arcs, entreprises, globe, liens, etiquettes, onSelection, onRotationChange };
 
   useEffect(() => {
+    if (!conteneur.current) return;
+    configurerWorkerMapLibre();
+    const style = situation ? STYLE_GLOBE_URL : fondDePlan().style;
     const map = new maplibregl.Map({
-      container: "sr-map",
-      style: {
-        version: 8,
-        sources: {
-          osm: {
-            type: "raster",
-            tiles: ["https://tile.openstreetmap.org/{z}/{x}/{y}.png"],
-            tileSize: 256,
-            attribution: "© OpenStreetMap contributors"
-          }
-        },
-        layers: [{ id: "fond", type: "raster", source: "osm" }]
-      },
-      center: [2.6, 46.8],
-      zoom: 5
+      container: conteneur.current,
+      style,
+      center: FRANCE.center,
+      zoom: situation ? 2.6 : 5,
+      attributionControl: { compact: true }
     });
-    map.addControl(new maplibregl.NavigationControl(), "bottom-right");
+    carte.current = map;
+    chargee.current = false;
+    map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "bottom-right");
 
-    const geojson = {
-      type: "FeatureCollection" as const,
-      features: points.map((e) => ({
-        type: "Feature" as const,
-        geometry: {
-          type: "Point" as const,
-          coordinates: [e.longitude as number, e.latitude as number]
-        },
-        properties: {
-          id: e.id,
-          nom: e.nom,
-          secteur: e.secteur,
-          filiere: e.filiere,
-          employes: e.employes ?? 0
+    const arreterRotation = () => etat.current.onRotationChange?.(false);
+    for (const ev of ["mousedown", "touchstart", "wheel"] as const) map.on(ev, arreterRotation);
+
+    // Si le fond principal est injoignable avant son chargement, repli sur le style de démonstration MapLibre.
+    let styleCharge = false;
+    let secoursUtilise = false;
+    map.on("error", (ev) => {
+      if (!situation || styleCharge || secoursUtilise) return;
+      secoursUtilise = true;
+      console.warn("Fond du globe indisponible, repli sur le style de démonstration MapLibre.", ev.error);
+      map.setStyle(STYLE_GLOBE_SECOURS);
+    });
+
+    // Installé à chaque chargement de style (le repli ci-dessus recharge un style : nos couches sont à remettre).
+    map.on("style.load", () => {
+      styleCharge = true;
+      if (map.getSource(SOURCE)) return;
+      if (situation) {
+        for (const m of modificationsSombres(map.getStyle().layers as never)) {
+          try {
+            if (m.type === "paint") map.setPaintProperty(m.id, m.prop as never, m.valeur as never);
+            else map.setLayoutProperty(m.id, m.prop as never, m.valeur as never);
+          } catch {
+            /* propriété non applicable à cette couche : on l'ignore */
+          }
         }
-      }))
-    };
+        map.setSky(CIEL as unknown as Parameters<maplibregl.Map["setSky"]>[0]);
+      }
+      map.addSource(SOURCE, { type: "geojson", data: versGeoJSON(etat.current.points) });
+      map.addSource(SOURCE_LIENS, { type: "geojson", data: etat.current.arcs });
 
-    map.on("load", () => {
-      map.addSource("entreprises", { type: "geojson", data: geojson });
+      const rayon = ["interpolate", ["linear"], ["sqrt", ["coalesce", ["get", "employes"], 0]], 70, 5, 800, 16];
+      const couleur = ["match", ["get", "filiere"], ...filieres.flatMap((f) => [f.id, f.couleur]), "#666666"];
 
-      const rayon = [
-        "interpolate",
-        ["linear"],
-        ["sqrt", ["coalesce", ["get", "employes"], 0]],
-        70,
-        5,
-        800,
-        16
-      ];
-      const couleur = [
-        "match",
-        ["get", "filiere"],
-        ...filieres.flatMap((f) => [f.id, f.couleur]),
-        "#666666"
-      ];
-      const couche = {
+      if (situation) {
+        map.addLayer({
+          id: "liens-arcs",
+          type: "line",
+          source: SOURCE_LIENS,
+          layout: { visibility: etat.current.liens ? "visible" : "none", "line-cap": "round" },
+          paint: {
+            "line-color": ["match", ["get", "type"], "propriétaire", "#ffb454", "#5dc0cf"],
+            "line-width": 1.4,
+            "line-opacity": 0.75
+          }
+        } as unknown as maplibregl.AddLayerObject);
+        map.addLayer({
+          id: "entreprises-halo",
+          type: "circle",
+          source: SOURCE,
+          paint: { "circle-radius": ["*", rayon, 2], "circle-color": couleur, "circle-opacity": 0.18, "circle-blur": 1 }
+        } as unknown as maplibregl.AddLayerObject);
+      }
+
+      map.addLayer({
         id: "entreprises-cercles",
         type: "circle",
-        source: "entreprises",
+        source: SOURCE,
         paint: {
           "circle-radius": rayon,
           "circle-color": couleur,
-          "circle-stroke-color": "#ffffff",
+          "circle-stroke-color": situation ? "#05080c" : "#ffffff",
           "circle-stroke-width": 1.5,
-          "circle-opacity": 0.9
+          "circle-opacity": 0.92
         }
-      } as unknown as maplibregl.AddLayerObject;
-      map.addLayer(couche);
+      } as unknown as maplibregl.AddLayerObject);
 
       map.addLayer({
         id: "entreprises-labels",
         type: "symbol",
-        source: "entreprises",
-        minzoom: 7,
+        source: SOURCE,
+        minzoom: situation ? 2.8 : 7,
         layout: {
+          visibility: etat.current.etiquettes ? "visible" : "none",
           "text-field": ["get", "nom"],
-          "text-font": ["Open Sans Bold", "Arial Unicode MS Bold"],
+          "text-font": policeDuStyle(map),
           "text-size": 11,
           "text-offset": [0, 1.2],
-          "text-anchor": "top"
+          "text-anchor": "top",
+          "symbol-sort-key": ["-", 0, ["get", "employes"]] // les plus grosses entreprises d'abord
         },
         paint: {
-          "text-halo-color": "#ffffff",
+          "text-color": situation ? "#f6f6f6" : "#161616",
+          "text-halo-color": situation ? "#05080c" : "#ffffff",
           "text-halo-width": 1.5
         }
-      });
+      } as unknown as maplibregl.AddLayerObject);
 
-      map.on("click", "entreprises-cercles", (ev: maplibregl.MapLayerMouseEvent) => {
-        const p = ev.features?.[0]?.properties;
-        if (!p) return;
-        new maplibregl.Popup({ maxWidth: "280px" })
-          .setLngLat(ev.lngLat)
-          .setHTML(
-            `<strong>${p.nom}</strong><br/>
-             ${p.secteur}<br/>
-             Effectif : ${Number(p.employes).toLocaleString("fr-FR")}<br/>
-             <a href="https://www.wikidata.org/wiki/${p.id}" target="_blank" rel="noreferrer">Fiche Wikidata</a>`
-          )
-          .addTo(map);
-      });
-
-      map.on("mouseenter", "entreprises-cercles", () => {
-        map.getCanvas().style.cursor = "pointer";
-      });
-      map.on("mouseleave", "entreprises-cercles", () => {
-        map.getCanvas().style.cursor = "";
-      });
+      if (situation) map.setProjection({ type: etat.current.globe ? "globe" : "mercator" });
+      chargee.current = true;
+      // les filtres ont pu changer pendant le chargement du style
+      (map.getSource(SOURCE) as maplibregl.GeoJSONSource).setData(versGeoJSON(etat.current.points));
+      (map.getSource(SOURCE_LIENS) as maplibregl.GeoJSONSource).setData(etat.current.arcs);
     });
 
-    return () => map.remove();
-  }, [points, filieres]);
+    // Enregistrés une fois : un changement de style (repli) ne les duplique pas.
+    map.on("click", (ev: maplibregl.MapMouseEvent) => {
+      if (!map.getLayer("entreprises-cercles")) return;
+      const f = map.queryRenderedFeatures(ev.point, { layers: ["entreprises-cercles"] })[0];
+      if (!f) return etat.current.onSelection?.(null);
+      const p = f.properties as Record<string, unknown>;
+      etat.current.onSelection?.(etat.current.entreprises.find((e) => e.id === p.id) ?? null);
+      new maplibregl.Popup({ maxWidth: "300px", className: situation ? "sr-popup-hud" : "sr-popup-clair" })
+        .setLngLat(ev.lngLat)
+        .setDOMContent(contenuPopup(p))
+        .addTo(map);
+    });
+    map.on("mouseenter", "entreprises-cercles", () => (map.getCanvas().style.cursor = "pointer"));
+    map.on("mouseleave", "entreprises-cercles", () => (map.getCanvas().style.cursor = ""));
 
-  return <div id="sr-map" className="sr-carte-conteneur" />;
+    return () => {
+      chargee.current = false;
+      carte.current = null;
+      map.remove();
+    };
+  }, [filieres, situation]);
+
+  useEffect(() => {
+    if (!chargee.current || !carte.current) return;
+    (carte.current.getSource(SOURCE) as maplibregl.GeoJSONSource | undefined)?.setData(versGeoJSON(points));
+    (carte.current.getSource(SOURCE_LIENS) as maplibregl.GeoJSONSource | undefined)?.setData(arcs);
+  }, [points, arcs]);
+
+  useEffect(() => {
+    const map = carte.current;
+    if (!chargee.current || !map || !situation) return;
+    map.setProjection({ type: globe ? "globe" : "mercator" });
+  }, [globe, situation]);
+
+  useEffect(() => {
+    const map = carte.current;
+    if (!chargee.current || !map) return;
+    if (map.getLayer("liens-arcs")) map.setLayoutProperty("liens-arcs", "visibility", liens ? "visible" : "none");
+    if (map.getLayer("entreprises-labels")) map.setLayoutProperty("entreprises-labels", "visibility", etiquettes ? "visible" : "none");
+  }, [liens, etiquettes]);
+
+  useEffect(() => {
+    if (recentrage > 0 && carte.current) carte.current.flyTo({ center: FRANCE.center, zoom: situation ? 4 : 5, duration: 1500 });
+  }, [recentrage, situation]);
+
+  // rotation douce du globe tant que l'utilisateur n'a pas touché la carte
+  useEffect(() => {
+    if (!situation || !rotation || !globe) return;
+    let actif = true;
+    let raf = 0;
+    const tick = () => {
+      const map = carte.current;
+      if (actif && map && chargee.current && !map.isMoving() && map.getZoom() < 4) {
+        const c = map.getCenter();
+        map.setCenter([c.lng + 0.08, c.lat]);
+      }
+      if (actif) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => {
+      actif = false;
+      cancelAnimationFrame(raf);
+    };
+  }, [situation, rotation, globe]);
+
+  return <div ref={conteneur} className="sr-carte-conteneur" />;
 }

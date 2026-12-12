@@ -14,6 +14,9 @@ export type Entreprise = {
   latitude: number | null;
   longitude: number | null;
   wikidata: string;
+  /** Rapprochement Sirene (data/sample/referentiel.json) — absent si non rapproché. */
+  siren?: string;
+  naf?: string;
 };
 
 export type Relation = {
@@ -42,3 +45,10 @@ export const formatCA = (ca: number | null): string => {
 
 export const formatEffectif = (n: number | null): string =>
   n === null ? "n/d" : n.toLocaleString("fr-FR");
+
+/** « 383474814 » → « 383 474 814 ». */
+export const formatSiren = (siren?: string): string =>
+  siren ? siren.replace(/(\d{3})(?=\d)/g, "$1 ") : "n/d";
+
+export const urlAnnuaire = (siren: string): string =>
+  `https://annuaire-entreprises.data.gouv.fr/entreprise/${siren}`;

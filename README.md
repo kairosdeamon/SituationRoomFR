@@ -21,7 +21,20 @@ npm run data:fetch   # extrait le jeu de données d'amorçage depuis Wikidata (S
 npm run dev          # http://localhost:3000
 ```
 
-Checks : `npm run typecheck` && `npm run build`.
+Checks : `npm run typecheck` && `npm test` && `npm run build`.
+
+### Variables d'environnement
+
+Aucune n'est obligatoire : le build et la preview fonctionnent sans clé. Voir [`.env.example`](.env.example).
+`NEXT_PUBLIC_IGN_KEY` (non vide) active le fond Plan IGN (Géoplateforme) ; sans elle, repli sur OpenStreetMap.
+
+### Rapprochement Sirene (SIREN / NAF)
+
+```
+npm run data:match   # ~1-2 min, API Recherche d'Entreprises (sans clé) → referentiel.json + journal-match.json
+```
+
+Seuls les noms strictement identiques sont retenus ; les cas ambigus ou partiels restent dans `data/sample/journal-match.json` pour revue manuelle.
 
 ## D'où viennent les données ?
 
@@ -60,3 +73,11 @@ serait hébergé ou endossé par une administration.
 
 Code : MIT (voir [LICENSE](LICENSE)).
 Données extraites : Wikidata (CC0), à citer selon la politique Wikimedia.
+
+
+### Situation room : globe et calques
+
+La situation room (`/situation`) affiche par défaut un **globe 3D** (MapLibre, projection globe) sur fond sombre, avec étiquettes, arcs de grand cercle entre entreprises liées et rotation douce jusqu'à la première interaction.
+Raccourcis : `C` carte · `G` graphe · `P` globe/plat · `L` liens · `E` étiquettes · `R` recentrer · `Échap` désélectionner.
+Le fond du globe est **100 % open source** : MapLibre GL JS + [OpenFreeMap](https://openfreemap.org) (tuiles vectorielles des données OpenStreetMap, schéma OpenMapTiles, sans clé), recoloré en sombre côté client (`src/lib/style-sombre.ts`). Attribution ajoutée automatiquement par MapLibre. Si le fond est injoignable, repli sur le style de démonstration de MapLibre. `NEXT_PUBLIC_FOND_GLOBE_STYLE_URL` permet de pointer un autre style, par exemple auto-hébergé (OpenFreeMap fournit des planisphères complets téléchargeables).
+La conception en couches activables avec compteurs s'inspire d'OSIRIS (MIT, https://github.com/simplifaisoul/osiris) ; aucun code n'en est repris, et ses couches sensibles (CCTV, Telegram, scans) ne sont volontairement pas reprises.
