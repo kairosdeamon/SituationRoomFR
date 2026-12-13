@@ -1,0 +1,79 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { calculerControle, calculerSouverainete } from "./controle.mjs";
+
+const src = [{ type: "wikidata", recupereLe: "2026-12-13" }];
+const cap = (sujet, cible, type, extra = {}) => ({ id: `${sujet}>${cible}`, categorie: "capital", type, sujet, cible, sources: src, confiance: 0.8, methode: "structure", ...extra });
+const ents = (...ids) => ids.map((id) => ({ id, nom: id, filiere: "f1", employes: 1000 }));
+const DATE = "2026-12-13";
+
+test("chaîne de contrôle : filiale → filiale → tête, part effective = produit des parts", () => {
+  const r = calculerControle({
+    entreprises: ents("QC"), date: DATE,
+    enonces: [cap("QB", "QC", "controle", { part: { exacte: 60 } }), cap("QA", "QB", "controle", { part: { exacte: 50.5 }, confiance: 0.9 })],
+    sirensConnus: new Set(["QA"])
+  });
+  assert.deepEqual(r.QC.chaine, ["QC", "QB", "QA"]);
+  assert.equal(r.QC.terminal, "groupe-tete");
+  assert.equal(r.QC.partEffective, 30.3);
+  assert.equal(r.QC.confiance, 0.8);
+  assert.equal(r.QC.pays, "FR");
+  assert.equal(r.QC.statut, "france");
+});
+
+test("une participation minoritaire ne contrôle pas (Dassault Aviation → Thales) : actionnaire non contrôlant", () => {
+  const r = calculerControle({ entreprises: ents("QT"), date: DATE, enonces: [cap("QD", "QT", "participation", { part: { exacte: 25 } })] });
+  assert.equal(r.QT.terminal, "inconnu");
+  assert.equal(r.QT.chaine.length, 1);
+  assert.deepEqual(r.QT.actionnairesNonControlants, [{ ref: "QD", part: { exacte: 25 }, libelle: null }]);
+});
+
+test("un énoncé terminé n'entre pas dans le calcul (historique = fiche seulement)", () => {
+  const r = calculerControle({ entreprises: ents("QF"), date: DATE, enonces: [cap("QK", "QF", "filiale", { debut: "2005", fin: "2013" })] });
+  assert.equal(r.QF.terminal, "inconnu");
+});
+
+test("deux contrôleurs distincts → co-contrôle ; cycle → inconnu", () => {
+  const co = calculerControle({ entreprises: ents("QX"), date: DATE, enonces: [cap("QA", "QX", "controle"), cap("QB", "QX", "controle")] });
+  assert.equal(co.QX.terminal, "co-controle");
+  assert.equal(co.QX.statut, "indetermine");
+  const cy = calculerControle({ entreprises: ents("QA"), date: DATE, enonces: [cap("QB", "QA", "filiale"), cap("QA", "QB", "filiale")] });
+  assert.equal(cy.QA.terminal, "inconnu");
+  assert.match(cy.QA.motif, /cycle/);
+});
+
+test("terminal confirmé par GLEIF : capital dispersé, personne physique, pays du groupe tête étranger", () => {
+  const lei = [
+    { id: "QA", lei: "L".repeat(20), pays: "FR", terminal: { categorie: "capital-disperse", groupeTete: null } },
+    { id: "QB", lei: "M".repeat(20), pays: "FR", terminal: { categorie: "personne-physique", raison: "NATURAL_PERSONS", groupeTete: { lei: "P".repeat(20), nom: "Holding", pays: "NL" } } },
+    { id: "QC", lei: "N".repeat(20), pays: "FR", terminal: { categorie: "groupe-tete", groupeTete: { lei: "G".repeat(20), nom: "Group Inc", pays: "US" } } }
+  ];
+  const enonces = [cap(`lei:${"G".repeat(20)}`, "QC", "controle", { base: "consolidation-comptable" })];
+  const r = calculerControle({ entreprises: ents("QA", "QB", "QC"), enonces, lei, date: DATE });
+  assert.equal(r.QA.statut, "capital-disperse");
+  assert.equal(r.QB.statut, "prive-non-nominatif");
+  assert.equal(r.QC.terminal, "groupe-tete");
+  assert.equal(r.QC.pays, "US");
+  assert.equal(r.QC.statut, "hors-ue");
+  assert.equal(r.QC.completude, 0.5);
+});
+
+test("gouvernance : indice listé, jamais un contrôleur", () => {
+  const gouv = { id: "g1", categorie: "gouvernance", type: "dirigeant-personne-morale", sujet: "siren:123456789", cible: "QS", sujetLibelle: "HOLDING X", qualite: "Président", sources: src, confiance: 0.6, methode: "structure" };
+  const r = calculerControle({ entreprises: ents("QS"), enonces: [gouv], date: DATE });
+  assert.equal(r.QS.terminal, "inconnu");
+  assert.deepEqual(r.QS.indicesGouvernance, [{ ref: "siren:123456789", libelle: "HOLDING X", qualite: "Président" }]);
+});
+
+test("souveraineté par filière : répartition, pondération par effectif, couverture", () => {
+  const entreprises = [{ id: "A", filiere: "f1", employes: 3000 }, { id: "B", filiere: "f1", employes: 1000 }, { id: "C", filiere: "f2", employes: 500 }];
+  const controle = { A: { statut: "france" }, B: { statut: "hors-ue" }, C: { statut: "indetermine" } };
+  const s = calculerSouverainete({ entreprises, controle, filieres: [{ id: "f1", nom: "F1" }, { id: "f2", nom: "F2" }, { id: "f3", nom: "F3" }] });
+  const f1 = s.parFiliere.find((f) => f.filiere === "f1");
+  assert.equal(f1.parStatut.france.pctEffectif, 75);
+  assert.equal(f1.parStatut["hors-ue"].pctN, 50);
+  assert.equal(f1.couverturePct, 100);
+  assert.equal(s.parFiliere.find((f) => f.filiere === "f2").couverturePct, 0);
+  assert.equal(s.parFiliere.some((f) => f.filiere === "f3"), false);
+  assert.equal(s.global.couverturePct, 66.7);
+});

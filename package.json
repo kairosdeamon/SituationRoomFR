@@ -10,7 +10,13 @@
     "typecheck": "tsc --noEmit",
     "data:fetch": "node scripts/fetch-wikidata.mjs",
     "data:match": "node scripts/match-sirene.mjs",
-    "test": "node --test \"scripts/**/*.test.mjs\""
+    "test": "node --test --test-timeout=60000 \"scripts/**/*.test.mjs\"",
+    "data:migrer": "node scripts/migrer-enonces.mjs",
+    "data:capital": "node scripts/enrichir-capital-wikidata.mjs",
+    "data:fiches": "node scripts/enrichir-sirene.mjs",
+    "data:gleif": "node scripts/gleif-controle.mjs",
+    "data:controle": "node scripts/calculer-controle.mjs",
+    "data:approvisionnement": "node scripts/importer-approvisionnement.mjs"
   },
   "dependencies": {
     "@codegouvfr/react-dsfr": "^1.36.2",

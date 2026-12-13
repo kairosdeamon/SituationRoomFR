@@ -81,3 +81,15 @@ La situation room (`/situation`) affiche par défaut un **globe 3D** (MapLibre, 
 Raccourcis : `C` carte · `G` graphe · `P` globe/plat · `L` liens · `E` étiquettes · `R` recentrer · `Échap` désélectionner.
 Le fond du globe est **100 % open source** : MapLibre GL JS + [OpenFreeMap](https://openfreemap.org) (tuiles vectorielles des données OpenStreetMap, schéma OpenMapTiles, sans clé), recoloré en sombre côté client (`src/lib/style-sombre.ts`). Attribution ajoutée automatiquement par MapLibre. Si le fond est injoignable, repli sur le style de démonstration de MapLibre. `NEXT_PUBLIC_FOND_GLOBE_STYLE_URL` permet de pointer un autre style, par exemple auto-hébergé (OpenFreeMap fournit des planisphères complets téléchargeables).
 La conception en couches activables avec compteurs s'inspire d'OSIRIS (MIT, https://github.com/simplifaisoul/osiris) ; aucun code n'en est repris, et ses couches sensibles (CCTV, Telegram, scans) ne sont volontairement pas reprises.
+
+
+### Chaîne de données v1 (énoncés, fiches, contrôle)
+
+```
+npm run data:migrer      # relations.json → enonces/wikidata.json (provenance, confiance, type)
+npm run data:capital     # parts et dates Wikidata (réseau)
+npm run data:fiches      # fiches Sirene, événements, dirigeants personnes morales (réseau)
+npm run data:gleif       # LEI et parents ultimes GLEIF (réseau, ~10-15 min)
+npm run data:controle    # contrôleur ultime et souveraineté par filière
+```
+API : `/api/enonces?surface=carte|graphe|fiche`, `/api/entreprise/{id}`, `/api/souverainete`. Spécification : [docs/SCHEMA.md](docs/SCHEMA.md).

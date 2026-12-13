@@ -1,0 +1,7199 @@
+[
+  {
+    "id": "capital:Q1052684>Q135438699",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1052684",
+    "cible": "Q135438699",
+    "cibleLibelle": "sevDesk GmbH",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1052684",
+        "identifiant": "P127 Q1052684→Q135438699",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1052684",
+        "identifiant": "P355 Q1052684→Q135438699",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1052684>Q72295531",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1052684",
+    "cible": "Q72295531",
+    "cibleLibelle": "Shine",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1052684",
+        "identifiant": "P355 Q1052684→Q72295531",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q111546>Q29109892",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q111546",
+    "cible": "Q29109892",
+    "cibleLibelle": "Ipsen (Ireland)",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q111546",
+        "identifiant": "P355 Q111546→Q29109892",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q111546>Q29109893",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q111546",
+    "cible": "Q29109893",
+    "cibleLibelle": "Ipsen (United Kingdom)",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q111546",
+        "identifiant": "P355 Q111546→Q29109893",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q111546>Q30269108",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q111546",
+    "cible": "Q30269108",
+    "cibleLibelle": "Ipsen",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q111546",
+        "identifiant": "P355 Q111546→Q30269108",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1127887>Q2663746",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1127887",
+    "cible": "Q2663746",
+    "cibleLibelle": "Canal+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1127887",
+        "identifiant": "P127 Q1127887→Q2663746",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1127887",
+        "identifiant": "P355 Q1127887→Q2663746",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1127887>Q689093",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1127887",
+    "cible": "Q689093",
+    "cibleLibelle": "Gameloft",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1127887",
+        "identifiant": "P127 Q1127887→Q689093",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1127887",
+        "identifiant": "P355 Q1127887→Q689093",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q126620187>Q134639158",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q126620187",
+    "cible": "Q134639158",
+    "cibleLibelle": "Comafranc",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q126620187",
+        "identifiant": "P355 Q126620187→Q134639158",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q126620187>Q134639424",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q126620187",
+    "cible": "Q134639424",
+    "cibleLibelle": "Compagnie Orleanaise de Matériel Électrique et Thermique Comet",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q126620187",
+        "identifiant": "P355 Q126620187→Q134639424",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q126620187>Q134639689",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q126620187",
+    "cible": "Q134639689",
+    "cibleLibelle": "Comtat & Allardet-Servent",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q126620187",
+        "identifiant": "P355 Q126620187→Q134639689",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q126620187>Q134646801",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q126620187",
+    "cible": "Q134646801",
+    "cibleLibelle": "Établissements Guiraud",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q126620187",
+        "identifiant": "P355 Q126620187→Q134646801",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q126620187>Q134646931",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q126620187",
+    "cible": "Q134646931",
+    "cibleLibelle": "Établissements Maillard",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q126620187",
+        "identifiant": "P355 Q126620187→Q134646931",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q126620187>Q134677284",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q126620187",
+    "cible": "Q134677284",
+    "cibleLibelle": "SAS Siehr",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q126620187",
+        "identifiant": "P355 Q126620187→Q134677284",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1329463>Q1130577",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1329463",
+    "cible": "Q1130577",
+    "cibleLibelle": "DC Shoes",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1329463",
+        "identifiant": "P355 Q1329463→Q1130577",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1329463>Q12399272",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1329463",
+    "cible": "Q12399272",
+    "cibleLibelle": "Roxy",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1329463",
+        "identifiant": "P127 Q1329463→Q12399272",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1329463>Q1327775",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1329463",
+    "cible": "Q1327775",
+    "cibleLibelle": "Element (marque)",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1329463",
+        "identifiant": "P355 Q1329463→Q1327775",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1329463>Q3445719",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1329463",
+    "cible": "Q3445719",
+    "cibleLibelle": "Roxy",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1329463",
+        "identifiant": "P355 Q1329463→Q3445719",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1329463>Q7278004",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1329463",
+    "cible": "Q7278004",
+    "cibleLibelle": "RVCA",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1329463",
+        "identifiant": "P355 Q1329463→Q7278004",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1329463>Q862718",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1329463",
+    "cible": "Q862718",
+    "cibleLibelle": "Billabong",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1329463",
+        "identifiant": "P355 Q1329463→Q862718",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q105700850",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q105700850",
+    "cibleLibelle": "Q105700850",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q105700850",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131255953",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131255953",
+    "cibleLibelle": "Fives Intralogistics S.P.A.",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131255953",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131641836",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131641836",
+    "cibleLibelle": "Fives Celes",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131641836",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131641837",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131641837",
+    "cibleLibelle": "Fives North American Combustion France Sas",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131641837",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131641838",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131641838",
+    "cibleLibelle": "Fives Pillard",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131641838",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131641840",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131641840",
+    "cibleLibelle": "Fives Stein",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131641840",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131642175",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131642175",
+    "cibleLibelle": "Fives Conveying",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131642175",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131642177",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131642177",
+    "cibleLibelle": "Fives Intralogistics Sas",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131642177",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131645347",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131645347",
+    "cibleLibelle": "Fives Machining",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131645347",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131645582",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131645582",
+    "cibleLibelle": "Fives Cinetic",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131645582",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131787920",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131787920",
+    "cibleLibelle": "Q131787920",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131787920",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131789111",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131789111",
+    "cibleLibelle": "Fives Maintenance",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131789111",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131808444",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131808444",
+    "cibleLibelle": "Fives Syleps",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131808444",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131809148",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131809148",
+    "cibleLibelle": "Fives Filling & Sealing",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131809148",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q131809680",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q131809680",
+    "cibleLibelle": "Fives Xcella",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q131809680",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q136807145",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1421914",
+    "cible": "Q136807145",
+    "cibleLibelle": "Range sensing conveyor package management system for measuring and controlling density of parcels on a conveyor",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P127 Q1421914→Q136807145",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q136807856",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1421914",
+    "cible": "Q136807856",
+    "cibleLibelle": "Multistage conveyor units for separating parcels",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P127 Q1421914→Q136807856",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q136807978",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1421914",
+    "cible": "Q136807978",
+    "cibleLibelle": "Conveyor with jam prevention diverter wheels",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P127 Q1421914→Q136807978",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q140772148",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1421914",
+    "cible": "Q140772148",
+    "cibleLibelle": "Rolling mill with cooling or lubricating device",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P127 Q1421914→Q140772148",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q140772206",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1421914",
+    "cible": "Q140772206",
+    "cibleLibelle": "Method for changing the rolls on a rolling mill",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P127 Q1421914→Q140772206",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q140772212",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1421914",
+    "cible": "Q140772212",
+    "cibleLibelle": "Device for drying a metal strip",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P127 Q1421914→Q140772212",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q30255786",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q30255786",
+    "cibleLibelle": "Fives Landis (United Kingdom)",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q30255786",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q3045837",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q3045837",
+    "cibleLibelle": "Fives ECL",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q3045837",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1421914>Q48754380",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q1421914",
+    "cible": "Q48754380",
+    "cibleLibelle": "Q48754380",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1421914",
+        "identifiant": "P355 Q1421914→Q48754380",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q1475312>Q794563",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q1475312",
+    "cible": "Q794563",
+    "cibleLibelle": "Groupe ADP",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q1475312",
+        "identifiant": "P127 Q1475312→Q794563",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q1041320",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q1041320",
+    "cibleLibelle": "Ubisoft Paris",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q1041320",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q107257663",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q107257663",
+    "cibleLibelle": "Ubisoft Blue Byte",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q107257663",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q113946210",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q113946210",
+    "cibleLibelle": "Ubisoft Odesa",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q113946210",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q15070370",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q15070370",
+    "cibleLibelle": "Ivory Tower",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q15070370",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q15635619",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q15635619",
+    "cibleLibelle": "Ubisoft Pune",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q15635619",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q15647504",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q15647504",
+    "cibleLibelle": "Ubisoft Film & Television",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q15647504",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q166953",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q166953",
+    "cibleLibelle": "RedLynx",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q166953",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q172323",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q172323",
+    "cibleLibelle": "Ubisoft Bucarest",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q172323",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q2083518",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q2083518",
+    "cibleLibelle": "Q2083518",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q2083518",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q2807996",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q2807996",
+    "cibleLibelle": "Ubisoft Milan",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q2807996",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q3040938",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q3040938",
+    "cibleLibelle": "Ubisoft Sao Paulo",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q3040938",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q3066925",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q3066925",
+    "cibleLibelle": "Q3066925",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q3066925",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q3087263",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q3087263",
+    "cibleLibelle": "FreeStyleGames",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q3087263",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q3143654",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q3143654",
+    "cibleLibelle": "Hybride Technologies",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q3143654",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q3547645",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q3547645",
+    "cibleLibelle": "Ubisoft Annecy",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q3547645",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q3547646",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q3547646",
+    "cibleLibelle": "Ubisoft Sofia",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q3547646",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q4052309",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q4052309",
+    "cibleLibelle": "Ubisoft Casablanca",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q4052309",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q4052312",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q4052312",
+    "cibleLibelle": "Ubisoft Singapour",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q4052312",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q4052313",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q4052313",
+    "cibleLibelle": "Q4052313",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q4052313",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q500799",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q500799",
+    "cibleLibelle": "Ubisoft Toronto",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q500799",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q514059",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q514059",
+    "cibleLibelle": "Nadeo",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q514059",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q51540919",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q51540919",
+    "cibleLibelle": "Q51540919",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q51540919",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q569343",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q569343",
+    "cibleLibelle": "Blue Byte Mainz",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q569343",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q610824",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q610824",
+    "cibleLibelle": "Ubisoft Kyiv",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q610824",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q6674337",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q6674337",
+    "cibleLibelle": "Q6674337",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q6674337",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q7269628",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q7269628",
+    "cibleLibelle": "Quazal",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q7269628",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q769354",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q769354",
+    "cibleLibelle": "Red Storm Entertainment",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q769354",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q7898372",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q7898372",
+    "cibleLibelle": "Q7898372",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q7898372",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q846884",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q846884",
+    "cibleLibelle": "Ubisoft Shanghai",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q846884",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q903621",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q903621",
+    "cibleLibelle": "Ubisoft Montréal",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q903621",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q93671170",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q93671170",
+    "cibleLibelle": "1492 Studio",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q93671170",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q93671484",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q93671484",
+    "cibleLibelle": "Blue Mammoth Games",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q93671484",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q93671545",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q93671545",
+    "cibleLibelle": "Green Panda Games",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q93671545",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q188273>Q945060",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q188273",
+    "cible": "Q945060",
+    "cibleLibelle": "Ubisoft Reflections",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q188273",
+        "identifiant": "P127 Q188273→Q945060",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q110680517",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q19951610",
+    "cible": "Q110680517",
+    "cibleLibelle": "MaiaSpace",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P355 Q19951610→Q110680517",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q113581567",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q113581567",
+    "cibleLibelle": "Q113581567",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q113581567",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q126874157",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q126874157",
+    "cibleLibelle": "Pyroalliance",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q126874157",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130454327",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130454327",
+    "cibleLibelle": "Method and device for the connection and linear separation of two elements stuck together",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130454327",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130454366",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130454366",
+    "cibleLibelle": "Patch antenna for equipping a spacecraft",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130454366",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130454869",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130454869",
+    "cibleLibelle": "Tank for a spacecraft engine",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130454869",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130455116",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130455116",
+    "cibleLibelle": "Regulating valve with integrated purge function",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130455116",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130455150",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130455150",
+    "cibleLibelle": "Multipoint separation system",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130455150",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130455168",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130455168",
+    "cibleLibelle": "Fire extinguisher",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130455168",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130455187",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130455187",
+    "cibleLibelle": "Supply system for supplying a rocket engine",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130455187",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130455246",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130455246",
+    "cibleLibelle": "Differential pressure sensor",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130455246",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130456283",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130456283",
+    "cibleLibelle": "Connection device with separation controlled by non-pyrotechnic thermal effect with reduced reaction time",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130456283",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130456286",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130456286",
+    "cibleLibelle": "Method and an installation for winding a pre-impregnated fabric strip onto a sloping surface",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130456286",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130456539",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130456539",
+    "cibleLibelle": "Local connection device with controlled separation comprising a multidirectional bonding layer",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130456539",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130456592",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130456592",
+    "cibleLibelle": "Modular interface system for an antenna reflector, in particular for an antenna of a space craft, such as a satellite, in particular",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130456592",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130457050",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130457050",
+    "cibleLibelle": "Pyrotechnical gas generator for an airbag",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130457050",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q130463004",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q130463004",
+    "cibleLibelle": "Difunctional biphenyl compounds, preparation, and uses",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q130463004",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q131106524",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q131106524",
+    "cibleLibelle": "Polyepoxidized biphenyl compounds, preparation and uses",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q131106524",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q131106616",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q131106616",
+    "cibleLibelle": "Pyrotechnic cut-off device",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q131106616",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q131851238",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q131851238",
+    "cibleLibelle": "Method for joining by bonding of parts, in particular composite parts having fibrous reinforcement",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q131851238",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q134573158",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q134573158",
+    "cibleLibelle": "Combustion chamber structure, particularly for a rocket engine",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q134573158",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q134573286",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q134573286",
+    "cibleLibelle": "Mounting assembly for a rocket engine and rocket",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q134573286",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q134573735",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q134573735",
+    "cibleLibelle": "Catalyst chamber with a catalyst bed embedded therein for a monopropellant thruster of a rocket engine",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q134573735",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q134574234",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q134574234",
+    "cibleLibelle": "Rocket propulsion system and method for operating a rocket propulsion system",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q134574234",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q28873015",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q28873015",
+    "cibleLibelle": "Europropulsion",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q28873015",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q2990202",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q19951610",
+    "cible": "Q2990202",
+    "cibleLibelle": "Compagnie industrielle des lasers",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P355 Q19951610→Q2990202",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q3060593",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q19951610",
+    "cible": "Q3060593",
+    "cibleLibelle": "Eurockot",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P355 Q19951610→Q3060593",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q30742191",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q30742191",
+    "cibleLibelle": "Regulus",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q30742191",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q309867",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q19951610",
+    "cible": "Q309867",
+    "cibleLibelle": "Arianespace",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q309867",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P355 Q19951610→Q309867",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q3488772",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q19951610",
+    "cible": "Q3488772",
+    "cibleLibelle": "Sodern",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q3488772",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P355 Q19951610→Q3488772",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q48774715",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q19951610",
+    "cible": "Q48774715",
+    "cibleLibelle": "Orbital Propulsion Centre",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P355 Q19951610→Q48774715",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q19951610>Q590589",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q19951610",
+    "cible": "Q590589",
+    "cibleLibelle": "Starsem",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q19951610",
+        "identifiant": "P127 Q19951610→Q590589",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q12716714",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q12716714",
+    "cibleLibelle": "Mama Shelter",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q12716714",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q1393345",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q1393345",
+    "cibleLibelle": "Fairmont Hotels and Resorts",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q1393345",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q1630895",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q1630895",
+    "cibleLibelle": "Hotel F1",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q1630895",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q16707754",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q16707754",
+    "cibleLibelle": "Norfolk Hotel",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q16707754",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q1700291",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q1700291",
+    "cibleLibelle": "FRHI Hotels & Resorts",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q1700291",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q1709809",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q1709809",
+    "cibleLibelle": "Mercure",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q1709809",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q18086674",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q18086674",
+    "cibleLibelle": "Potel et Chabot",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q18086674",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q1810868",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q1810868",
+    "cibleLibelle": "Lido",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q1810868",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q21188208",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q21188208",
+    "cibleLibelle": "Fairmont Sonoma Mission Inn & Spa",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q21188208",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q22976283",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q22976283",
+    "cibleLibelle": "hôtel de la Cité",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q22976283",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q2376935",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q2376935",
+    "cibleLibelle": "Tour Sequana",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q2376935",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q24039229",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q24039229",
+    "cibleLibelle": "The Hoxton",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q24039229",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q2823880",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q2823880",
+    "cibleLibelle": "Adagio",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q2823880",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q28404263",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q28404263",
+    "cibleLibelle": "40 Marsh Wall",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q28404263",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q3087291",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q3087291",
+    "cibleLibelle": "Free Time",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q3087291",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q3147425",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q3147425",
+    "cibleLibelle": "Ibis Styles",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q3147425",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q47503819",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q47503819",
+    "cibleLibelle": "25hours Hotels",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q47503819",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q52983914",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q52983914",
+    "cibleLibelle": "hôtel Ibis Erevan",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q52983914",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q6075716",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q6075716",
+    "cibleLibelle": "Rixos Hotels",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q6075716",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q691162",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q691162",
+    "cibleLibelle": "Mövenpick Hotels & Resorts",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q691162",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q7093629",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q7093629",
+    "cibleLibelle": "Onefinestay",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q7093629",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q749431",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q212599",
+    "cible": "Q749431",
+    "cibleLibelle": "Sofitel",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P355 Q212599→Q749431",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q7553760",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q7553760",
+    "cibleLibelle": "Sofitel Alger Hamma Garden",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q7553760",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q7553769",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q7553769",
+    "cibleLibelle": "Pullman Bangkok Hotel G",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q7553769",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q7829836",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q7829836",
+    "cibleLibelle": "Towers of Chevron Renaissance",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q7829836",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q84600897",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q84600897",
+    "cibleLibelle": "JO&JOE",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q84600897",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q85847658",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q85847658",
+    "cibleLibelle": "Thalassa Sea & Spa",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q85847658",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q212599>Q920166",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q212599",
+    "cible": "Q920166",
+    "cibleLibelle": "Ibis",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q212599",
+        "identifiant": "P127 Q212599→Q920166",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q111311088",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q111311088",
+    "cibleLibelle": "Centre méditerranéen de sociologie, de science politique et d’histoire",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q111311088",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131021286",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131021286",
+    "cibleLibelle": "Cassegrain telescope with a segmented focal plane",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131021286",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131023436",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131023436",
+    "cibleLibelle": "Fatty acid decarboxylase and its uses",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131023436",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131024206",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131024206",
+    "cibleLibelle": "Method for labeling specifically living bacteria comprising the use of modified non endogenous monosaccharide compounds",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131024206",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131024911",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131024911",
+    "cibleLibelle": "Organic electroluminescent device, compound and use thereof",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131024911",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131107136",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131107136",
+    "cibleLibelle": "Methods of boosting thymic regeneration in patients suffering from a thymic injury by using RANKL",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131107136",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131107363",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131107363",
+    "cibleLibelle": "Heterocyclic naphthoquinones derivatives for use in the treatment of cancers including Cushing disease",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131107363",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131107465",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131107465",
+    "cibleLibelle": "Method for producing a multicolour optoelectronic device comprising multiple photoactive materials and optoelectronic device thus produced",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131107465",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131107880",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131107880",
+    "cibleLibelle": "Xanthine derivatives and uses thereof as inhibitors of bromodomains of BET proteins",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131107880",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131351162",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131351162",
+    "cibleLibelle": "Xanthine derivative inhibitors of BET proteins",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131351162",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131467516",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131467516",
+    "cibleLibelle": "Method of modulating epileptogenicity in a patient's brain",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131467516",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q131756120",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q131756120",
+    "cibleLibelle": "Method for labeling specifically living microorganisms comprising the use of modified monosaccharide compounds",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q131756120",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q140379700",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2302586",
+    "cible": "Q140379700",
+    "cibleLibelle": "Antibodies having specificity to Nectin-4 and uses thereof",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P127 Q2302586→Q140379700",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q16508582",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q16508582",
+    "cibleLibelle": "Laboratoire des sciences de l'information et des systèmes",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q16508582",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q16643728",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q16643728",
+    "cibleLibelle": "Institut des mondes africains",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q16643728",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q16652995",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q16652995",
+    "cibleLibelle": "Laboratoire de mécanique et d'acoustique",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q16652995",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q2945402",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q2945402",
+    "cibleLibelle": "centre de recherche en cancérologie de Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q2945402",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q2945983",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q2945983",
+    "cibleLibelle": "OpenEdition Center",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q2945983",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261323",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261323",
+    "cibleLibelle": "INMED",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261323",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261379",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261379",
+    "cibleLibelle": "Institut de Biologie du Développement Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261379",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261393",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261393",
+    "cibleLibelle": "Institut de Recherche sur les Phénomènes Hors Équilibre",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261393",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261463",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261463",
+    "cibleLibelle": "Institut de Chimie Radicalaire",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261463",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261469",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261469",
+    "cibleLibelle": "INT",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261469",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261471",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261471",
+    "cibleLibelle": "INS",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261471",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261578",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261578",
+    "cibleLibelle": "Laboratoire d'Informatique Fondamentale de Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261578",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261587",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261587",
+    "cibleLibelle": "Laboratoire de Neurosciences Cognitives",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261587",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30261606",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30261606",
+    "cibleLibelle": "Groupement de Recherche en Économie Quantitative d'Aix-Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30261606",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262128",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262128",
+    "cibleLibelle": "Laboratoire de psychologie cognitive",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262128",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262160",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262160",
+    "cibleLibelle": "AFMB",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262160",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262173",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262173",
+    "cibleLibelle": "Bioénergétique et Ingénierie des Protéines",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262173",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262242",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262242",
+    "cibleLibelle": "Centre de Recherche en Neurobiologie - Neurophysiologie de Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262242",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262256",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262256",
+    "cibleLibelle": "Fédération de recherche photovoltaïque",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262256",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262258",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262258",
+    "cibleLibelle": "Génétique et Immunologie des Maladies Parasitaires",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262258",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262259",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262259",
+    "cibleLibelle": "Génétique Médicale & Génomique Fonctionnelle",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262259",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262263",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262263",
+    "cibleLibelle": "Laboratoire Chimie Environnement",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262263",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262302",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262302",
+    "cibleLibelle": "Physique des interactions ioniques et moléculaires",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262302",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262337",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262337",
+    "cibleLibelle": "Laboratoire de Neurosciences Intégratives et Adaptatives",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262337",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262343",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262343",
+    "cibleLibelle": "LAMPEA",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262343",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262367",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262367",
+    "cibleLibelle": "Institut Universitaire des Systèmes Thermiques Industriels",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262367",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262410",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262410",
+    "cibleLibelle": "Neurobiologie des Interactions Cellulaires et Neurophysiopathologie",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262410",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262423",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262423",
+    "cibleLibelle": "Sciences Economiques & Sociales de la Santé & Traitement de l'Information Médicale",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262423",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262459",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262459",
+    "cibleLibelle": "Centre Paul-Albert Février",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262459",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262474",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262474",
+    "cibleLibelle": "Unité de Neurobiologie des canaux Ioniques et de la Synapse",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262474",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262492",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262492",
+    "cibleLibelle": "Unité de Recherche sur les Maladies Infectieuses et Tropicales Emergentes",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262492",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30262669",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30262669",
+    "cibleLibelle": "Service de biologie végétale et microbiologie environnementales",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30262669",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30264814",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30264814",
+    "cibleLibelle": "Centre de physique théorique",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30264814",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30264835",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30264835",
+    "cibleLibelle": "Laboratoire de Chimie Bactérienne",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30264835",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30264841",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30264841",
+    "cibleLibelle": "Centre Camille Jullian",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30264841",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30265181",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30265181",
+    "cibleLibelle": "Centre de physique des particules de Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30265181",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30265862",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30265862",
+    "cibleLibelle": "Institut Pythéas Observatoire des Sciences de l’Univers",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30265862",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30267033",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30267033",
+    "cibleLibelle": "I2M",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30267033",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30274355",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30274355",
+    "cibleLibelle": "Institut de recherche sur l'architecture antique",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30274355",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q30295259",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q30295259",
+    "cibleLibelle": "Institut des Sciences Moléculaires de Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q30295259",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q3151741",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q3151741",
+    "cibleLibelle": "Institut Fresnel",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q3151741",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q3214382",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q3214382",
+    "cibleLibelle": "Laboratoire Parole et Langage",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q3214382",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q3214412",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q3214412",
+    "cibleLibelle": "Laboratoire d'astrophysique de Marseille",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q3214412",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q3497442",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q3497442",
+    "cibleLibelle": "Station marine d'Endoume",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q3497442",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2302586>Q5062335",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2302586",
+    "cible": "Q5062335",
+    "cibleLibelle": "Centre d'immunologie de Marseille-Luminy",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2302586",
+        "identifiant": "P355 Q2302586→Q5062335",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2311>Q136564607",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2311",
+    "cible": "Q136564607",
+    "cibleLibelle": "Project Bromo",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2311",
+        "identifiant": "P127 Q2311→Q136564607",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2311>Q155573",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2311",
+    "cible": "Q155573",
+    "cibleLibelle": "Airbus Helicopters",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2311",
+        "identifiant": "P355 Q2311→Q155573",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2311>Q19951610",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2311",
+    "cible": "Q19951610",
+    "cibleLibelle": "ArianeGroup",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2311",
+        "identifiant": "P127 Q2311→Q19951610",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q1032455",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q1032455",
+    "cibleLibelle": "Canal+ Film",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q1032455",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q1032458",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q1032458",
+    "cibleLibelle": "Canal+ Premium",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q1032458",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q1032540",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2663746",
+    "cible": "Q1032540",
+    "cibleLibelle": "Canal+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P355 Q2663746→Q1032540",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q106189405",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q106189405",
+    "cibleLibelle": "A+ Ivoire",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q106189405",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q113834002",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q113834002",
+    "cibleLibelle": "Canal+ Foot",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q113834002",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q113834004",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q113834004",
+    "cibleLibelle": "Canal+ Grand Écran",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q113834004",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q117865853",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q117865853",
+    "cibleLibelle": "Canal+ Docs",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q117865853",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q117884417",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q117884417",
+    "cibleLibelle": "Canal+ Décalé",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q117884417",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q118109268",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q118109268",
+    "cibleLibelle": "Canal+ Family",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q118109268",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q122462917",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q122462917",
+    "cibleLibelle": "Canal+ Box Office",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q122462917",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q125936151",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q125936151",
+    "cibleLibelle": "Ciné+ OCS",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q125936151",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q126718",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q126718",
+    "cibleLibelle": "Seasons",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q126718",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q127344164",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q127344164",
+    "cibleLibelle": "Société d'exploitation d'un service d'information",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q127344164",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q14885191",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q14885191",
+    "cibleLibelle": "Canal+ Séries",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q14885191",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q16678046",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2663746",
+    "cible": "Q16678046",
+    "cibleLibelle": "Studio Bagel",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q16678046",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P355 Q2663746→Q16678046",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q1952735",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q1952735",
+    "cibleLibelle": "CStar",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q1952735",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q1992956",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q1992956",
+    "cibleLibelle": "Canal+ Kids",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q1992956",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2348060",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2348060",
+    "cibleLibelle": "Jimmy",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2348060",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2450848",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2663746",
+    "cible": "Q2450848",
+    "cibleLibelle": "StudioCanal",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2450848",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P355 Q2663746→Q2450848",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2595367",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2595367",
+    "cibleLibelle": "Ciné+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2595367",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2595472",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2595472",
+    "cibleLibelle": "Canal+ Sport 360",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2595472",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2595482",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2595482",
+    "cibleLibelle": "Canal+ Cinéma(s)",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2595482",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2596455",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2663746",
+    "cible": "Q2596455",
+    "cibleLibelle": "Canal+ Thématiques",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2596455",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P355 Q2663746→Q2596455",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2832372",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2832372",
+    "cibleLibelle": "Ale Kino+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2832372",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q28493748",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2663746",
+    "cible": "Q28493748",
+    "cibleLibelle": "Canal+ Brand Solutions",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P355 Q2663746→Q28493748",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2935820",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2935820",
+    "cibleLibelle": "Canal+ 3D",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2935820",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2935838",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2935838",
+    "cibleLibelle": "Canal+ France",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2935838",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2935848",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2935848",
+    "cibleLibelle": "Canal+ Horizons",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2935848",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2935852",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2663746",
+    "cible": "Q2935852",
+    "cibleLibelle": "Canal+ International",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P355 Q2663746→Q2935852",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2935863",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2935863",
+    "cibleLibelle": "Canal+ Sport",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2935863",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2973047",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2973047",
+    "cibleLibelle": "OCS",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2973047",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q2991527",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q2991527",
+    "cibleLibelle": "Comédie+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q2991527",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3006857",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3006857",
+    "cibleLibelle": "Cuisine+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3006857",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3011095",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3011095",
+    "cibleLibelle": "C8",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3011095",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3029390",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3029390",
+    "cibleLibelle": "Direct Star",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3029390",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3035625",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3035625",
+    "cibleLibelle": "Canal+ Domo",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3035625",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3076463",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3076463",
+    "cibleLibelle": "Foot+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3076463",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3083542",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3083542",
+    "cibleLibelle": "CNews",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3083542",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3110143",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3110143",
+    "cibleLibelle": "Golf+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3110143",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3144086",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3144086",
+    "cibleLibelle": "Hyper+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3144086",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3150867",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3150867",
+    "cibleLibelle": "Infosport+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3150867",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3200200",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3200200",
+    "cibleLibelle": "Canal+ Kuchnia",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3200200",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3278535",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3278535",
+    "cibleLibelle": "Maison+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3278535",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3314997",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3314997",
+    "cibleLibelle": "MiniMini+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3314997",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3347517",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3347517",
+    "cibleLibelle": "OCS",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3347517",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3391577",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3391577",
+    "cibleLibelle": "Planète+ Crime",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3391577",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3391579",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3391579",
+    "cibleLibelle": "Planète+ Aventure",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3391579",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3391580",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3391580",
+    "cibleLibelle": "Planète+ Thalassa",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3391580",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3452814",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3452814",
+    "cibleLibelle": "Rugby+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3452814",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3493799",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3493799",
+    "cibleLibelle": "Sport+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3493799",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3512258",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3512258",
+    "cibleLibelle": "TNTSAT",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3512258",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q3517345",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q3517345",
+    "cibleLibelle": "Teletoon+ Polska",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q3517345",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q48750327",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q48750327",
+    "cibleLibelle": "Polar+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q48750327",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q48754648",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q48754648",
+    "cibleLibelle": "Canal+ International",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q48754648",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q531982",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q531982",
+    "cibleLibelle": "Planète+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q531982",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q55391931",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q2663746",
+    "cible": "Q55391931",
+    "cibleLibelle": "Viaplay Group",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q55391931",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P355 Q2663746→Q55391931",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q55595902",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q55595902",
+    "cibleLibelle": "Europe 2 Pop TV",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q55595902",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q769689",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q769689",
+    "cibleLibelle": "Télétoon+",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q769689",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q7881716",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q7881716",
+    "cibleLibelle": "Canal+ Sport",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q7881716",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q85798415",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q85798415",
+    "cibleLibelle": "SPI International",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q85798415",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q86667138",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q86667138",
+    "cibleLibelle": "Canal+ Sport Week-end",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q86667138",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q86725384",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q86725384",
+    "cibleLibelle": "Q86725384",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q86725384",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q2663746>Q97366585",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q2663746",
+    "cible": "Q97366585",
+    "cibleLibelle": "MyCanal",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q2663746",
+        "identifiant": "P127 Q2663746→Q97366585",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q275623>Q6746",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q275623",
+    "cible": "Q6746",
+    "cibleLibelle": "Citroën",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q275623",
+        "identifiant": "P355 Q275623→Q6746",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q140323771",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q140323771",
+    "cibleLibelle": "Q140323771",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q140323771",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q17265920",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q17265920",
+    "cibleLibelle": "Leetchi",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q17265920",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q18086104",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q18086104",
+    "cibleLibelle": "Arkéa Assistance",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q18086104",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q3078567",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3006236",
+    "cible": "Q3078567",
+    "cibleLibelle": "Fortuneo",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q3078567",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P355 Q3006236→Q3078567",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q3195884",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q3195884",
+    "cibleLibelle": "Keytrade Bank",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q3195884",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q3409356",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q3409356",
+    "cibleLibelle": "Younited Credit",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q3409356",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q48746345",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q48746345",
+    "cibleLibelle": "Sofiouest",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q48746345",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q56303167",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q56303167",
+    "cibleLibelle": "Paylib",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q56303167",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q56312082",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q56312082",
+    "cibleLibelle": "Max",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q56312082",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3006236>Q86678601",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3006236",
+    "cible": "Q86678601",
+    "cibleLibelle": "Schelcher Prince",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3006236",
+        "identifiant": "P127 Q3006236→Q86678601",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q309084>Q688893",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q309084",
+    "cible": "Q688893",
+    "cibleLibelle": "ALSTOM Transportation Germany",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q309084",
+        "identifiant": "P355 Q309084→Q688893",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q309084",
+        "identifiant": "P127 Q309084→Q688893",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q132114916",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q132114916",
+    "cibleLibelle": "Mondoffice France",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q132114916",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q132114916",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q139834524",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q139834524",
+    "cibleLibelle": "Morplan",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q139834524",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q139834524",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q139859592",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q139859592",
+    "cibleLibelle": "Cenpac",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q139859592",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140162104",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140162104",
+    "cibleLibelle": "Raja Belgique",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140162104",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140162104",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140169731",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140169731",
+    "cibleLibelle": "Raja Royaume-Uni",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140169731",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140169731",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140172841",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140172841",
+    "cibleLibelle": "Raja Allemagne",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140172841",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140172841",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140184472",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140184472",
+    "cibleLibelle": "Raja Italie",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140184472",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140184472",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140185063",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140185063",
+    "cibleLibelle": "Raja Espagne",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140185063",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140185063",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140231570",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140231570",
+    "cibleLibelle": "Mondoffice Espagne",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140231570",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140231570",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140288103",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140288103",
+    "cibleLibelle": "Raja Hongrie",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140288103",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140288103",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140332194",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140332194",
+    "cibleLibelle": "RAJA Suède",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140332194",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140332194",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140332248",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140332248",
+    "cibleLibelle": "RAJA Norvège",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140332248",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140332248",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140353966",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140353966",
+    "cibleLibelle": "Mondoffice Italie",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140353966",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140353966",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140362890",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140362890",
+    "cibleLibelle": "Viking",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140362890",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140362890",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140593590",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140593590",
+    "cibleLibelle": "Raja Danemark",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140593590",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140593590",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140593698",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140593698",
+    "cibleLibelle": "Rajapack Pologne",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q140593698",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140593698",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q140884391",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q140884391",
+    "cibleLibelle": "Q140884391",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q140884391",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q141711673",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q141711673",
+    "cibleLibelle": "Raja Pays-Bas",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q141711673",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q141711673",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3417934>Q20746349",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3417934",
+    "cible": "Q20746349",
+    "cibleLibelle": "Viking Direct",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P127 Q3417934→Q20746349",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3417934",
+        "identifiant": "P355 Q3417934→Q20746349",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3551621>Q131438206",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3551621",
+    "cible": "Q131438206",
+    "cibleLibelle": "System for treatment by photodynamic therapy of a cavity of a patient's body and method for preparation of such system",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3551621",
+        "identifiant": "P127 Q3551621→Q131438206",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3551621>Q28041254",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q3551621",
+    "cible": "Q28041254",
+    "cibleLibelle": "Lilliad Learning Center Innovation",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3551621",
+        "identifiant": "P127 Q3551621→Q28041254",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q3551621>Q3402591",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q3551621",
+    "cible": "Q3402591",
+    "cibleLibelle": "Presses universitaires du Septentrion",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q3551621",
+        "identifiant": "P355 Q3551621→Q3402591",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q111415006",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q111415006",
+    "cibleLibelle": "Laboratoire Lorrain de Chimie Moléculaire",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q111415006",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q125876521",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q4173330",
+    "cible": "Q125876521",
+    "cibleLibelle": "Method for process analysis",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P127 Q4173330→Q125876521",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q132797172",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q4173330",
+    "cible": "Q132797172",
+    "cibleLibelle": "Pulsar",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P127 Q4173330→Q132797172",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q16507426",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q16507426",
+    "cibleLibelle": "centre de recherches pétrographiques et géochimiques",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q16507426",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q24731172",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q24731172",
+    "cibleLibelle": "Laboratoire Matériaux, Optique, Photonique et Systèmes",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q24731172",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q2845219",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q2845219",
+    "cibleLibelle": "Analyse et traitement informatique de la langue française",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q2845219",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q2945401",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q2945401",
+    "cibleLibelle": "CRAN",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q2945401",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30261346",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30261346",
+    "cibleLibelle": "Institut Jean-Lamour",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30261346",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30261377",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30261377",
+    "cibleLibelle": "Institut Élie-Cartan de Lorraine",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30261377",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30261564",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30261564",
+    "cibleLibelle": "Bureau d'économie théorique et appliquée",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30261564",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30261585",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30261585",
+    "cibleLibelle": "Laboratoire de Chimie Physique et Microbiologie pour les Matériaux et l'Environnement",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30261585",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30261598",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30261598",
+    "cibleLibelle": "Laboratoire Énergies & Mécanique Théorique et Appliquée",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30261598",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262136",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262136",
+    "cibleLibelle": "LRGP",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262136",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262145",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262145",
+    "cibleLibelle": "Maison des Sciences sociales et des Humanités Lorraine",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262145",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262190",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262190",
+    "cibleLibelle": "Laboratoire Interdisciplinaire des Environnements Continentaux",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262190",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262205",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262205",
+    "cibleLibelle": "Centre d'Investigation clinique plurithématique Pierre Drouin",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262205",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262278",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262278",
+    "cibleLibelle": "Ingénierie Moléculaire, Cellulaire et Physiopathologie",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262278",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262304",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262304",
+    "cibleLibelle": "Laboratoire de Cristallographie, Résonance Magnétique et Modélisations",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262304",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262486",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262486",
+    "cibleLibelle": "Écologie et Écophysiologie Forestières",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262486",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30262491",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30262491",
+    "cibleLibelle": "Laboratoire Sols et Environnement",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30262491",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30267170",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30267170",
+    "cibleLibelle": "Labex ARBRE",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30267170",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30274347",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30274347",
+    "cibleLibelle": "Diplomatique",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30274347",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q30274354",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q30274354",
+    "cibleLibelle": "Institut de linguistique française",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q30274354",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q3117751",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q3117751",
+    "cibleLibelle": "Groupe de recherche en électrotechnique et électronique de Nancy",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q3117751",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q3214499",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q3214499",
+    "cibleLibelle": "Laboratoire lorrain de recherche en informatique et ses applications",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q3214499",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q4173330>Q36875379",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q4173330",
+    "cible": "Q36875379",
+    "cibleLibelle": "Zone Atelier Moselle",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q4173330",
+        "identifiant": "P355 Q4173330→Q36875379",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q460487>Q1161666",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q460487",
+    "cible": "Q1161666",
+    "cibleLibelle": "Thales",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q460487",
+        "identifiant": "P355 Q460487→Q1161666",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q460487",
+        "identifiant": "P127 Q460487→Q1161666",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q109042505",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q55849612",
+    "cible": "Q109042505",
+    "cibleLibelle": "Laboratoire de physique des deux infinis Irène-Joliot-Curie",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P355 Q55849612→Q109042505",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q109583955",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q55849612",
+    "cible": "Q109583955",
+    "cibleLibelle": "Centre Borelli",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P355 Q55849612→Q109583955",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q109587149",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q55849612",
+    "cible": "Q109587149",
+    "cibleLibelle": "Cohortes épidémiologiques en population",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P355 Q55849612→Q109587149",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q109621117",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q55849612",
+    "cible": "Q109621117",
+    "cibleLibelle": "Médicaments et technologies pour la santé",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P355 Q55849612→Q109621117",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q109621801",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q55849612",
+    "cible": "Q109621801",
+    "cibleLibelle": "Stabilité génétique, cellules souches et radiations",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P355 Q55849612→Q109621801",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q112630626",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q112630626",
+    "cibleLibelle": "De humani corporis fabrica libri septem",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q112630626",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131106408",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131106408",
+    "cibleLibelle": "Method for preparing porous scaffold for tissue engineering, cell culture and cell delivery",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131106408",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131106912",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131106912",
+    "cibleLibelle": "Selective organic cation transporters inhibitors for the treatment of depressive disorders",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131106912",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131173124",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131173124",
+    "cibleLibelle": "Amphiphilic and mesogenic organic dyes for tailor-made reflective low-dimensional materials",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131173124",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131173130",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131173130",
+    "cibleLibelle": "Compounds and their use as selective inhibitors of caspase-2",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131173130",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131183986",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131183986",
+    "cibleLibelle": "Radio frequency oscillator",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131183986",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131283515",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131283515",
+    "cibleLibelle": "Structure comprising a strained semiconductor layer on a heat sink",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131283515",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131287735",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131287735",
+    "cibleLibelle": "Polymers, methods for preparing same, and uses thereof particularly for metal capture",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131287735",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131311295",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131311295",
+    "cibleLibelle": "Microbiota composition, as a marker of responsiveness to chemotherapy, and use of microbial modulators (pre-, pro- or synbiotics) for improving the ef",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131311295",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131311313",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131311313",
+    "cibleLibelle": "Anti-dengue vaccines and antibodies",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131311313",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131467303",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131467303",
+    "cibleLibelle": "Compositions useful for mucosal healing",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131467303",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131467309",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131467309",
+    "cibleLibelle": "Methods for predicting the survival time of patients suffering from a lung cancer",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131467309",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131467424",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131467424",
+    "cibleLibelle": "Use of a cyclic tripeptide for improving cellular energy metabolism",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131467424",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131467442",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131467442",
+    "cibleLibelle": "Immunological signatures and parameters predicting therapeutic responses to anti-TNF therapy",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131467442",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131467455",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131467455",
+    "cibleLibelle": "Methods for predicting the survival time and treatment responsiveness of a patient suffering from a solid cancer with a signature of at least 7 genes",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131467455",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131467576",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131467576",
+    "cibleLibelle": "Compositions comprising secreted extracellular vesicles of cells expressing NFATC4 useful for the treatment of cancer",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131467576",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131755914",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131755914",
+    "cibleLibelle": "Cryogenic device for magnetic resonance imagery scanner and magnetic resonance imagery assembly comprising such cryogenic device",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131755914",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131756089",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131756089",
+    "cibleLibelle": "System for measuring the absorption of a laser emission by a sample",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131756089",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q131756120",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q131756120",
+    "cibleLibelle": "Method for labeling specifically living microorganisms comprising the use of modified monosaccharide compounds",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q131756120",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q133521608",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q133521608",
+    "cibleLibelle": "Microfluidic device for controlling the geometry of living bodies",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q133521608",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q140379774",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q55849612",
+    "cible": "Q140379774",
+    "cibleLibelle": "Allergen desensitization method",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P127 Q55849612→Q140379774",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q28494051",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q55849612",
+    "cible": "Q28494051",
+    "cibleLibelle": "Astrophysique, interprétation, modélisation",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P355 Q55849612→Q28494051",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q55849612>Q30263348",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q55849612",
+    "cible": "Q30263348",
+    "cibleLibelle": "Institut Necker Enfants Malades",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q55849612",
+        "identifiant": "P355 Q55849612→Q30263348",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q6686>Q115804008",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q6686",
+    "cible": "Q115804008",
+    "cibleLibelle": "Ampère",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q6686",
+        "identifiant": "P127 Q6686→Q115804008",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q6686",
+        "identifiant": "P355 Q6686→Q115804008",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q1075773",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q683146",
+    "cible": "Q1075773",
+    "cibleLibelle": "ChoicePoint",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P355 Q683146→Q1075773",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q22908985",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q683146",
+    "cible": "Q22908985",
+    "cibleLibelle": "HPCC Systems",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P355 Q683146→Q22908985",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q3256542",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q683146",
+    "cible": "Q3256542",
+    "cibleLibelle": "Litec",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P127 Q683146→Q3256542",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q5164429",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q683146",
+    "cible": "Q5164429",
+    "cibleLibelle": "Construction Law Journal",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P127 Q683146→Q5164429",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q5172432",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q683146",
+    "cible": "Q5172432",
+    "cibleLibelle": "Corporate Rescue and Insolvency Journal",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P127 Q683146→Q5172432",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q6502903",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q683146",
+    "cible": "Q6502903",
+    "cibleLibelle": "Law360",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P127 Q683146→Q6502903",
+        "recupereLe": "2026-12-13"
+      },
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P355 Q683146→Q6502903",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.85,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q6537889",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q683146",
+    "cible": "Q6537889",
+    "cibleLibelle": "LexisNexis Butterworths",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P355 Q683146→Q6537889",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q683146>Q7689510",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q683146",
+    "cible": "Q7689510",
+    "cibleLibelle": "Taxation",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q683146",
+        "identifiant": "P127 Q683146→Q7689510",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q762953>Q112178344",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q762953",
+    "cible": "Q112178344",
+    "cibleLibelle": "Perenco France",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q762953",
+        "identifiant": "P355 Q762953→Q112178344",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q806950>Q124041591",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q806950",
+    "cible": "Q124041591",
+    "cibleLibelle": "succursale de la Banque de France de Villefranche-de-Rouergue",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q806950",
+        "identifiant": "P127 Q806950→Q124041591",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q806950>Q141818041",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q806950",
+    "cible": "Q141818041",
+    "cibleLibelle": "Hôtel Rousseau (Versailles)",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q806950",
+        "identifiant": "P127 Q806950→Q141818041",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q806950>Q1643072",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q806950",
+    "cible": "Q1643072",
+    "cibleLibelle": "hôtel Gaillard",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q806950",
+        "identifiant": "P127 Q806950→Q1643072",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q806950>Q18785459",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q806950",
+    "cible": "Q18785459",
+    "cibleLibelle": "Assurance banque épargne Info service",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q806950",
+        "identifiant": "P127 Q806950→Q18785459",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q806950>Q3071365",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q806950",
+    "cible": "Q3071365",
+    "cibleLibelle": "Fichier bancaire des entreprises",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q806950",
+        "identifiant": "P127 Q806950→Q3071365",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q806950>Q55597037",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q806950",
+    "cible": "Q55597037",
+    "cibleLibelle": "galerie dorée de la Banque de France",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q806950",
+        "identifiant": "P127 Q806950→Q55597037",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q806950>Q569075",
+    "categorie": "capital",
+    "type": "participation",
+    "sujet": "Q806950",
+    "cible": "Q569075",
+    "cibleLibelle": "hôtel de Toulouse",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q806950",
+        "identifiant": "P127 Q806950→Q569075",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "capital:Q931207>Q676585",
+    "categorie": "capital",
+    "type": "filiale",
+    "sujet": "Q931207",
+    "cible": "Q676585",
+    "cibleLibelle": "Fnac",
+    "base": "detention-capital",
+    "sources": [
+      {
+        "type": "wikidata",
+        "url": "http://www.wikidata.org/entity/Q931207",
+        "identifiant": "P355 Q931207→Q676585",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.8,
+    "methode": "structure"
+  }
+]

@@ -88,3 +88,7 @@ Relecture du journal réel : trois faux matchs résiduels (« Gap » ↔ concess
 - La relecture confirme que la baisse du taux vient d'un tri plus strict : les 10 matchs « à relire » restants (Thales, Vinci, AXA, Accor, Orange, Sodexo, Ipsen, Pluxee, Talan, Fiducial) sont tous cohérents.
 - Les cas qui restent sont des décisions humaines : homonymes étrangers (Gap Inc.), groupes dont la tête est hors de France (Amadeus), marques (Sofitel, Quiksilver), libellés manquants. Ils sont déclarés `horsPerimetre` dans `validations-manuelles.json`.
 - À rechercher à la main sur l'annuaire des entreprises : SNCF Mobilités (SNCF Voyageurs), Airbus Group, Groupe Raja, L'Occitane, Espace Aubade, Ampère, Saint Frères, Unimétal, Alcatel.
+
+## Schéma v1 : énoncés, fiches, contrôle
+
+Voir [SCHEMA.md](SCHEMA.md). Ordre d'exécution : `data:migrer` → `data:capital` → `data:fiches` → `data:gleif` → `data:controle`, puis `data:approvisionnement` avec un tableur de curation.
