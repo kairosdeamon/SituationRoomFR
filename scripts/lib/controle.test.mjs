@@ -42,20 +42,25 @@ test("deux contrôleurs distincts → co-contrôle ; cycle → inconnu", () => {
   assert.match(cy.QA.motif, /cycle/);
 });
 
-test("terminal confirmé par GLEIF : capital dispersé, personne physique, pays du groupe tête étranger", () => {
+test("terminal confirmé par GLEIF : le statut suit le pays du groupe tête, avec réserve", () => {
   const lei = [
     { id: "QA", lei: "L".repeat(20), pays: "FR", terminal: { categorie: "capital-disperse", groupeTete: null } },
     { id: "QB", lei: "M".repeat(20), pays: "FR", terminal: { categorie: "personne-physique", raison: "NATURAL_PERSONS", groupeTete: { lei: "P".repeat(20), nom: "Holding", pays: "NL" } } },
-    { id: "QC", lei: "N".repeat(20), pays: "FR", terminal: { categorie: "groupe-tete", groupeTete: { lei: "G".repeat(20), nom: "Group Inc", pays: "US" } } }
+    { id: "QC", lei: "N".repeat(20), pays: "FR", terminal: { categorie: "groupe-tete", groupeTete: { lei: "G".repeat(20), nom: "Group Inc", pays: "US" } } },
+    { id: "QD", lei: "O".repeat(20), pays: "FR", terminal: { categorie: "chaine-interrompue", raison: "NO_LEI", groupeTete: null } }
   ];
   const enonces = [cap(`lei:${"G".repeat(20)}`, "QC", "controle", { base: "consolidation-comptable" })];
-  const r = calculerControle({ entreprises: ents("QA", "QB", "QC"), enonces, lei, date: DATE });
-  assert.equal(r.QA.statut, "capital-disperse");
-  assert.equal(r.QB.statut, "prive-non-nominatif");
+  const r = calculerControle({ entreprises: ents("QA", "QB", "QC", "QD"), enonces, lei, date: DATE });
+  assert.equal(r.QA.statut, "france");
+  assert.equal(r.QA.reserve, "capital-disperse");
+  assert.equal(r.QB.pays, "NL");
+  assert.equal(r.QB.statut, "ue");
+  assert.equal(r.QB.reserve, "personne-physique");
   assert.equal(r.QC.terminal, "groupe-tete");
-  assert.equal(r.QC.pays, "US");
   assert.equal(r.QC.statut, "hors-ue");
+  assert.equal(r.QC.reserve, null);
   assert.equal(r.QC.completude, 0.5);
+  assert.equal(r.QD.statut, "indetermine", "chaîne interrompue : jamais « France » par défaut");
 });
 
 test("gouvernance : indice listé, jamais un contrôleur", () => {
@@ -71,6 +76,8 @@ test("souveraineté par filière : répartition, pondération par effectif, couv
   const s = calculerSouverainete({ entreprises, controle, filieres: [{ id: "f1", nom: "F1" }, { id: "f2", nom: "F2" }, { id: "f3", nom: "F3" }] });
   const f1 = s.parFiliere.find((f) => f.filiere === "f1");
   assert.equal(f1.parStatut.france.pctEffectif, 75);
+  assert.equal(f1.parStatut.france.dontReserve, 0);
+  assert.equal(f1.parTerminal.inconnu, 0);
   assert.equal(f1.parStatut["hors-ue"].pctN, 50);
   assert.equal(f1.couverturePct, 100);
   assert.equal(s.parFiliere.find((f) => f.filiere === "f2").couverturePct, 0);

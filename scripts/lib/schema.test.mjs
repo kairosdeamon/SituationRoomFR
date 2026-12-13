@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { estActif, statutControle, surfacesDe, validerEnonce, validerEvenement } from "../../src/lib/schema.mjs";
+import { estActif, reserveControle, statutControle, surfacesDe, validerEnonce, validerEvenement } from "../../src/lib/schema.mjs";
 
 const src = [{ type: "wikidata", recupereLe: "2026-12-13" }];
 const capital = (extra = {}) => ({ id: "c1", categorie: "capital", type: "filiale", sujet: "Q1", cible: "Q2", sources: src, confiance: 0.8, methode: "structure", ...extra });
@@ -47,12 +47,17 @@ test("événements : fiche uniquement", () => {
   assert.ok(validerEvenement({ ...ev, type: "rachat" }).length > 0);
 });
 
-test("statut de souveraineté : pays du contrôleur et terminaux sans pays", () => {
+test("statut de souveraineté = pays du siège du groupe tête, avec réserves ; chaîne inconnue = indéterminé", () => {
   assert.equal(statutControle("groupe-tete", "FR"), "france");
-  assert.equal(statutControle("groupe-tete", "DE"), "ue");
+  assert.equal(statutControle("groupe-tete", "NL"), "ue");
   assert.equal(statutControle("groupe-tete", "US"), "hors-ue");
+  assert.equal(statutControle("capital-disperse", "FR"), "france");
+  assert.equal(statutControle("personne-physique", "CH"), "hors-ue");
   assert.equal(statutControle("groupe-tete", null), "indetermine");
-  assert.equal(statutControle("capital-disperse", "FR"), "capital-disperse");
-  assert.equal(statutControle("personne-physique", null), "prive-non-nominatif");
-  assert.equal(statutControle("chaine-interrompue", "US"), "indetermine");
+  assert.equal(statutControle("chaine-interrompue", "FR"), "indetermine", "une filiale française d'un groupe étranger n'est pas « France »");
+  assert.equal(statutControle("inconnu", "FR"), "indetermine");
+  assert.equal(statutControle("co-controle", "FR"), "indetermine");
+  assert.equal(reserveControle("capital-disperse"), "capital-disperse");
+  assert.equal(reserveControle("personne-physique"), "personne-physique");
+  assert.equal(reserveControle("groupe-tete"), null);
 });

@@ -33,7 +33,9 @@ export const TYPES_EVENEMENT = [
   "acquisition", "cession", "fusion", "scission", "procedure-collective", "autre"
 ];
 export const TERMINAUX = ["groupe-tete", "capital-disperse", "personne-physique", "chaine-interrompue", "co-controle", "inconnu"];
-export const STATUTS_CONTROLE = ["france", "ue", "hors-ue", "capital-disperse", "prive-non-nominatif", "indetermine"];
+export const STATUTS_CONTROLE = ["france", "ue", "hors-ue", "indetermine"];
+/** Réserves sur le statut : ce que l'on ne sait pas du contrôle au-dessus du groupe tête. */
+export const RESERVES_CONTROLE = ["capital-disperse", "personne-physique"];
 
 export const UE27 = new Set([
   "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE",
@@ -115,11 +117,15 @@ export function validerEvenement(ev) {
   return err;
 }
 
-/** Statut de souveraineté d'une entité à partir du terminal de sa chaîne de capital et du pays du contrôleur. */
+/**
+ * Statut de souveraineté = pays du SIÈGE du groupe tête (centre de décision), quand la chaîne est connue.
+ * Terminaux concernés : groupe tête, capital dispersé, personne(s) physique(s). Chaîne interrompue, co-contrôle ou
+ * inconnu : indéterminé, même si l'entité est française (une filiale française d'un groupe étranger n'est pas « France »).
+ */
 export function statutControle(terminal, pays) {
-  if (terminal === "capital-disperse") return "capital-disperse";
-  if (terminal === "personne-physique") return "prive-non-nominatif";
-  if (!["groupe-tete", "co-controle"].includes(terminal) || !pays) return "indetermine";
-  if (terminal === "co-controle") return "indetermine";
+  if (!["groupe-tete", "capital-disperse", "personne-physique"].includes(terminal) || !pays) return "indetermine";
   return pays === "FR" ? "france" : UE27.has(pays) ? "ue" : "hors-ue";
 }
+
+/** Ce que le statut ne dit pas : nationalité des actionnaires finaux (capital dispersé) ou des personnes physiques. */
+export const reserveControle = (terminal) => (RESERVES_CONTROLE.includes(terminal) ? terminal : null);

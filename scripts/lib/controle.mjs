@@ -3,7 +3,7 @@
  * Règles : seuls comptent les énoncés ACTIFS ; « filiale » et « controle » contrôlent, « participation » non
  * (listée comme actionnaire non contrôlant) ; plusieurs contrôleurs distincts → co-contrôle ; cycle → inconnu.
  */
-import { estActif, statutControle, STATUTS_CONTROLE } from "../../src/lib/schema.mjs";
+import { estActif, reserveControle, statutControle, STATUTS_CONTROLE, TERMINAUX } from "../../src/lib/schema.mjs";
 
 const PROFONDEUR_MAX = 8;
 const CONTROLANTS = new Set(["filiale", "controle"]);
@@ -17,7 +17,9 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
   const terminalParLeiTete = new Map(lei.filter((l) => l.terminal?.groupeTete?.lei && l.terminal.categorie !== "groupe-tete").map((l) => [l.terminal.groupeTete.lei, l.terminal.categorie]));
   const paysDe = (ref) => {
     if (ref.startsWith("lei:")) return lei.find((l) => l.terminal?.groupeTete?.lei === ref.slice(4))?.terminal.groupeTete.pays ?? null;
-    return leiParId.get(ref)?.pays ?? (sirensConnus.has(ref) ? "FR" : null);
+    const l = leiParId.get(ref);
+    if (l) return l.terminal?.groupeTete?.pays ?? l.pays ?? null; // le pays du groupe tête prime sur celui de l'entité
+    return sirensConnus.has(ref) ? "FR" : null;
   };
 
   const resultat = {};
@@ -51,6 +53,7 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
     resultat[e.id] = {
       terminal,
       statut: statutControle(terminal, pays),
+      reserve: reserveControle(terminal),
       pays,
       groupeTete: chaine.length > 1 ? { ref: tete, libelle: liens.at(-1).sujetLibelle ?? null } : null,
       chaine,
@@ -65,18 +68,24 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
   return resultat;
 }
 
-/** Souveraineté par filière : répartition des statuts de contrôle, en nombre d'entités et en effectifs, avec la couverture. */
+/** Souveraineté par filière : statut du centre de décision, avec ses réserves et la couverture (ce qui reste indéterminé). */
 export function calculerSouverainete({ entreprises, controle, filieres }) {
   const agreger = (liste) => {
     const total = liste.length;
     const effectifTotal = liste.reduce((a, e) => a + (e.employes ?? 0), 0);
-    const parStatut = Object.fromEntries(STATUTS_CONTROLE.map((s) => {
-      const part = liste.filter((e) => controle[e.id]?.statut === s);
+    const parStatut = Object.fromEntries(STATUTS_CONTROLE.map((st) => {
+      const part = liste.filter((e) => controle[e.id]?.statut === st);
       const eff = part.reduce((a, e) => a + (e.employes ?? 0), 0);
-      return [s, { n: part.length, pctN: total ? Math.round((part.length / total) * 1000) / 10 : 0, effectif: eff, pctEffectif: effectifTotal ? Math.round((eff / effectifTotal) * 1000) / 10 : 0 }];
+      return [st, {
+        n: part.length,
+        pctN: total ? Math.round((part.length / total) * 1000) / 10 : 0,
+        effectif: eff,
+        pctEffectif: effectifTotal ? Math.round((eff / effectifTotal) * 1000) / 10 : 0,
+        dontReserve: part.filter((e) => controle[e.id]?.reserve).length
+      }];
     }));
-    const determines = total - parStatut.indetermine.n;
-    return { n: total, effectif: effectifTotal, parStatut, couverturePct: total ? Math.round((determines / total) * 1000) / 10 : 0 };
+    const parTerminal = Object.fromEntries(TERMINAUX.map((t) => [t, liste.filter((e) => controle[e.id]?.terminal === t).length]));
+    return { n: total, effectif: effectifTotal, parStatut, parTerminal, couverturePct: total ? Math.round(((total - parStatut.indetermine.n) / total) * 1000) / 10 : 0 };
   };
   return {
     global: agreger(entreprises),
