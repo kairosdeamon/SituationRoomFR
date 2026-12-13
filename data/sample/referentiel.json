@@ -17,7 +17,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/562024422",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -38,7 +38,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/330703844",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -59,7 +59,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542104377",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -80,7 +80,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 3,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/410218010",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -101,7 +101,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/419838529",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "siege-inconnu"
     ]
@@ -124,7 +124,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/432766947",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -145,7 +145,7 @@
     "confiance": 1,
     "distanceSiegeKm": 4,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/343134763",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -166,7 +166,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 8,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542105572",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -187,7 +187,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552059024",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
@@ -210,7 +210,7 @@
     "confiance": 1,
     "distanceSiegeKm": 6,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/420495178",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -231,7 +231,7 @@
     "confiance": 1,
     "distanceSiegeKm": 3,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130018351",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -252,7 +252,7 @@
     "confiance": 1,
     "distanceSiegeKm": 10,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542107651",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -273,7 +273,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/854800745",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -294,7 +294,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/982425704",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "siege-inconnu"
     ]
@@ -317,7 +317,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": 6,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/534514930",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
@@ -340,7 +340,7 @@
     "confiance": 1,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542023841",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -361,7 +361,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
@@ -384,7 +384,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552037806",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
@@ -407,18 +407,18 @@
     "confiance": 0.8,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/301940219",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
   },
   {
     "id": "Q151107",
-    "siren": "855200507",
-    "naf": "70.10Z",
-    "nomSirene": "MANUFACTURE FRANCAISE DES PNEUMATIQUES MICHELIN",
-    "trancheEffectif": "53",
-    "trancheEffectifLibelle": "10 000 et plus",
+    "siren": "855200887",
+    "naf": "77.40Z",
+    "nomSirene": "COMPAGNIE GENERALE DES ETABLISSEMENTS MICHELIN (CGEM)",
+    "trancheEffectif": "02",
+    "trancheEffectifLibelle": "3 à 5",
     "siege": {
       "adresse": "23 PLACE DES CARMES DECHAUX 63000 CLERMONT-FERRAND",
       "codePostal": "63000",
@@ -429,8 +429,8 @@
     "methode": "validation-manuelle",
     "confiance": 1,
     "distanceSiegeKm": null,
-    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/855200507",
-    "recupereLe": "2026-12-12",
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/855200887",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Compagnie Générale des Établissements Michelin"
   },
@@ -452,7 +452,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542080601",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -473,7 +473,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542051180",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : TotalEnergies SE"
   },
@@ -495,7 +495,7 @@
     "confiance": 1,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/352383715",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -516,7 +516,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/632012100",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -537,7 +537,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130005457",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -558,7 +558,7 @@
     "confiance": 1,
     "distanceSiegeKm": 5,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/395030844",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -579,7 +579,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": 3,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/572093920",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
@@ -602,7 +602,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/403210032",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Veolia Environnement"
   },
@@ -624,7 +624,7 @@
     "confiance": 1,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/331142554",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -645,7 +645,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/519032247",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -666,7 +666,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 4,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/332110097",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -687,7 +687,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/602036444",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
@@ -710,7 +710,7 @@
     "confiance": 1,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/412280737",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -731,7 +731,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015332",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -752,7 +752,7 @@
     "confiance": 1,
     "distanceSiegeKm": 4,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/301292702",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -773,7 +773,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/835150434",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -794,7 +794,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/180089013",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -815,7 +815,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/775577018",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -836,7 +836,7 @@
     "confiance": 0.8,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/328084074",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [
       "homonymes-arbitres"
     ]
@@ -859,7 +859,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 7,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542011606",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -880,7 +880,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/389058447",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -901,7 +901,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/652014051",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Carrefour SA"
   },
@@ -923,7 +923,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/447800475",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Korian est devenue Clariane SE"
   },
@@ -945,7 +945,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/955512611",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -966,7 +966,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130029754",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -987,7 +987,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/444608442",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1008,7 +1008,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552096281",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : L'Air Liquide SA"
   },
@@ -1030,7 +1030,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130023385",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1051,7 +1051,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015506",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1072,7 +1072,7 @@
     "confiance": 1,
     "distanceSiegeKm": 9,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/712042456",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1093,7 +1093,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542048574",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Schneider Electric SE (tête de groupe, NAF 64.20Z)"
   },
@@ -1115,7 +1115,7 @@
     "confiance": 1,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/662042449",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1136,7 +1136,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/775670417",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : LVMH Moët Hennessy Louis Vuitton SE"
   },
@@ -1158,7 +1158,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/130025737",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1179,7 +1179,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/712049618",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1200,7 +1200,7 @@
     "confiance": 1,
     "distanceSiegeKm": 5,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/784608416",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1221,7 +1221,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/421259615",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1242,7 +1242,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/441639465",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1263,7 +1263,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/642050199",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Automobiles Citroën"
   },
@@ -1285,7 +1285,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/055800296",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Fnac Darty SA"
   },
@@ -1307,7 +1307,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/542039532",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1328,7 +1328,7 @@
     "confiance": 1,
     "distanceSiegeKm": 3,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/429338130",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1349,7 +1349,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/323623603",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1370,7 +1370,7 @@
     "confiance": 1,
     "distanceSiegeKm": 4,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/330416074",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1391,7 +1391,7 @@
     "confiance": 1,
     "distanceSiegeKm": 6,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/414815217",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1412,7 +1412,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552016628",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Aéroports de Paris SA"
   },
@@ -1434,7 +1434,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 5,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552008443",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1455,7 +1455,7 @@
     "confiance": 1,
     "distanceSiegeKm": 1,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/572104891",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1476,7 +1476,7 @@
     "confiance": 0.9,
     "distanceSiegeKm": 3,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/582041943",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1497,7 +1497,7 @@
     "confiance": 1,
     "distanceSiegeKm": 9,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/954506077",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1518,7 +1518,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/572076396",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Hermès International SCA"
   },
@@ -1540,7 +1540,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/384560942",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : Leroy Merlin France"
   },
@@ -1562,7 +1562,7 @@
     "confiance": 1,
     "distanceSiegeKm": null,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": [],
     "motifValidation": "Proposition à vérifier : France Télécom a été renommée Orange (Orange SA)"
   },
@@ -1584,7 +1584,7 @@
     "confiance": 1,
     "distanceSiegeKm": 2,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   },
   {
@@ -1605,7 +1605,7 @@
     "confiance": 1,
     "distanceSiegeKm": 0,
     "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/479973513",
-    "recupereLe": "2026-12-12",
+    "recupereLe": "2026-12-13",
     "alertes": []
   }
 ]

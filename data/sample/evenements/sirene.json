@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "ev:creation:Q1023867",
+    "entite": "Q1023867",
+    "type": "creation",
+    "date": "1900-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/562024422",
+        "identifiant": "562024422",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1034621",
+    "entite": "Q1034621",
+    "type": "creation",
+    "date": "1984-09-19",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330703844",
+        "identifiant": "330703844",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q104185516",
+    "entite": "Q104185516",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542104377",
+        "identifiant": "542104377",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1052684",
+    "entite": "Q1052684",
+    "type": "creation",
+    "date": "1996-12-02",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/410218010",
+        "identifiant": "410218010",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q111546",
+    "entite": "Q111546",
+    "type": "creation",
+    "date": "1998-07-28",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419838529",
+        "identifiant": "419838529",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1124861",
+    "entite": "Q1124861",
+    "type": "creation",
+    "date": "2000-09-02",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/432766947",
+        "identifiant": "432766947",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1127887",
+    "entite": "Q1127887",
+    "type": "creation",
+    "date": "1987-10-30",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/343134763",
+        "identifiant": "343134763",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1144929",
+    "entite": "Q1144929",
+    "type": "creation",
+    "date": "1954-12-21",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542105572",
+        "identifiant": "542105572",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1161666",
+    "entite": "Q1161666",
+    "type": "creation",
+    "date": "1949-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552059024",
+        "identifiant": "552059024",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q131005",
+    "entite": "Q131005",
+    "type": "creation",
+    "date": "1998-10-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/420495178",
+        "identifiant": "420495178",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q13344",
+    "entite": "Q13344",
+    "type": "creation",
+    "date": "2014-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130018351",
+        "identifiant": "130018351",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q13416787",
+    "entite": "Q13416787",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542107651",
+        "identifiant": "542107651",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q134562647",
+    "entite": "Q134562647",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/854800745",
+        "identifiant": "854800745",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q137821265",
+    "entite": "Q137821265",
+    "type": "creation",
+    "date": "2023-12-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/982425704",
+        "identifiant": "982425704",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q138871099",
+    "entite": "Q138871099",
+    "type": "creation",
+    "date": "2011-09-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/534514930",
+        "identifiant": "534514930",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1421914",
+    "entite": "Q1421914",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542023841",
+        "identifiant": "542023841",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1431486",
+    "entite": "Q1431486",
+    "type": "creation",
+    "date": "1991-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1475312",
+    "entite": "Q1475312",
+    "type": "creation",
+    "date": "1955-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552037806",
+        "identifiant": "552037806",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1475554",
+    "entite": "Q1475554",
+    "type": "creation",
+    "date": "1975-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301940219",
+        "identifiant": "301940219",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q151107",
+    "entite": "Q151107",
+    "type": "creation",
+    "date": "1955-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/855200887",
+        "identifiant": "855200887",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1537378",
+    "entite": "Q1537378",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542080601",
+        "identifiant": "542080601",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q154037",
+    "entite": "Q154037",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542051180",
+        "identifiant": "542051180",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q155573",
+    "entite": "Q155573",
+    "type": "creation",
+    "date": "1989-11-15",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/352383715",
+        "identifiant": "352383715",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q156077",
+    "entite": "Q156077",
+    "type": "creation",
+    "date": "1963-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/632012100",
+        "identifiant": "632012100",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q157575",
+    "entite": "Q157575",
+    "type": "creation",
+    "date": "2008-08-18",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130005457",
+        "identifiant": "130005457",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q158205",
+    "entite": "Q158205",
+    "type": "creation",
+    "date": "1994-05-11",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/395030844",
+        "identifiant": "395030844",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q160054",
+    "entite": "Q160054",
+    "type": "creation",
+    "date": "1957-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572093920",
+        "identifiant": "572093920",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1632461",
+    "entite": "Q1632461",
+    "type": "creation",
+    "date": "1995-12-06",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/403210032",
+        "identifiant": "403210032",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q1799825",
+    "entite": "Q1799825",
+    "type": "creation",
+    "date": "1985-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/331142554",
+        "identifiant": "331142554",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q19951610",
+    "entite": "Q19951610",
+    "type": "creation",
+    "date": "2009-12-17",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/519032247",
+        "identifiant": "519032247",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q2074255",
+    "entite": "Q2074255",
+    "type": "creation",
+    "date": "1985-03-21",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/332110097",
+        "identifiant": "332110097",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q212599",
+    "entite": "Q212599",
+    "type": "creation",
+    "date": "1983-07-04",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/602036444",
+        "identifiant": "602036444",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q21605526",
+    "entite": "Q21605526",
+    "type": "creation",
+    "date": "1997-05-15",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/412280737",
+        "identifiant": "412280737",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q2302586",
+    "entite": "Q2302586",
+    "type": "creation",
+    "date": "2012-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015332",
+        "identifiant": "130015332",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q2392255",
+    "entite": "Q2392255",
+    "type": "creation",
+    "date": "1974-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301292702",
+        "identifiant": "301292702",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q2663746",
+    "entite": "Q2663746",
+    "type": "creation",
+    "date": "2018-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/835150434",
+        "identifiant": "835150434",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q280413",
+    "entite": "Q280413",
+    "type": "creation",
+    "date": "1965-02-17",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/180089013",
+        "identifiant": "180089013",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q3006236",
+    "entite": "Q3006236",
+    "type": "creation",
+    "date": "1900-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775577018",
+        "identifiant": "775577018",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q3071473",
+    "entite": "Q3071473",
+    "type": "creation",
+    "date": "1983-09-09",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/328084074",
+        "identifiant": "328084074",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q309031",
+    "entite": "Q309031",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542011606",
+        "identifiant": "542011606",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q309084",
+    "entite": "Q309084",
+    "type": "creation",
+    "date": "1992-10-29",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/389058447",
+        "identifiant": "389058447",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q3117359",
+    "entite": "Q3117359",
+    "type": "creation",
+    "date": "1963-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/652014051",
+        "identifiant": "652014051",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q3198944",
+    "entite": "Q3198944",
+    "type": "creation",
+    "date": "2003-03-12",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/447800475",
+        "identifiant": "447800475",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q3391735",
+    "entite": "Q3391735",
+    "type": "creation",
+    "date": "1955-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/955512611",
+        "identifiant": "955512611",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q3551621",
+    "entite": "Q3551621",
+    "type": "creation",
+    "date": "2021-09-22",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130029754",
+        "identifiant": "130029754",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q3587594",
+    "entite": "Q3587594",
+    "type": "creation",
+    "date": "2002-12-18",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/444608442",
+        "identifiant": "444608442",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q407448",
+    "entite": "Q407448",
+    "type": "creation",
+    "date": "1955-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552096281",
+        "identifiant": "552096281",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q41497113",
+    "entite": "Q41497113",
+    "type": "creation",
+    "date": "2018-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130023385",
+        "identifiant": "130023385",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q4173330",
+    "entite": "Q4173330",
+    "type": "creation",
+    "date": "2012-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015506",
+        "identifiant": "130015506",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q460487",
+    "entite": "Q460487",
+    "type": "creation",
+    "date": "1971-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712042456",
+        "identifiant": "712042456",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q49053",
+    "entite": "Q49053",
+    "type": "creation",
+    "date": "1900-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542048574",
+        "identifiant": "542048574",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q499707",
+    "entite": "Q499707",
+    "type": "creation",
+    "date": "1966-07-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/662042449",
+        "identifiant": "662042449",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q504998",
+    "entite": "Q504998",
+    "type": "creation",
+    "date": "1971-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775670417",
+        "identifiant": "775670417",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q55849612",
+    "entite": "Q55849612",
+    "type": "creation",
+    "date": "2019-03-22",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130025737",
+        "identifiant": "130025737",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q56853086",
+    "entite": "Q56853086",
+    "type": "creation",
+    "date": "1971-12-31",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712049618",
+        "identifiant": "712049618",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q590952",
+    "entite": "Q590952",
+    "type": "creation",
+    "date": "1900-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784608416",
+        "identifiant": "784608416",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q636755",
+    "entite": "Q636755",
+    "type": "creation",
+    "date": "1998-12-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/421259615",
+        "identifiant": "421259615",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q6686",
+    "entite": "Q6686",
+    "type": "creation",
+    "date": "2002-04-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/441639465",
+        "identifiant": "441639465",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q6746",
+    "entite": "Q6746",
+    "type": "creation",
+    "date": "1982-09-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/642050199",
+        "identifiant": "642050199",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q676585",
+    "entite": "Q676585",
+    "type": "creation",
+    "date": "1955-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/055800296",
+        "identifiant": "055800296",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q678565",
+    "entite": "Q678565",
+    "type": "creation",
+    "date": "1981-12-31",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542039532",
+        "identifiant": "542039532",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q689093",
+    "entite": "Q689093",
+    "type": "creation",
+    "date": "1999-12-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/429338130",
+        "identifiant": "429338130",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q757689",
+    "entite": "Q757689",
+    "type": "creation",
+    "date": "1982-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/323623603",
+        "identifiant": "323623603",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q762953",
+    "entite": "Q762953",
+    "type": "creation",
+    "date": "1984-07-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330416074",
+        "identifiant": "330416074",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q773875",
+    "entite": "Q773875",
+    "type": "creation",
+    "date": "1997-12-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/414815217",
+        "identifiant": "414815217",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q794563",
+    "entite": "Q794563",
+    "type": "creation",
+    "date": "1955-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552016628",
+        "identifiant": "552016628",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q795981",
+    "entite": "Q795981",
+    "type": "creation",
+    "date": "1900-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552008443",
+        "identifiant": "552008443",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q806950",
+    "entite": "Q806950",
+    "type": "creation",
+    "date": "1957-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572104891",
+        "identifiant": "572104891",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q837049",
+    "entite": "Q837049",
+    "type": "creation",
+    "date": "1958-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/582041943",
+        "identifiant": "582041943",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q840045",
+    "entite": "Q840045",
+    "type": "creation",
+    "date": "1954-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/954506077",
+        "identifiant": "954506077",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q843887",
+    "entite": "Q843887",
+    "type": "creation",
+    "date": "1957-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572076396",
+        "identifiant": "572076396",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q889624",
+    "entite": "Q889624",
+    "type": "creation",
+    "date": "1992-02-17",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/384560942",
+        "identifiant": "384560942",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q912413",
+    "entite": "Q912413",
+    "type": "creation",
+    "date": "1991-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q931207",
+    "entite": "Q931207",
+    "type": "creation",
+    "date": "1955-01-01",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
+        "identifiant": "552075020",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  },
+  {
+    "id": "ev:creation:Q962489",
+    "entite": "Q962489",
+    "type": "creation",
+    "date": "2004-12-15",
+    "libelle": "Création de l'unité légale",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/479973513",
+        "identifiant": "479973513",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.95,
+    "affichage": [
+      "fiche"
+    ]
+  }
+]

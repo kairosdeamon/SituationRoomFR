@@ -1,0 +1,2486 @@
+[
+  {
+    "id": "Q1023867",
+    "siren": "562024422",
+    "nomSirene": "CMA CGM",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1900-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "51",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 32300300000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 36,
+    "nombreEtablissementsOuverts": 13,
+    "siege": {
+      "adresse": "4 BOULEVARD SAADE - QUAI ARENC 13002 MARSEILLE",
+      "codePostal": "13002",
+      "commune": "MARSEILLE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/562024422",
+        "identifiant": "562024422",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1034621",
+    "siren": "330703844",
+    "nomSirene": "CAPGEMINI",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1984-09-19",
+    "dateFermeture": null,
+    "trancheEffectif": "NN",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 22522000000,
+        "resultatNet": 10000000
+      }
+    ],
+    "nombreEtablissements": 4,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "11 RUE DE TILSITT 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330703844",
+        "identifiant": "330703844",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q104185516",
+    "siren": "542104377",
+    "nomSirene": "TRANSDEV (TRANSDEV)",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "41",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 148445724,
+        "resultatNet": 63960533
+      }
+    ],
+    "nombreEtablissements": 60,
+    "nombreEtablissementsOuverts": 5,
+    "siege": {
+      "adresse": "3 ALLEE DE GRENELLE 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542104377",
+        "identifiant": "542104377",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1052684",
+    "siren": "410218010",
+    "nomSirene": "CEGID",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "ETI",
+    "etatAdministratif": "A",
+    "dateCreation": "1996-12-02",
+    "dateFermeture": null,
+    "trancheEffectif": "51",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 664193000,
+        "resultatNet": 120169000
+      }
+    ],
+    "nombreEtablissements": 96,
+    "nombreEtablissementsOuverts": 16,
+    "siege": {
+      "adresse": "52 QUAI PAUL SEDALLIAN 69009 LYON",
+      "codePostal": "69009",
+      "commune": "LYON"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/410218010",
+        "identifiant": "410218010",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q111546",
+    "siren": "419838529",
+    "nomSirene": "IPSEN",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1998-07-28",
+    "dateFermeture": null,
+    "trancheEffectif": "03",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 3675900000,
+        "resultatNet": 444500000
+      }
+    ],
+    "nombreEtablissements": 5,
+    "nombreEtablissementsOuverts": 2,
+    "siege": {
+      "adresse": "70 RUE BALARD 75015 PARIS",
+      "codePostal": "75015",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419838529",
+        "identifiant": "419838529",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1124861",
+    "siren": "432766947",
+    "nomSirene": "FRANCE TELEVISIONS",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2000-09-02",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 3062700000,
+        "resultatNet": -30700000
+      }
+    ],
+    "nombreEtablissements": 203,
+    "nombreEtablissementsOuverts": 136,
+    "siege": {
+      "adresse": "7 ESPLANADE HENRI DE FRANCE 75015 PARIS",
+      "codePostal": "75015",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/432766947",
+        "identifiant": "432766947",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1127887",
+    "siren": "343134763",
+    "nomSirene": "VIVENDI SE",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1987-10-30",
+    "dateFermeture": null,
+    "trancheEffectif": "22",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 307000000,
+        "resultatNet": 20000000
+      }
+    ],
+    "nombreEtablissements": 110,
+    "nombreEtablissementsOuverts": 60,
+    "siege": {
+      "adresse": "42 AVENUE DE FRIEDLAND 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/343134763",
+        "identifiant": "343134763",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1144929",
+    "siren": "542105572",
+    "nomSirene": "LAFARGE",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-12-21",
+    "dateFermeture": null,
+    "trancheEffectif": "22",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 180348999,
+        "resultatNet": 1108252181
+      }
+    ],
+    "nombreEtablissements": 7,
+    "nombreEtablissementsOuverts": 2,
+    "siege": {
+      "adresse": "14-16 14 BOULEVARD GARIBALDI 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542105572",
+        "identifiant": "542105572",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1161666",
+    "siren": "552059024",
+    "nomSirene": "THALES",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1949-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "42",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 20576600000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 62,
+    "nombreEtablissementsOuverts": 2,
+    "siege": {
+      "adresse": "4 RUE DE LA VERRERIE 92190 MEUDON",
+      "codePostal": "92190",
+      "commune": "MEUDON"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552059024",
+        "identifiant": "552059024",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q131005",
+    "siren": "420495178",
+    "nomSirene": "SOCIETE AIR FRANCE",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1998-10-01",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 20242000000,
+        "resultatNet": 1063000000
+      }
+    ],
+    "nombreEtablissements": 176,
+    "nombreEtablissementsOuverts": 65,
+    "siege": {
+      "adresse": "45 RUE DE PARIS 93290 TREMBLAY-EN-FRANCE",
+      "codePostal": "93290",
+      "commune": "TREMBLAY-EN-FRANCE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/420495178",
+        "identifiant": "420495178",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q13344",
+    "siren": "130018351",
+    "nomSirene": "UNIVERSITE DE BORDEAUX",
+    "natureJuridique": "7383",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2014-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 43,
+    "nombreEtablissementsOuverts": 39,
+    "siege": {
+      "adresse": "35 PLACE PEY BERLAND 33000 BORDEAUX",
+      "codePostal": "33000",
+      "commune": "BORDEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130018351",
+        "identifiant": "130018351",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q13416787",
+    "siren": "542107651",
+    "nomSirene": "ENGIE",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "51",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 71944000000,
+        "resultatNet": 4748000000
+      }
+    ],
+    "nombreEtablissements": 1419,
+    "nombreEtablissementsOuverts": 928,
+    "siege": {
+      "adresse": "67 RUE JULES FERRY 92250 LA GARENNE-COLOMBES",
+      "codePostal": "92250",
+      "commune": "LA GARENNE-COLOMBES"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542107651",
+        "identifiant": "542107651",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q134562647",
+    "siren": "854800745",
+    "nomSirene": "AXIMA CONCEPT (AXIMA CONTRACTING - AXIMA ACTIS - AXIMA SERVICES-OMEGA CONCEPT-AXIMA SEITHA)",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 1717513869,
+        "resultatNet": 82991491
+      }
+    ],
+    "nombreEtablissements": 190,
+    "nombreEtablissementsOuverts": 85,
+    "siege": {
+      "adresse": "49-51 49 RUE LOUIS BLANC 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/854800745",
+        "identifiant": "854800745",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q137821265",
+    "siren": "982425704",
+    "nomSirene": "PLUXEE N.V.",
+    "natureJuridique": "3120",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2023-12-01",
+    "dateFermeture": null,
+    "trancheEffectif": "11",
+    "finances": [],
+    "nombreEtablissements": 2,
+    "nombreEtablissementsOuverts": 2,
+    "siege": {
+      "adresse": "INCONNUE AMSTERDAM PAYS-BAS",
+      "codePostal": null,
+      "commune": null
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/982425704",
+        "identifiant": "982425704",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q138871099",
+    "siren": "534514930",
+    "nomSirene": "TALAN",
+    "natureJuridique": "5499",
+    "categorieEntreprise": "PME",
+    "etatAdministratif": "A",
+    "dateCreation": "2011-09-01",
+    "dateFermeture": null,
+    "trancheEffectif": "NN",
+    "finances": [
+      {
+        "annee": 2016,
+        "ca": 48000,
+        "resultatNet": 23105
+      }
+    ],
+    "nombreEtablissements": 1,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "21 RUE DE LA FAISANDERIE 75016 PARIS",
+      "codePostal": "75016",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/534514930",
+        "identifiant": "534514930",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1421914",
+    "siren": "542023841",
+    "nomSirene": "FIVES",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "ETI",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "22",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 2280900000,
+        "resultatNet": 38500000
+      }
+    ],
+    "nombreEtablissements": 3,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "3 RUE DROUOT 75009 PARIS",
+      "codePostal": "75009",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542023841",
+        "identifiant": "542023841",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1431486",
+    "siren": "380129866",
+    "nomSirene": "ORANGE",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1991-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 40396000000,
+        "resultatNet": 1139000000
+      }
+    ],
+    "nombreEtablissements": 4468,
+    "nombreEtablissementsOuverts": 1859,
+    "siege": {
+      "adresse": "111 QUAI DU PRESIDENT ROOSEVELT 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1475312",
+    "siren": "552037806",
+    "nomSirene": "VINCI",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1955-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "32",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 75372000000,
+        "resultatNet": 5275000000
+      }
+    ],
+    "nombreEtablissements": 3,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "1973 BOULEVARD DE LA DEFENSE 92000 NANTERRE",
+      "codePostal": "92000",
+      "commune": "NANTERRE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552037806",
+        "identifiant": "552037806",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1475554",
+    "siren": "301940219",
+    "nomSirene": "SODEXO",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1975-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "41",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 24329000000,
+        "resultatNet": 1483000000
+      }
+    ],
+    "nombreEtablissements": 20,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "255 QUAI DE LA BATAILLE DE STALINGRAD 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301940219",
+        "identifiant": "301940219",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q151107",
+    "siren": "855200887",
+    "nomSirene": "COMPAGNIE GENERALE DES ETABLISSEMENTS MICHELIN (CGEM)",
+    "natureJuridique": "5308",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1955-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "02",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 25992000000,
+        "resultatNet": 1664000000
+      }
+    ],
+    "nombreEtablissements": 2,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "23 PLACE DES CARMES DECHAUX 63000 CLERMONT-FERRAND",
+      "codePostal": "63000",
+      "commune": "CLERMONT-FERRAND"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/855200887",
+        "identifiant": "855200887",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1537378",
+    "siren": "542080601",
+    "nomSirene": "PUBLICIS GROUPE S.A.",
+    "natureJuridique": "5699",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "01",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 14547000000,
+        "resultatNet": 1661000000
+      }
+    ],
+    "nombreEtablissements": 1,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "133 AVENUE DES CHAMPS ELYSEES 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542080601",
+        "identifiant": "542080601",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q154037",
+    "siren": "542051180",
+    "nomSirene": "TOTALENERGIES SE (TOTALENERGIE SE)",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "51",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 214550000000,
+        "resultatNet": 16031000000
+      }
+    ],
+    "nombreEtablissements": 17,
+    "nombreEtablissementsOuverts": 4,
+    "siege": {
+      "adresse": "LA DEFENSE 6 2 PLACE JEAN MILLIER 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542051180",
+        "identifiant": "542051180",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q155573",
+    "siren": "352383715",
+    "nomSirene": "AIRBUS HELICOPTERS",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1989-11-15",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 5054000000,
+        "resultatNet": 456000000
+      }
+    ],
+    "nombreEtablissements": 13,
+    "nombreEtablissementsOuverts": 5,
+    "siege": {
+      "adresse": "AEROP INTERNATIONAL MARSEILLE PROVENCE AEROPORT MARSEILLE PROVENCE 13700 MARIGNANE",
+      "codePostal": "13700",
+      "commune": "MARIGNANE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/352383715",
+        "identifiant": "352383715",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q156077",
+    "siren": "632012100",
+    "nomSirene": "L'OREAL (KERASTASE ; MIZANI ; L'OREAL PROFESSIONNEL PARIS ; ESSIE PROFESSIONNEL ; BAXTER OF CALIFORNIA ; BIOL)",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1963-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 44052000000,
+        "resultatNet": 6133700000
+      }
+    ],
+    "nombreEtablissements": 183,
+    "nombreEtablissementsOuverts": 36,
+    "siege": {
+      "adresse": "14 RUE ROYALE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/632012100",
+        "identifiant": "632012100",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q157575",
+    "siren": "130005457",
+    "nomSirene": "UNIVERSITE DE STRASBOURG",
+    "natureJuridique": "7383",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2008-08-18",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 84,
+    "nombreEtablissementsOuverts": 68,
+    "siege": {
+      "adresse": "4 RUE BLAISE PASCAL 67000 STRASBOURG",
+      "codePostal": "67000",
+      "commune": "STRASBOURG"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130005457",
+        "identifiant": "130005457",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q158205",
+    "siren": "395030844",
+    "nomSirene": "SANOFI",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1994-05-11",
+    "dateFermeture": null,
+    "trancheEffectif": "11",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 41081000000,
+        "resultatNet": 5618000000
+      }
+    ],
+    "nombreEtablissements": 12,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "46 AVENUE DE LA GRANDE ARMEE 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/395030844",
+        "identifiant": "395030844",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q160054",
+    "siren": "572093920",
+    "nomSirene": "AXA",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1957-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "02",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 89953000000,
+        "resultatNet": 9981000000
+      }
+    ],
+    "nombreEtablissements": 3,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "DIRECTION JURIDIQUE CENTRALE 25 AVENUE MATIGNON 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572093920",
+        "identifiant": "572093920",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1632461",
+    "siren": "403210032",
+    "nomSirene": "VEOLIA ENVIRONNEMENT (VE)",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1995-12-06",
+    "dateFermeture": null,
+    "trancheEffectif": "42",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 44692000000,
+        "resultatNet": 1445000000
+      }
+    ],
+    "nombreEtablissements": 22,
+    "nombreEtablissementsOuverts": 7,
+    "siege": {
+      "adresse": "21 RUE LA BOETIE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/403210032",
+        "identifiant": "403210032",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q1799825",
+    "siren": "331142554",
+    "nomSirene": "GROUPE LACTALIS",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1985-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "NN",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 3693231331,
+        "resultatNet": 196227270
+      }
+    ],
+    "nombreEtablissements": 23,
+    "nombreEtablissementsOuverts": 6,
+    "siege": {
+      "adresse": "10 RUE ADOLPHE BECK 53000 LAVAL",
+      "codePostal": "53000",
+      "commune": "LAVAL"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/331142554",
+        "identifiant": "331142554",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q19951610",
+    "siren": "519032247",
+    "nomSirene": "ARIANEGROUP SAS",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2009-12-17",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 2145908000,
+        "resultatNet": 40323000
+      }
+    ],
+    "nombreEtablissements": 18,
+    "nombreEtablissementsOuverts": 13,
+    "siege": {
+      "adresse": "51-61 51 ROUTE DE VERNEUIL 78130 LES MUREAUX",
+      "codePostal": "78130",
+      "commune": "LES MUREAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/519032247",
+        "identifiant": "519032247",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q2074255",
+    "siren": "332110097",
+    "nomSirene": "BOSTIK SA",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1985-03-21",
+    "dateFermeture": null,
+    "trancheEffectif": "42",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 471877000,
+        "resultatNet": 28933000
+      }
+    ],
+    "nombreEtablissements": 24,
+    "nombreEtablissementsOuverts": 10,
+    "siege": {
+      "adresse": "LA DEFENSE 51 ESPLANADE DU GENERAL DE GAULLE 92800 PUTEAUX",
+      "codePostal": "92800",
+      "commune": "PUTEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/332110097",
+        "identifiant": "332110097",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q212599",
+    "siren": "602036444",
+    "nomSirene": "ACCOR (ACCOR)",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1983-07-04",
+    "dateFermeture": null,
+    "trancheEffectif": "42",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 5606000000,
+        "resultatNet": 657000000
+      }
+    ],
+    "nombreEtablissements": 259,
+    "nombreEtablissementsOuverts": 18,
+    "siege": {
+      "adresse": "82 RUE H FARMAN 92130 ISSY LES MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY LES MOULINEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/602036444",
+        "identifiant": "602036444",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q21605526",
+    "siren": "412280737",
+    "nomSirene": "SNCF RESEAU",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1997-05-15",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 10022000000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 2252,
+    "nombreEtablissementsOuverts": 2086,
+    "siege": {
+      "adresse": "15 AU 17 15 RUE JEAN-PHILIPPE RAMEAU 93200 SAINT-DENIS",
+      "codePostal": "93200",
+      "commune": "SAINT-DENIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/412280737",
+        "identifiant": "412280737",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q2302586",
+    "siren": "130015332",
+    "nomSirene": "UNIVERSITE D'AIX MARSEILLE",
+    "natureJuridique": "7383",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2012-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 74,
+    "nombreEtablissementsOuverts": 70,
+    "siege": {
+      "adresse": "58 BOULEVARD CHARLES LIVON 13007 MARSEILLE",
+      "codePostal": "13007",
+      "commune": "MARSEILLE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015332",
+        "identifiant": "130015332",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q2392255",
+    "siren": "301292702",
+    "nomSirene": "TELEPERFORMANCE SE",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1974-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "21",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 10209000000,
+        "resultatNet": 497000000
+      }
+    ],
+    "nombreEtablissements": 4,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "DU N° 21 AU 25 21 RUE BALZAC 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301292702",
+        "identifiant": "301292702",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q2663746",
+    "siren": "835150434",
+    "nomSirene": "CANAL+",
+    "natureJuridique": "5699",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2018-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "NN",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 6449000000,
+        "resultatNet": -96000000
+      }
+    ],
+    "nombreEtablissements": 2,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "50 RUE CAMILLE DESMOULINS 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/835150434",
+        "identifiant": "835150434",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q280413",
+    "siren": "180089013",
+    "nomSirene": "CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE (CNRS)",
+    "natureJuridique": "7389",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1965-02-17",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [],
+    "nombreEtablissements": 1034,
+    "nombreEtablissementsOuverts": 958,
+    "siege": {
+      "adresse": "3 RUE MICHEL-ANGE 75016 PARIS",
+      "codePostal": "75016",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/180089013",
+        "identifiant": "180089013",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q3006236",
+    "siren": "775577018",
+    "nomSirene": "CREDIT MUTUEL ARKEA",
+    "natureJuridique": "5560",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1900-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 2380000000,
+        "resultatNet": 456000000
+      }
+    ],
+    "nombreEtablissements": 525,
+    "nombreEtablissementsOuverts": 403,
+    "siege": {
+      "adresse": "1 RUE LOUIS LICHOU 29480 LE RELECQ-KERHUON",
+      "codePostal": "29480",
+      "commune": "LE RELECQ-KERHUON"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775577018",
+        "identifiant": "775577018",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q3071473",
+    "siren": "328084074",
+    "nomSirene": "FIDUCIAL",
+    "natureJuridique": "6599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1983-09-09",
+    "dateFermeture": null,
+    "trancheEffectif": "03",
+    "finances": [],
+    "nombreEtablissements": 10,
+    "nombreEtablissementsOuverts": 5,
+    "siege": {
+      "adresse": "41 RUE DU CAPITAINE GUYNEMER 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/328084074",
+        "identifiant": "328084074",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q309031",
+    "siren": "542011606",
+    "nomSirene": "LACOSTE",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "NN",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 268957,
+        "resultatNet": 40835889
+      }
+    ],
+    "nombreEtablissements": 4,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "31-37 31 BOULEVARD DE MONTMORENCY 75016 PARIS",
+      "codePostal": "75016",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542011606",
+        "identifiant": "542011606",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q309084",
+    "siren": "389058447",
+    "nomSirene": "ALSTOM",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1992-10-29",
+    "dateFermeture": null,
+    "trancheEffectif": "01",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 19171000000,
+        "resultatNet": 365000000
+      }
+    ],
+    "nombreEtablissements": 5,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "48 RUE ALBERT DHALENNE 93400 SAINT-OUEN-SUR-SEINE",
+      "codePostal": "93400",
+      "commune": "SAINT-OUEN-SUR-SEINE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/389058447",
+        "identifiant": "389058447",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q3117359",
+    "siren": "652014051",
+    "nomSirene": "CARREFOUR",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1963-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "02",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 81149000000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 7,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "93 AVENUE DE PARIS 91300 MASSY",
+      "codePostal": "91300",
+      "commune": "MASSY"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/652014051",
+        "identifiant": "652014051",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q3198944",
+    "siren": "447800475",
+    "nomSirene": "CLARIANE",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2003-03-12",
+    "dateFermeture": null,
+    "trancheEffectif": "31",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 5281757000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 14,
+    "nombreEtablissementsOuverts": 4,
+    "siege": {
+      "adresse": "21-25 21 RUE BALZAC 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/447800475",
+        "identifiant": "447800475",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q3391735",
+    "siren": "955512611",
+    "nomSirene": "OPMOBILITY SE",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "ETI",
+    "etatAdministratif": "A",
+    "dateCreation": "1955-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "01",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 10216000000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 2,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "19 BOULEVARD JULES CARTERET 69007 LYON",
+      "codePostal": "69007",
+      "commune": "LYON"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/955512611",
+        "identifiant": "955512611",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q3551621",
+    "siren": "130029754",
+    "nomSirene": "UNIVERSITE DE LILLE",
+    "natureJuridique": "7383",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2021-09-22",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 39,
+    "nombreEtablissementsOuverts": 35,
+    "siege": {
+      "adresse": "42 RUE PAUL DUEZ 59800 LILLE",
+      "codePostal": "59800",
+      "commune": "LILLE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130029754",
+        "identifiant": "130029754",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q3587594",
+    "siren": "444608442",
+    "nomSirene": "ENEDIS",
+    "natureJuridique": "5699",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2002-12-18",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 16912000000,
+        "resultatNet": 661000000
+      }
+    ],
+    "nombreEtablissements": 1586,
+    "nombreEtablissementsOuverts": 1054,
+    "siege": {
+      "adresse": "4 PLACE DE LA PYRAMIDE 92800 PUTEAUX",
+      "codePostal": "92800",
+      "commune": "PUTEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/444608442",
+        "identifiant": "444608442",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q407448",
+    "siren": "552096281",
+    "nomSirene": "L'AIR LIQUIDE SOCIETE ANONYME POUR L'ETUDE ET L'EXPLOITATION DES PROCEDES GEORGES CLAUDE",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1955-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "42",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 27057800000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 160,
+    "nombreEtablissementsOuverts": 7,
+    "siege": {
+      "adresse": "75 QUAI D'ORSAY 75007 PARIS",
+      "codePostal": "75007",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552096281",
+        "identifiant": "552096281",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q41497113",
+    "siren": "130023385",
+    "nomSirene": "SORBONNE UNIVERSITE",
+    "natureJuridique": "7383",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2018-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 41,
+    "nombreEtablissementsOuverts": 40,
+    "siege": {
+      "adresse": "21 RUE DE L'ECOLE DE MEDECINE 75006 PARIS",
+      "codePostal": "75006",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130023385",
+        "identifiant": "130023385",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q4173330",
+    "siren": "130015506",
+    "nomSirene": "UNIVERSITE DE LORRAINE",
+    "natureJuridique": "7383",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2012-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 116,
+    "nombreEtablissementsOuverts": 101,
+    "siege": {
+      "adresse": "34 COURS LEOPOLD 54000 NANCY",
+      "codePostal": "54000",
+      "commune": "NANCY"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130015506",
+        "identifiant": "130015506",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q460487",
+    "siren": "712042456",
+    "nomSirene": "DASSAULT AVIATION",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1971-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 7425969000,
+        "resultatNet": 977247000
+      }
+    ],
+    "nombreEtablissements": 22,
+    "nombreEtablissementsOuverts": 14,
+    "siege": {
+      "adresse": "78 QUAI MARCEL DASSAULT 92210 SAINT-CLOUD",
+      "codePostal": "92210",
+      "commune": "SAINT-CLOUD"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712042456",
+        "identifiant": "712042456",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q49053",
+    "siren": "542048574",
+    "nomSirene": "SCHNEIDER ELECTRIC SE",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1900-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "02",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 40152000000,
+        "resultatNet": 4351000000
+      }
+    ],
+    "nombreEtablissements": 56,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "1884 BOULEVARD DE LA DEFENSE 92000 NANTERRE",
+      "codePostal": "92000",
+      "commune": "NANTERRE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542048574",
+        "identifiant": "542048574",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q499707",
+    "siren": "662042449",
+    "nomSirene": "BNP PARIBAS (HELLO BANK!)",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1966-07-01",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 48831000000,
+        "resultatNet": 12187000000
+      }
+    ],
+    "nombreEtablissements": 3882,
+    "nombreEtablissementsOuverts": 1833,
+    "siege": {
+      "adresse": "16 BOULEVARD DES ITALIENS 75009 PARIS",
+      "codePostal": "75009",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/662042449",
+        "identifiant": "662042449",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q504998",
+    "siren": "775670417",
+    "nomSirene": "LVMH MOET HENNESSY LOUIS VUITTON",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1971-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "12",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 80807000000,
+        "resultatNet": 11222000000
+      }
+    ],
+    "nombreEtablissements": 2,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "22 AVENUE MONTAIGNE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775670417",
+        "identifiant": "775670417",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q55849612",
+    "siren": "130025737",
+    "nomSirene": "UNIVERSITE PARIS CITE",
+    "natureJuridique": "7383",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2019-03-22",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 16,
+    "nombreEtablissementsOuverts": 16,
+    "siege": {
+      "adresse": "85 BOULEVARD SAINT-GERMAIN 75006 PARIS",
+      "codePostal": "75006",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/130025737",
+        "identifiant": "130025737",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q56853086",
+    "siren": "712049618",
+    "nomSirene": "ESSILORLUXOTTICA",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1971-12-31",
+    "dateFermeture": null,
+    "trancheEffectif": "21",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 28491000000,
+        "resultatNet": 2443000000
+      }
+    ],
+    "nombreEtablissements": 60,
+    "nombreEtablissementsOuverts": 2,
+    "siege": {
+      "adresse": "147 RUE DE PARIS 94220 CHARENTON-LE-PONT",
+      "codePostal": "94220",
+      "commune": "CHARENTON-LE-PONT"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712049618",
+        "identifiant": "712049618",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q590952",
+    "siren": "784608416",
+    "nomSirene": "CREDIT AGRICOLE SA",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1900-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "51",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 28079000000,
+        "resultatNet": 8053000000
+      }
+    ],
+    "nombreEtablissements": 15,
+    "nombreEtablissementsOuverts": 15,
+    "siege": {
+      "adresse": "12 PLACE DES ETATS UNIS 92120 MONTROUGE",
+      "codePostal": "92120",
+      "commune": "MONTROUGE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784608416",
+        "identifiant": "784608416",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q636755",
+    "siren": "421259615",
+    "nomSirene": "LEGRAND",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1998-12-01",
+    "dateFermeture": null,
+    "trancheEffectif": "21",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 9480600000,
+        "resultatNet": 1252300000
+      }
+    ],
+    "nombreEtablissements": 4,
+    "nombreEtablissementsOuverts": 2,
+    "siege": {
+      "adresse": "TASSIGNY 128 AVENUE MARECHAL DE LATTRE DE TASSIGNY 87000 LIMOGES",
+      "codePostal": "87000",
+      "commune": "LIMOGES"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/421259615",
+        "identifiant": "421259615",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q6686",
+    "siren": "441639465",
+    "nomSirene": "RENAULT (RENAULT)",
+    "natureJuridique": "5510",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2002-04-01",
+    "dateFermeture": null,
+    "trancheEffectif": "01",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 57922000000,
+        "resultatNet": -10795000000
+      }
+    ],
+    "nombreEtablissements": 9,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "122-122 122 B AVENUE DU GENERAL LECLERC 92100 BOULOGNE-BILLANCOURT",
+      "codePostal": "92100",
+      "commune": "BOULOGNE-BILLANCOURT"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/441639465",
+        "identifiant": "441639465",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q6746",
+    "siren": "642050199",
+    "nomSirene": "AUTOMOBILES CITROEN",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1982-09-01",
+    "dateFermeture": null,
+    "trancheEffectif": "NN",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 9394862000,
+        "resultatNet": 206359000
+      }
+    ],
+    "nombreEtablissements": 55,
+    "nombreEtablissementsOuverts": 9,
+    "siege": {
+      "adresse": "43 RUE JEAN PIERRE TIMBAUD 78300 POISSY",
+      "codePostal": "78300",
+      "commune": "POISSY"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/642050199",
+        "identifiant": "642050199",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q676585",
+    "siren": "055800296",
+    "nomSirene": "FNAC DARTY",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1955-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "11",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 10329800000,
+        "resultatNet": 140400000
+      }
+    ],
+    "nombreEtablissements": 5,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "ZAC PORT D'IVRY 9 RUE DES BATEAUX LAVOIRS 94200 IVRY-SUR-SEINE",
+      "codePostal": "94200",
+      "commune": "IVRY-SUR-SEINE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/055800296",
+        "identifiant": "055800296",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q678565",
+    "siren": "542039532",
+    "nomSirene": "COMPAGNIE DE SAINT-GOBAIN",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1981-12-31",
+    "dateFermeture": null,
+    "trancheEffectif": "31",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 46483000000,
+        "resultatNet": 2975000000
+      }
+    ],
+    "nombreEtablissements": 16,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "TOUR SAINT-GOBAIN 12 PLACE DE L'IRIS 92400 COURBEVOIE",
+      "codePostal": "92400",
+      "commune": "COURBEVOIE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542039532",
+        "identifiant": "542039532",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q689093",
+    "siren": "429338130",
+    "nomSirene": "GAMELOFT SE",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1999-12-01",
+    "dateFermeture": null,
+    "trancheEffectif": "12",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 277392000,
+        "resultatNet": 4199000
+      }
+    ],
+    "nombreEtablissements": 5,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "14 RUE AUBER 75009 PARIS",
+      "codePostal": "75009",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/429338130",
+        "identifiant": "429338130",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q757689",
+    "siren": "323623603",
+    "nomSirene": "ATOS GROUP",
+    "natureJuridique": "5800",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1982-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "01",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 8001000000,
+        "resultatNet": -1404000000
+      }
+    ],
+    "nombreEtablissements": 41,
+    "nombreEtablissementsOuverts": 3,
+    "siege": {
+      "adresse": "RIVER OUEST 80 QUAI VOLTAIRE 95870 BEZONS",
+      "codePostal": "95870",
+      "commune": "BEZONS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/323623603",
+        "identifiant": "323623603",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q762953",
+    "siren": "330416074",
+    "nomSirene": "PERENCO",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "ETI",
+    "etatAdministratif": "A",
+    "dateCreation": "1984-07-01",
+    "dateFermeture": null,
+    "trancheEffectif": "32",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 261013503,
+        "resultatNet": 7191782
+      }
+    ],
+    "nombreEtablissements": 3,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "7 RUE DE LOGELBACH 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330416074",
+        "identifiant": "330416074",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q773875",
+    "siren": "414815217",
+    "nomSirene": "SAFRAN AIRCRAFT ENGINES",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1997-12-01",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 16215866000,
+        "resultatNet": 1933114000
+      }
+    ],
+    "nombreEtablissements": 22,
+    "nombreEtablissementsOuverts": 11,
+    "siege": {
+      "adresse": "2 BOULEVARD DU GENERAL MARTIAL VALIN 75015 PARIS",
+      "codePostal": "75015",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/414815217",
+        "identifiant": "414815217",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q794563",
+    "siren": "552016628",
+    "nomSirene": "AEROPORTS DE PARIS (ADP)",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1955-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [
+      {
+        "annee": 2023,
+        "ca": 5495000000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 24,
+    "nombreEtablissementsOuverts": 22,
+    "siege": {
+      "adresse": "1 RUE DE FRANCE 93290 TREMBLAY-EN-FRANCE",
+      "codePostal": "93290",
+      "commune": "TREMBLAY-EN-FRANCE"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552016628",
+        "identifiant": "552016628",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q795981",
+    "siren": "552008443",
+    "nomSirene": "SOCIETE BIC",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "ETI",
+    "etatAdministratif": "A",
+    "dateCreation": "1900-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "NN",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 2196635000,
+        "resultatNet": 212012000
+      }
+    ],
+    "nombreEtablissements": 8,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "12-22 12 BOULEVARD VICTOR HUGO 92110 CLICHY",
+      "codePostal": "92110",
+      "commune": "CLICHY"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552008443",
+        "identifiant": "552008443",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q806950",
+    "siren": "572104891",
+    "nomSirene": "BANQUE DE FRANCE (BDF)",
+    "natureJuridique": "4160",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1957-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [],
+    "nombreEtablissements": 318,
+    "nombreEtablissementsOuverts": 148,
+    "siege": {
+      "adresse": "1 RUE LA VRILLIERE 75001 PARIS",
+      "codePostal": "75001",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572104891",
+        "identifiant": "572104891",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q837049",
+    "siren": "582041943",
+    "nomSirene": "PERNOD RICARD",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1958-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "41",
+    "finances": [
+      {
+        "annee": 2024,
+        "ca": 11598000000,
+        "resultatNet": 0
+      }
+    ],
+    "nombreEtablissements": 4,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "5 COURS PAUL RICARD 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/582041943",
+        "identifiant": "582041943",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q840045",
+    "siren": "954506077",
+    "nomSirene": "RENAULT TRUCKS (RT)",
+    "natureJuridique": "5710",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1954-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "52",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 6400000000,
+        "resultatNet": 152600000
+      }
+    ],
+    "nombreEtablissements": 57,
+    "nombreEtablissementsOuverts": 10,
+    "siege": {
+      "adresse": "99 ROUTE DE LYON 69800 SAINT-PRIEST",
+      "codePostal": "69800",
+      "commune": "SAINT-PRIEST"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/954506077",
+        "identifiant": "954506077",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q843887",
+    "siren": "572076396",
+    "nomSirene": "HERMES INTERNATIONAL",
+    "natureJuridique": "5308",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1957-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "41",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 16002000000,
+        "resultatNet": 4560000000
+      }
+    ],
+    "nombreEtablissements": 20,
+    "nombreEtablissementsOuverts": 11,
+    "siege": {
+      "adresse": "24 RUE DU FAUBOURG SAINT-HONORE 75008 PARIS",
+      "codePostal": "75008",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572076396",
+        "identifiant": "572076396",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q889624",
+    "siren": "384560942",
+    "nomSirene": "LEROY MERLIN FRANCE",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1992-02-17",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 7515779000,
+        "resultatNet": 256927000
+      }
+    ],
+    "nombreEtablissements": 250,
+    "nombreEtablissementsOuverts": 191,
+    "siege": {
+      "adresse": "RUE CHANZY 59260 LEZENNES",
+      "codePostal": "59260",
+      "commune": "LEZENNES"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/384560942",
+        "identifiant": "384560942",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q912413",
+    "siren": "380129866",
+    "nomSirene": "ORANGE",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1991-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "53",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 40396000000,
+        "resultatNet": 1139000000
+      }
+    ],
+    "nombreEtablissements": 4468,
+    "nombreEtablissementsOuverts": 1859,
+    "siege": {
+      "adresse": "111 QUAI DU PRESIDENT ROOSEVELT 92130 ISSY-LES-MOULINEAUX",
+      "codePostal": "92130",
+      "commune": "ISSY-LES-MOULINEAUX"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q931207",
+    "siren": "552075020",
+    "nomSirene": "KERING",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "1955-01-01",
+    "dateFermeture": null,
+    "trancheEffectif": "41",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 14675000000,
+        "resultatNet": 39000000
+      }
+    ],
+    "nombreEtablissements": 15,
+    "nombreEtablissementsOuverts": 4,
+    "siege": {
+      "adresse": "40 RUE DE SEVRES 75007 PARIS",
+      "codePostal": "75007",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
+        "identifiant": "552075020",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  },
+  {
+    "id": "Q962489",
+    "siren": "479973513",
+    "nomSirene": "REXEL",
+    "natureJuridique": "5599",
+    "categorieEntreprise": "GE",
+    "etatAdministratif": "A",
+    "dateCreation": "2004-12-15",
+    "dateFermeture": null,
+    "trancheEffectif": "01",
+    "finances": [
+      {
+        "annee": 2025,
+        "ca": 19414600000,
+        "resultatNet": 591400000
+      }
+    ],
+    "nombreEtablissements": 4,
+    "nombreEtablissementsOuverts": 1,
+    "siege": {
+      "adresse": "13 BOULEVARD DU FORT DE VAUX 75017 PARIS",
+      "codePostal": "75017",
+      "commune": "PARIS"
+    },
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/479973513",
+        "identifiant": "479973513",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "recupereLe": "2026-12-13"
+  }
+]

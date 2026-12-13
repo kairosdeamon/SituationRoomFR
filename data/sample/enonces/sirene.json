@@ -1,0 +1,2757 @@
+[
+  {
+    "id": "gouvernance:055812440>Q1475554:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:055812440",
+    "cible": "Q1475554",
+    "sujetLibelle": "BELLON SA",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301940219",
+        "identifiant": "301940219 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:315172445>Q1431486:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:315172445",
+    "cible": "Q1431486",
+    "sujetLibelle": "BEAS",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:315172445>Q912413:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:315172445",
+    "cible": "Q912413",
+    "sujetLibelle": "BEAS",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:327888111>Q1052684:pr-sident-de-sas",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:327888111",
+    "cible": "Q1052684",
+    "sujetLibelle": "CEGID GROUP",
+    "qualite": "Président de SAS",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/410218010",
+        "identifiant": "410218010 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:334028123>Q3198944:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:334028123",
+    "cible": "Q3198944",
+    "sujetLibelle": "PREDICA PREVOYANCE DIALOGUE DU CREDIT AGRICOLE",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/447800475",
+        "identifiant": "447800475 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:342061942>Q843887:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:342061942",
+    "cible": "Q843887",
+    "sujetLibelle": "GRANT THORNTON AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572076396",
+        "identifiant": "572076396 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:342731973>Q931207:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:342731973",
+    "cible": "Q931207",
+    "sujetLibelle": "FINANCIERE PINAULT",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
+        "identifiant": "552075020 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q1023867:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q1023867",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/562024422",
+        "identifiant": "562024422 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q1124861:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q1124861",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/432766947",
+        "identifiant": "432766947 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q1144929:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q1144929",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542105572",
+        "identifiant": "542105572 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q1161666:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q1161666",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552059024",
+        "identifiant": "552059024 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q134562647:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q134562647",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/854800745",
+        "identifiant": "854800745 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q1475312:autre-commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q1475312",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Autre, Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552037806",
+        "identifiant": "552037806 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q1475554:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q1475554",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301940219",
+        "identifiant": "301940219 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q154037:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q154037",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542051180",
+        "identifiant": "542051180 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q155573:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q155573",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/352383715",
+        "identifiant": "352383715 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q156077:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q156077",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/632012100",
+        "identifiant": "632012100 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q160054:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q160054",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572093920",
+        "identifiant": "572093920 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q21605526:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q21605526",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/412280737",
+        "identifiant": "412280737 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q309031:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q309031",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542011606",
+        "identifiant": "542011606 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q56853086:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q56853086",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712049618",
+        "identifiant": "712049618 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q794563:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q794563",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552016628",
+        "identifiant": "552016628 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q795981:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q795981",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552008443",
+        "identifiant": "552008443 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q889624:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q889624",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/384560942",
+        "identifiant": "384560942 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:344366315>Q931207:autre-commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:344366315",
+    "cible": "Q931207",
+    "sujetLibelle": "ERNST & YOUNG AUDIT",
+    "qualite": "Autre, Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
+        "identifiant": "552075020 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:351497649>Q1052684:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:351497649",
+    "cible": "Q1052684",
+    "sujetLibelle": "FORVIS MAZARS",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/410218010",
+        "identifiant": "410218010 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:352258115>Q843887:autre",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:352258115",
+    "cible": "Q843887",
+    "sujetLibelle": "EMILE HERMES SAS",
+    "qualite": "Autre",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572076396",
+        "identifiant": "572076396 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:377652938>Q155573:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:377652938",
+    "cible": "Q155573",
+    "sujetLibelle": "AUDITEX",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/352383715",
+        "identifiant": "352383715 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:377652938>Q160054:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:377652938",
+    "cible": "Q160054",
+    "sujetLibelle": "AUDITEX",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572093920",
+        "identifiant": "572093920 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:377652938>Q762953:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:377652938",
+    "cible": "Q762953",
+    "sujetLibelle": "AUDITEX",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330416074",
+        "identifiant": "330416074 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:377652938>Q889624:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:377652938",
+    "cible": "Q889624",
+    "sujetLibelle": "AUDITEX",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/384560942",
+        "identifiant": "384560942 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:377652938>Q931207:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:377652938",
+    "cible": "Q931207",
+    "sujetLibelle": "AUDITEX",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
+        "identifiant": "552075020 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:377876164>Q837049:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:377876164",
+    "cible": "Q837049",
+    "sujetLibelle": "DELOITTE TOUCHE TOHMATSU",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/582041943",
+        "identifiant": "582041943 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:387953961>Q2074255:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:387953961",
+    "cible": "Q2074255",
+    "sujetLibelle": "FORVIS MAZARS & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/332110097",
+        "identifiant": "332110097 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:387953961>Q636755:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:387953961",
+    "cible": "Q636755",
+    "sujetLibelle": "MAZARS & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/421259615",
+        "identifiant": "421259615 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:389818832>Q795981:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:389818832",
+    "cible": "Q795981",
+    "sujetLibelle": "SOCIETE M.B.D.",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552008443",
+        "identifiant": "552008443 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:409030053>Q156077:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:409030053",
+    "cible": "Q156077",
+    "sujetLibelle": "TETHYS",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/632012100",
+        "identifiant": "632012100 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:433975224>Q1421914:autre",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:433975224",
+    "cible": "Q1421914",
+    "sujetLibelle": "BPIFRANCE INVESTISSEMENT",
+    "qualite": "Autre",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542023841",
+        "identifiant": "542023841 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:433975224>Q309084:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:433975224",
+    "cible": "Q309084",
+    "sujetLibelle": "BPIFRANCE INVESTISSEMENT",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/389058447",
+        "identifiant": "389058447 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q13416787:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q13416787",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542107651",
+        "identifiant": "542107651 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q1421914:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q1421914",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542023841",
+        "identifiant": "542023841 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q1632461:autre-commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q1632461",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Autre, Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/403210032",
+        "identifiant": "403210032 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q1799825:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q1799825",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/331142554",
+        "identifiant": "331142554 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q19951610:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q19951610",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/519032247",
+        "identifiant": "519032247 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q3198944:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q3198944",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/447800475",
+        "identifiant": "447800475 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q3391735:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q3391735",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/955512611",
+        "identifiant": "955512611 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q499707:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q499707",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/662042449",
+        "identifiant": "662042449 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q762953:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q762953",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330416074",
+        "identifiant": "330416074 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:438476913>Q773875:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:438476913",
+    "cible": "Q773875",
+    "sujetLibelle": "ERNST & YOUNG ET AUTRES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/414815217",
+        "identifiant": "414815217 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:439208190>Q590952:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:439208190",
+    "cible": "Q590952",
+    "sujetLibelle": "SAS RUE LA BOETIE",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784608416",
+        "identifiant": "784608416 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:480307131>Q757689:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:480307131",
+    "cible": "Q757689",
+    "sujetLibelle": "BDO PARIS",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/323623603",
+        "identifiant": "323623603 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:509584074>Q1431486:autre",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:509584074",
+    "cible": "Q1431486",
+    "sujetLibelle": "BPIFRANCE PARTICIPATIONS",
+    "qualite": "Autre",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:509584074>Q912413:autre",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:509584074",
+    "cible": "Q912413",
+    "sujetLibelle": "BPIFRANCE PARTICIPATIONS",
+    "qualite": "Autre",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:521477851>Q104185516:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:521477851",
+    "cible": "Q104185516",
+    "sujetLibelle": "TRANSDEV GROUP",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542104377",
+        "identifiant": "542104377 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:552043002>Q131005:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:552043002",
+    "cible": "Q131005",
+    "sujetLibelle": "AIR FRANCE - KLM",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/420495178",
+        "identifiant": "420495178 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q1127887:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q1127887",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/343134763",
+        "identifiant": "343134763 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q131005:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q131005",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/420495178",
+        "identifiant": "420495178 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q13416787:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q13416787",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542107651",
+        "identifiant": "542107651 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q1421914:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q1421914",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542023841",
+        "identifiant": "542023841 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q1431486:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q1431486",
+    "sujetLibelle": "DELOITTE  & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q156077:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q156077",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/632012100",
+        "identifiant": "632012100 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q1632461:autre-commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q1632461",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Autre, Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/403210032",
+        "identifiant": "403210032 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q212599:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q212599",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/602036444",
+        "identifiant": "602036444 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q2392255:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q2392255",
+    "sujetLibelle": "DELOITTE & ASSOCIES ",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301292702",
+        "identifiant": "301292702 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q2663746:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q2663746",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/835150434",
+        "identifiant": "835150434 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q3006236:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q3006236",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775577018",
+        "identifiant": "775577018 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q3117359:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q3117359",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/652014051",
+        "identifiant": "652014051 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q499707:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q499707",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/662042449",
+        "identifiant": "662042449 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q504998:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q504998",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775670417",
+        "identifiant": "775670417 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q6746:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q6746",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/642050199",
+        "identifiant": "642050199 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q676585:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q676585",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/055800296",
+        "identifiant": "055800296 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q678565:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q678565",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542039532",
+        "identifiant": "542039532 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q794563:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q794563",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552016628",
+        "identifiant": "552016628 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q806950:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q806950",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572104891",
+        "identifiant": "572104891 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q840045:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q840045",
+    "sujetLibelle": "DELOITTE & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/954506077",
+        "identifiant": "954506077 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:572028041>Q912413:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:572028041",
+    "cible": "Q912413",
+    "sujetLibelle": "DELOITTE  & ASSOCIES",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:629501537>Q837049:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:629501537",
+    "cible": "Q837049",
+    "sujetLibelle": "SOCIETE PAUL RICARD",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/582041943",
+        "identifiant": "582041943 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:632013843>Q1034621:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:632013843",
+    "cible": "Q1034621",
+    "sujetLibelle": "GRANT THORNTON",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330703844",
+        "identifiant": "330703844 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:632013843>Q1052684:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:632013843",
+    "cible": "Q1052684",
+    "sujetLibelle": "CABINET GRANT THORNTON",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/410218010",
+        "identifiant": "410218010 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:632013843>Q1127887:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:632013843",
+    "cible": "Q1127887",
+    "sujetLibelle": "GRANT THORNTON",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/343134763",
+        "identifiant": "343134763 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:632013843>Q2663746:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:632013843",
+    "cible": "Q2663746",
+    "sujetLibelle": "GRANT THORNTON",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/835150434",
+        "identifiant": "835150434 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:632013843>Q460487:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:632013843",
+    "cible": "Q460487",
+    "sujetLibelle": "GRANT THORNTON",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712042456",
+        "identifiant": "712042456 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:632013843>Q689093:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:632013843",
+    "cible": "Q689093",
+    "sujetLibelle": "GRANT THORNTON",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/429338130",
+        "identifiant": "429338130 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:632013843>Q795981:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:632013843",
+    "cible": "Q795981",
+    "sujetLibelle": "GRANT THORNTON",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552008443",
+        "identifiant": "552008443 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:652044371>Q1431486:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:652044371",
+    "cible": "Q1431486",
+    "sujetLibelle": "SALUSTRO REYDEL",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:652044371>Q912413:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:652044371",
+    "cible": "Q912413",
+    "sujetLibelle": "SALUSTRO REYDEL",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:652044371>Q962489:commissaire-aux-comptes-suppl-ant",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:652044371",
+    "cible": "Q962489",
+    "sujetLibelle": "SALUSTRO REYDEL",
+    "qualite": "Commissaire aux comptes suppléant",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/479973513",
+        "identifiant": "479973513 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q111546:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q111546",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419838529",
+        "identifiant": "419838529 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q1161666:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q1161666",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552059024",
+        "identifiant": "552059024 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q131005:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q131005",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/420495178",
+        "identifiant": "420495178 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q1475312:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q1475312",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552037806",
+        "identifiant": "552037806 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q1537378:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q1537378",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542080601",
+        "identifiant": "542080601 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q154037:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q154037",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542051180",
+        "identifiant": "542051180 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q158205:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q158205",
+    "sujetLibelle": "PRICEWATHERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/395030844",
+        "identifiant": "395030844 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q212599:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q212599",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/602036444",
+        "identifiant": "602036444 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q21605526:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q21605526",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/412280737",
+        "identifiant": "412280737 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q2392255:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q2392255",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301292702",
+        "identifiant": "301292702 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q3006236:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q3006236",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775577018",
+        "identifiant": "775577018 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q309084:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q309084",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/389058447",
+        "identifiant": "389058447 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q3391735:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q3391735",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/955512611",
+        "identifiant": "955512611 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q407448:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q407448",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552096281",
+        "identifiant": "552096281 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q460487:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q460487",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712042456",
+        "identifiant": "712042456 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q49053:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q49053",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT ",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542048574",
+        "identifiant": "542048574 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q590952:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q590952",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784608416",
+        "identifiant": "784608416 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q636755:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q636755",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/421259615",
+        "identifiant": "421259615 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q843887:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q843887",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572076396",
+        "identifiant": "572076396 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q931207:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q931207",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552075020",
+        "identifiant": "552075020 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:672006483>Q962489:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:672006483",
+    "cible": "Q962489",
+    "sujetLibelle": "PRICEWATERHOUSECOOPERS AUDIT",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/479973513",
+        "identifiant": "479973513 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:752965632>Q3071473:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:752965632",
+    "cible": "Q3071473",
+    "sujetLibelle": "EXPERIAL",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/328084074",
+        "identifiant": "328084074 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q1023867:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q1023867",
+    "sujetLibelle": "KPMG",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/562024422",
+        "identifiant": "562024422 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q111546:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q111546",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/419838529",
+        "identifiant": "419838529 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q1124861:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q1124861",
+    "sujetLibelle": "KPMG SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/432766947",
+        "identifiant": "432766947 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q1431486:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q1431486",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q1475554:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q1475554",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/301940219",
+        "identifiant": "301940219 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q1537378:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q1537378",
+    "sujetLibelle": "KPMG S.A.",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542080601",
+        "identifiant": "542080601 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q155573:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q155573",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/352383715",
+        "identifiant": "352383715 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q160054:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q160054",
+    "sujetLibelle": "KPMG S.A.",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572093920",
+        "identifiant": "572093920 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q3587594:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q3587594",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/444608442",
+        "identifiant": "444608442 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q407448:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q407448",
+    "sujetLibelle": "KPMG S.A.",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/552096281",
+        "identifiant": "552096281 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q6686:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q6686",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/441639465",
+        "identifiant": "441639465 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q676585:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q676585",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/055800296",
+        "identifiant": "055800296 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q678565:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q678565",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542039532",
+        "identifiant": "542039532 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q837049:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q837049",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/582041943",
+        "identifiant": "582041943 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q889624:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q889624",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/384560942",
+        "identifiant": "384560942 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q912413:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q912413",
+    "sujetLibelle": "KPMG S.A",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/380129866",
+        "identifiant": "380129866 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:775726417>Q962489:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:775726417",
+    "cible": "Q962489",
+    "sujetLibelle": "KPMG S.A.",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/479973513",
+        "identifiant": "479973513 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q1034621:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q1034621",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/330703844",
+        "identifiant": "330703844 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q104185516:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q104185516",
+    "sujetLibelle": "FOVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542104377",
+        "identifiant": "542104377 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q158205:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q158205",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/395030844",
+        "identifiant": "395030844 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q19951610:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q19951610",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/519032247",
+        "identifiant": "519032247 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q309084:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q309084",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/389058447",
+        "identifiant": "389058447 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q3117359:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q3117359",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/652014051",
+        "identifiant": "652014051 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q3198944:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q3198944",
+    "sujetLibelle": "MAZARS",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/447800475",
+        "identifiant": "447800475 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q3587594:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q3587594",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/444608442",
+        "identifiant": "444608442 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q49053:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q49053",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/542048574",
+        "identifiant": "542048574 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q504998:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q504998",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/775670417",
+        "identifiant": "775670417 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q56853086:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q56853086",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/712049618",
+        "identifiant": "712049618 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q590952:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q590952",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/784608416",
+        "identifiant": "784608416 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q6686:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q6686",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/441639465",
+        "identifiant": "441639465 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q757689:autre-commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q757689",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Autre, Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/323623603",
+        "identifiant": "323623603 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q773875:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q773875",
+    "sujetLibelle": "FORVIS MAZARS",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/414815217",
+        "identifiant": "414815217 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:784824153>Q806950:commissaire-aux-comptes-titulaire",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:784824153",
+    "cible": "Q806950",
+    "sujetLibelle": "FORVIS MAZARS SA",
+    "qualite": "Commissaire aux comptes titulaire",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/572104891",
+        "identifiant": "572104891 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:870200466>Q151107:autre",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:870200466",
+    "cible": "Q151107",
+    "sujetLibelle": "SOCIETE AUXILIAIRE DE GESTION - SAGES",
+    "qualite": "Autre",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/855200887",
+        "identifiant": "855200887 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:879185791>Q1023867:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:879185791",
+    "cible": "Q1023867",
+    "sujetLibelle": "MERIT FRANCE",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/562024422",
+        "identifiant": "562024422 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  },
+  {
+    "id": "gouvernance:992490227>Q3117359:administrateur",
+    "categorie": "gouvernance",
+    "type": "dirigeant-personne-morale",
+    "sujet": "siren:992490227",
+    "cible": "Q3117359",
+    "sujetLibelle": "CARRIX",
+    "qualite": "Administrateur",
+    "sources": [
+      {
+        "type": "sirene",
+        "url": "https://annuaire-entreprises.data.gouv.fr/entreprise/652014051",
+        "identifiant": "652014051 dirigeants",
+        "recupereLe": "2026-12-13"
+      }
+    ],
+    "confiance": 0.6,
+    "methode": "structure"
+  }
+]

@@ -103,7 +103,7 @@
   {
     "id": "capital:Q1127887>Q2663746",
     "categorie": "capital",
-    "type": "filiale",
+    "type": "controle",
     "sujet": "Q1127887",
     "cible": "Q2663746",
     "cibleLibelle": "Canal+",
@@ -122,13 +122,16 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.85,
-    "methode": "structure"
+    "confiance": 0.9,
+    "methode": "structure",
+    "part": {
+      "exacte": 100
+    }
   },
   {
     "id": "capital:Q1127887>Q689093",
     "categorie": "capital",
-    "type": "filiale",
+    "type": "controle",
     "sujet": "Q1127887",
     "cible": "Q689093",
     "cibleLibelle": "Gameloft",
@@ -147,8 +150,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.85,
-    "methode": "structure"
+    "confiance": 0.9,
+    "methode": "structure",
+    "part": {
+      "exacte": 100
+    }
   },
   {
     "id": "capital:Q126620187>Q134639158",
@@ -850,8 +856,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.8,
+    "methode": "structure",
+    "part": {
+      "exacte": 8
+    }
   },
   {
     "id": "capital:Q188273>Q1041320",
@@ -889,7 +898,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2021"
   },
   {
     "id": "capital:Q188273>Q113946210",
@@ -1250,7 +1260,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2009"
   },
   {
     "id": "capital:Q188273>Q51540919",
@@ -1326,7 +1337,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2015"
   },
   {
     "id": "capital:Q188273>Q7269628",
@@ -1958,7 +1970,7 @@
   {
     "id": "capital:Q19951610>Q28873015",
     "categorie": "capital",
-    "type": "participation",
+    "type": "co-controle",
     "sujet": "Q19951610",
     "cible": "Q28873015",
     "cibleLibelle": "Europropulsion",
@@ -1971,8 +1983,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.8,
+    "methode": "structure",
+    "part": {
+      "exacte": 50
+    }
   },
   {
     "id": "capital:Q19951610>Q2990202",
@@ -2028,13 +2043,16 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.8,
+    "methode": "structure",
+    "part": {
+      "exacte": 40
+    }
   },
   {
     "id": "capital:Q19951610>Q309867",
     "categorie": "capital",
-    "type": "filiale",
+    "type": "controle",
     "sujet": "Q19951610",
     "cible": "Q309867",
     "cibleLibelle": "Arianespace",
@@ -2053,8 +2071,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.85,
-    "methode": "structure"
+    "confiance": 0.9,
+    "methode": "structure",
+    "part": {
+      "exacte": 73.69
+    }
   },
   {
     "id": "capital:Q19951610>Q3488772",
@@ -2116,8 +2137,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.8,
+    "methode": "structure",
+    "part": {
+      "exacte": 35
+    }
   },
   {
     "id": "capital:Q212599>Q12716714",
@@ -2155,7 +2179,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2016"
   },
   {
     "id": "capital:Q212599>Q1630895",
@@ -2212,7 +2237,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2015-12-01"
   },
   {
     "id": "capital:Q212599>Q1709809",
@@ -2402,7 +2428,9 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "1982",
+    "fin": "1994"
   },
   {
     "id": "capital:Q212599>Q3147425",
@@ -2497,7 +2525,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2018-09-04"
   },
   {
     "id": "capital:Q212599>Q7093629",
@@ -2516,7 +2545,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2016-02-01"
   },
   {
     "id": "capital:Q212599>Q749431",
@@ -3769,13 +3799,16 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.8,
+    "methode": "structure",
+    "part": {
+      "exacte": 35
+    }
   },
   {
     "id": "capital:Q2311>Q155573",
     "categorie": "capital",
-    "type": "filiale",
+    "type": "controle",
     "sujet": "Q2311",
     "cible": "Q155573",
     "cibleLibelle": "Airbus Helicopters",
@@ -3788,13 +3821,16 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.8,
-    "methode": "structure"
+    "confiance": 0.9,
+    "methode": "structure",
+    "part": {
+      "exacte": 100
+    }
   },
   {
     "id": "capital:Q2311>Q19951610",
     "categorie": "capital",
-    "type": "participation",
+    "type": "co-controle",
     "sujet": "Q2311",
     "cible": "Q19951610",
     "cibleLibelle": "ArianeGroup",
@@ -3807,8 +3843,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.8,
+    "methode": "structure",
+    "part": {
+      "exacte": 50
+    }
   },
   {
     "id": "capital:Q2663746>Q1032455",
@@ -4876,7 +4915,7 @@
   {
     "id": "capital:Q2663746>Q55391931",
     "categorie": "capital",
-    "type": "filiale",
+    "type": "participation",
     "sujet": "Q2663746",
     "cible": "Q55391931",
     "cibleLibelle": "Viaplay Group",
@@ -4896,7 +4935,10 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "part": {
+      "exacte": 12
+    }
   },
   {
     "id": "capital:Q2663746>Q55595902",
@@ -5072,7 +5114,7 @@
   {
     "id": "capital:Q3006236>Q17265920",
     "categorie": "capital",
-    "type": "participation",
+    "type": "controle",
     "sujet": "Q3006236",
     "cible": "Q17265920",
     "cibleLibelle": "Leetchi",
@@ -5085,8 +5127,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.9,
+    "methode": "structure",
+    "part": {
+      "exacte": 86
+    }
   },
   {
     "id": "capital:Q3006236>Q18086104",
@@ -5186,8 +5231,11 @@
         "recupereLe": "2026-12-13"
       }
     ],
-    "confiance": 0.6,
-    "methode": "structure"
+    "confiance": 0.8,
+    "methode": "structure",
+    "part": {
+      "exacte": 11.48
+    }
   },
   {
     "id": "capital:Q3006236>Q56303167",
@@ -5269,7 +5317,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2021"
   },
   {
     "id": "capital:Q3417934>Q132114916",
@@ -5294,7 +5343,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2019"
   },
   {
     "id": "capital:Q3417934>Q139834524",
@@ -5319,7 +5369,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2015"
   },
   {
     "id": "capital:Q3417934>Q139859592",
@@ -5338,7 +5389,8 @@
       }
     ],
     "confiance": 0.8,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2010"
   },
   {
     "id": "capital:Q3417934>Q140162104",
@@ -5363,7 +5415,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "1994"
   },
   {
     "id": "capital:Q3417934>Q140169731",
@@ -5388,7 +5441,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "1998"
   },
   {
     "id": "capital:Q3417934>Q140172841",
@@ -5413,7 +5467,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "1999"
   },
   {
     "id": "capital:Q3417934>Q140184472",
@@ -5438,7 +5493,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2006"
   },
   {
     "id": "capital:Q3417934>Q140185063",
@@ -5463,7 +5519,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2003"
   },
   {
     "id": "capital:Q3417934>Q140231570",
@@ -5488,7 +5545,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2019"
   },
   {
     "id": "capital:Q3417934>Q140288103",
@@ -5513,7 +5571,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2021"
   },
   {
     "id": "capital:Q3417934>Q140332194",
@@ -5538,7 +5597,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2012"
   },
   {
     "id": "capital:Q3417934>Q140332248",
@@ -5563,7 +5623,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2010"
   },
   {
     "id": "capital:Q3417934>Q140353966",
@@ -5588,7 +5649,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2019"
   },
   {
     "id": "capital:Q3417934>Q140362890",
@@ -5613,7 +5675,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2021"
   },
   {
     "id": "capital:Q3417934>Q140593590",
@@ -5638,7 +5701,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2010"
   },
   {
     "id": "capital:Q3417934>Q140593698",
@@ -5663,7 +5727,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2010"
   },
   {
     "id": "capital:Q3417934>Q140884391",
@@ -5707,7 +5772,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "1997"
   },
   {
     "id": "capital:Q3417934>Q20746349",
@@ -5732,7 +5798,8 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "2021"
   },
   {
     "id": "capital:Q3551621>Q131438206",
@@ -6288,7 +6355,7 @@
   {
     "id": "capital:Q460487>Q1161666",
     "categorie": "capital",
-    "type": "filiale",
+    "type": "participation",
     "sujet": "Q460487",
     "cible": "Q1161666",
     "cibleLibelle": "Thales",
@@ -6308,7 +6375,10 @@
       }
     ],
     "confiance": 0.85,
-    "methode": "structure"
+    "methode": "structure",
+    "part": {
+      "exacte": 25
+    }
   },
   {
     "id": "capital:Q55849612>Q109042505",
@@ -7080,7 +7150,8 @@
       }
     ],
     "confiance": 0.6,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "1870"
   },
   {
     "id": "capital:Q806950>Q1643072",
@@ -7194,6 +7265,8 @@
       }
     ],
     "confiance": 0.8,
-    "methode": "structure"
+    "methode": "structure",
+    "debut": "1994",
+    "fin": "2013"
   }
 ]

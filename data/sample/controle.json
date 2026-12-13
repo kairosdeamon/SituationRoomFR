@@ -1,0 +1,2329 @@
+{
+  "calculeLe": "2026-12-13",
+  "controle": {
+    "Q1052684": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1052684"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:327888111",
+          "libelle": "CEGID GROUP",
+          "qualite": "Président de SAS"
+        },
+        {
+          "ref": "siren:351497649",
+          "libelle": "FORVIS MAZARS",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:632013843",
+          "libelle": "CABINET GRANT THORNTON",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q3417934": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q3417934"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q137821265": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q137821265"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q111546": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q111546"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q683146": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "GB",
+      "groupeTete": {
+        "ref": "lei:549300WSX3VBUFFJOO66",
+        "libelle": "RELX PLC"
+      },
+      "chaine": [
+        "Q683146",
+        "lei:549300WSX3VBUFFJOO66"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q3006236": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:9695000CG7B84NLR5984",
+        "libelle": "CONFEDERATION NATIONALE CREDIT MUTUEL"
+      },
+      "chaine": [
+        "Q3006236",
+        "lei:9695000CG7B84NLR5984"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q806950": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q806950"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q840045": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q840045"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q762953": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q762953"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:377652938",
+          "libelle": "AUDITEX",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1329463": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q1329463"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q19951610": {
+      "terminal": "co-controle",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q19951610"
+      ],
+      "partEffective": null,
+      "completude": 0.5,
+      "confiance": 0,
+      "motif": "1 contrôleurs distincts",
+      "actionnairesNonControlants": [
+        {
+          "ref": "Q2311",
+          "part": {
+            "exacte": 50
+          },
+          "libelle": null
+        }
+      ],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q131267433": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q131267433"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q126620187": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q126620187"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q1880676": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q1880676"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q2302586": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q2302586"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q2663746": {
+      "terminal": "co-controle",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q2663746"
+      ],
+      "partEffective": null,
+      "completude": 0.5,
+      "confiance": 0,
+      "motif": "2 contrôleurs distincts",
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:632013843",
+          "libelle": "GRANT THORNTON",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q3551621": {
+      "terminal": "personne-physique",
+      "statut": "prive-non-nominatif",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q3551621"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q4173330": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q4173330"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q55849612": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q55849612"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q1421914": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500H6F23WSB0XF696",
+        "libelle": "NOVA ORSAY"
+      },
+      "chaine": [
+        "Q1421914",
+        "lei:969500H6F23WSB0XF696"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:433975224",
+          "libelle": "BPIFRANCE INVESTISSEMENT",
+          "qualite": "Autre"
+        },
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q676585": {
+      "terminal": "personne-physique",
+      "statut": "prive-non-nominatif",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q676585"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q962489": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q962489"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:652044371",
+          "libelle": "SALUSTRO REYDEL",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A.",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1124861": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1124861"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q309031": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "CH",
+      "groupeTete": {
+        "ref": "lei:549300I65KNHL5Z83510",
+        "libelle": "MAUS FRÈRES SA"
+      },
+      "chaine": [
+        "Q309031",
+        "lei:549300I65KNHL5Z83510"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q749431": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "Q212599",
+        "libelle": null
+      },
+      "chaine": [
+        "Q749431",
+        "Q212599"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.8,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q41497113": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q41497113"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q636755": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q636755"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:387953961",
+          "libelle": "MAZARS & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q688893": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "Q309084",
+        "libelle": null
+      },
+      "chaine": [
+        "Q688893",
+        "Q309084"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q3117359": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q3117359"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:992490227",
+          "libelle": "CARRIX",
+          "qualite": "Administrateur"
+        }
+      ]
+    },
+    "Q3587594": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:549300X3UK4GG3FNMO06",
+        "libelle": "ELECTRICITE DE FRANCE"
+      },
+      "chaine": [
+        "Q3587594",
+        "lei:549300X3UK4GG3FNMO06"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q3391735": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500FCYAKEELKJV459",
+        "libelle": "BURELLE"
+      },
+      "chaine": [
+        "Q3391735",
+        "lei:969500FCYAKEELKJV459"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q280413": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q280413"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q1475554": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500BY59KOX72DJ003",
+        "libelle": "BELLON"
+      },
+      "chaine": [
+        "Q1475554",
+        "lei:969500BY59KOX72DJ003"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:055812440",
+          "libelle": "BELLON SA",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1034621": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1034621"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:632013843",
+          "libelle": "GRANT THORNTON",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q3071473": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q3071473"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:752965632",
+          "libelle": "EXPERIAL",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q24930415": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q24930415"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q188273": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q188273"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q2392255": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q2392255"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES ",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q212599": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q212599"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q696061": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q696061"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q837049": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q837049"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:377876164",
+          "libelle": "DELOITTE TOUCHE TOHMATSU",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:629501537",
+          "libelle": "SOCIETE PAUL RICARD",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q843887": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q843887"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:342061942",
+          "libelle": "GRANT THORNTON AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:352258115",
+          "libelle": "EMILE HERMES SAS",
+          "qualite": "Autre"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q115804008": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "Q6686",
+        "libelle": null
+      },
+      "chaine": [
+        "Q115804008",
+        "Q6686"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q131276145": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q131276145"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q460487": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:9695004A07O308YSRV47",
+        "libelle": "GROUPE INDUSTRIEL MARCEL DASSAULT"
+      },
+      "chaine": [
+        "Q460487",
+        "lei:9695004A07O308YSRV47"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:632013843",
+          "libelle": "GRANT THORNTON",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q155573": {
+      "terminal": "co-controle",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q155573"
+      ],
+      "partEffective": null,
+      "completude": 0.5,
+      "confiance": 0,
+      "motif": "2 contrôleurs distincts",
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:377652938",
+          "libelle": "AUDITEX",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q750619": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q750619"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q2074255": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q2074255"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:387953961",
+          "libelle": "FORVIS MAZARS & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q136564607": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q136564607"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [
+        {
+          "ref": "Q2311",
+          "part": {
+            "exacte": 35
+          },
+          "libelle": null
+        }
+      ],
+      "indicesGouvernance": []
+    },
+    "Q138871099": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500S8BJDI0Y3V0494",
+        "libelle": "TALAN HOLDING"
+      },
+      "chaine": [
+        "Q138871099",
+        "lei:969500S8BJDI0Y3V0494"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q134562647": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q134562647"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q794563": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q794563"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [
+        {
+          "ref": "Q1475312",
+          "part": {
+            "exacte": 8
+          },
+          "libelle": null
+        }
+      ],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q689093": {
+      "terminal": "personne-physique",
+      "statut": "prive-non-nominatif",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:9695009YHLBEVMOOCF13",
+        "libelle": "BOLLORE PARTICIPATIONS SE"
+      },
+      "chaine": [
+        "Q689093",
+        "Q1127887",
+        "lei:9695009YHLBEVMOOCF13"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:632013843",
+          "libelle": "GRANT THORNTON",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q13344": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q13344"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q157575": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q157575"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q773875": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q773875"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q795981": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q795981"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:389818832",
+          "libelle": "SOCIETE M.B.D.",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:632013843",
+          "libelle": "GRANT THORNTON",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q885235": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q885235"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q931207": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500GGNM38YZOW1I19",
+        "libelle": "FINANCIERE PINAULT"
+      },
+      "chaine": [
+        "Q931207",
+        "lei:969500GGNM38YZOW1I19"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:342731973",
+          "libelle": "FINANCIERE PINAULT",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Autre, Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:377652938",
+          "libelle": "AUDITEX",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1127887": {
+      "terminal": "personne-physique",
+      "statut": "prive-non-nominatif",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:9695009YHLBEVMOOCF13",
+        "libelle": "BOLLORE PARTICIPATIONS SE"
+      },
+      "chaine": [
+        "Q1127887",
+        "lei:9695009YHLBEVMOOCF13"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:632013843",
+          "libelle": "GRANT THORNTON",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q21605526": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q21605526"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q154037": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q154037"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q156077": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q156077"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:409030053",
+          "libelle": "TETHYS",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q309084": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q309084"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:433975224",
+          "libelle": "BPIFRANCE INVESTISSEMENT",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q407448": {
+      "terminal": "personne-physique",
+      "statut": "prive-non-nominatif",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q407448"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A.",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1161666": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1161666"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [
+        {
+          "ref": "Q460487",
+          "part": {
+            "exacte": 25
+          },
+          "libelle": null
+        }
+      ],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1537378": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1537378"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A.",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1799825": {
+      "terminal": "personne-physique",
+      "statut": "prive-non-nominatif",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500FMGKO0JI5SLP61",
+        "libelle": "B.S.A"
+      },
+      "chaine": [
+        "Q1799825",
+        "lei:969500FMGKO0JI5SLP61"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q3198944": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q3198944"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:334028123",
+          "libelle": "PREDICA PREVOYANCE DIALOGUE DU CREDIT AGRICOLE",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "MAZARS",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q104185516": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500Q2PFTTP0Y5QL44",
+        "libelle": "CAISSE DES DEPOTS ET CONSIGNATIONS"
+      },
+      "chaine": [
+        "Q104185516",
+        "lei:969500Q2PFTTP0Y5QL44"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:521477851",
+          "libelle": "TRANSDEV GROUP",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FOVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1144929": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1144929"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q131005": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": {
+        "ref": "lei:969500AQW31GYO8JZD66",
+        "libelle": "AIR FRANCE - KLM"
+      },
+      "chaine": [
+        "Q131005",
+        "lei:969500AQW31GYO8JZD66"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:552043002",
+          "libelle": "AIR FRANCE - KLM",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q2311": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "NL",
+      "groupeTete": {
+        "ref": "lei:MINO79WLOO247M1IL051",
+        "libelle": "AIRBUS SE"
+      },
+      "chaine": [
+        "Q2311",
+        "lei:MINO79WLOO247M1IL051"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q49053": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q49053"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT ",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q151107": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q151107"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:870200466",
+          "libelle": "SOCIETE AUXILIAIRE DE GESTION - SAGES",
+          "qualite": "Autre"
+        }
+      ]
+    },
+    "Q160054": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q160054"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:377652938",
+          "libelle": "AUDITEX",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A.",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q420822": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q420822"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q757689": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q757689"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:480307131",
+          "libelle": "BDO PARIS",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Autre, Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1431486": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1431486"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:315172445",
+          "libelle": "BEAS",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:509584074",
+          "libelle": "BPIFRANCE PARTICIPATIONS",
+          "qualite": "Autre"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE  & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:652044371",
+          "libelle": "SALUSTRO REYDEL",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q678565": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q678565"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q158205": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q158205"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATHERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1023867": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1023867"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:879185791",
+          "libelle": "MERIT FRANCE",
+          "qualite": "Administrateur"
+        }
+      ]
+    },
+    "Q6686": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q6686"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q6746": {
+      "terminal": "co-controle",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q6746"
+      ],
+      "partEffective": null,
+      "completude": 0.5,
+      "confiance": 0,
+      "motif": "2 contrôleurs distincts",
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q590952": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q590952"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:439208190",
+          "libelle": "SAS RUE LA BOETIE",
+          "qualite": "Administrateur"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q20724520": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q20724520"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q889624": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q889624"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:377652938",
+          "libelle": "AUDITEX",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q275623": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": null,
+      "groupeTete": null,
+      "chaine": [
+        "Q275623"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": []
+    },
+    "Q499707": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q499707"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q504998": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q504998"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1475312": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1475312"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Autre, Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:672006483",
+          "libelle": "PRICEWATERHOUSECOOPERS AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q1632461": {
+      "terminal": "chaine-interrompue",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q1632461"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Autre, Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Autre, Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q13416787": {
+      "terminal": "personne-physique",
+      "statut": "prive-non-nominatif",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q13416787"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:438476913",
+          "libelle": "ERNST & YOUNG ET AUTRES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q56853086": {
+      "terminal": "inconnu",
+      "statut": "indetermine",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q56853086"
+      ],
+      "partEffective": null,
+      "completude": 0.2,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:344366315",
+          "libelle": "ERNST & YOUNG AUDIT",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:784824153",
+          "libelle": "FORVIS MAZARS SA",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    },
+    "Q912413": {
+      "terminal": "capital-disperse",
+      "statut": "capital-disperse",
+      "pays": "FR",
+      "groupeTete": null,
+      "chaine": [
+        "Q912413"
+      ],
+      "partEffective": null,
+      "completude": 1,
+      "confiance": 0,
+      "motif": null,
+      "actionnairesNonControlants": [],
+      "indicesGouvernance": [
+        {
+          "ref": "siren:315172445",
+          "libelle": "BEAS",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:509584074",
+          "libelle": "BPIFRANCE PARTICIPATIONS",
+          "qualite": "Autre"
+        },
+        {
+          "ref": "siren:572028041",
+          "libelle": "DELOITTE  & ASSOCIES",
+          "qualite": "Commissaire aux comptes titulaire"
+        },
+        {
+          "ref": "siren:652044371",
+          "libelle": "SALUSTRO REYDEL",
+          "qualite": "Commissaire aux comptes suppléant"
+        },
+        {
+          "ref": "siren:775726417",
+          "libelle": "KPMG S.A",
+          "qualite": "Commissaire aux comptes titulaire"
+        }
+      ]
+    }
+  }
+}

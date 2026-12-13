@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-12",
+  "genereLe": "2026-12-13",
   "source": "https://recherche-entreprises.api.gouv.fr/search",
   "statistiques": {
     "total": 95,
@@ -49,9 +49,9 @@
     {
       "id": "Q151107",
       "nom": "Michelin",
-      "siren": "855200507",
-      "nomSirene": "MANUFACTURE FRANCAISE DES PNEUMATIQUES MICHELIN",
-      "naf": "70.10Z",
+      "siren": "855200887",
+      "nomSirene": "COMPAGNIE GENERALE DES ETABLISSEMENTS MICHELIN (CGEM)",
+      "naf": "77.40Z",
       "motif": "Proposition à vérifier : Compagnie Générale des Établissements Michelin"
     },
     {
