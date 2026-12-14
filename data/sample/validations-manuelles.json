@@ -118,5 +118,10 @@
     "nom": "Q188273",
     "horsPerimetre": true,
     "motif": "Entité Wikidata sans libellé"
+  },
+  {
+    "nom": "Talan",
+    "siren": "488601337",
+    "motif": "À vérifier : Talan SAS (LEI GLEIF) ; la tête de groupe peut être Talan Holding SAS (887633733)"
   }
 ]

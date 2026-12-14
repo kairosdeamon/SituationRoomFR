@@ -1,47 +1,48 @@
 {
-  "calculeLe": "2026-12-13",
+  "calculeLe": "2026-12-14",
   "global": {
     "n": 95,
     "effectif": 6969324,
     "parStatut": {
       "france": {
-        "n": 0,
-        "pctN": 0,
-        "effectif": 0,
-        "pctEffectif": 0
+        "n": 39,
+        "pctN": 41.1,
+        "effectif": 3128199,
+        "pctEffectif": 44.9,
+        "dontReserve": 39
       },
       "ue": {
-        "n": 0,
-        "pctN": 0,
-        "effectif": 0,
-        "pctEffectif": 0
+        "n": 1,
+        "pctN": 1.1,
+        "effectif": 156921,
+        "pctEffectif": 2.3,
+        "dontReserve": 1
       },
       "hors-ue": {
-        "n": 0,
-        "pctN": 0,
-        "effectif": 0,
-        "pctEffectif": 0
-      },
-      "capital-disperse": {
-        "n": 33,
-        "pctN": 34.7,
-        "effectif": 2895828,
-        "pctEffectif": 41.6
-      },
-      "prive-non-nominatif": {
-        "n": 7,
-        "pctN": 7.4,
-        "effectif": 392492,
-        "pctEffectif": 5.6
+        "n": 1,
+        "pctN": 1.1,
+        "effectif": 8200,
+        "pctEffectif": 0.1,
+        "dontReserve": 1
       },
       "indetermine": {
-        "n": 55,
-        "pctN": 57.9,
-        "effectif": 3681004,
-        "pctEffectif": 52.8
+        "n": 54,
+        "pctN": 56.8,
+        "effectif": 3676004,
+        "pctEffectif": 52.7,
+        "dontReserve": 0
       }
     },
-    "couverturePct": 42.1
+    "parTerminal": {
+      "groupe-tete": 0,
+      "capital-disperse": 34,
+      "personne-physique": 7,
+      "controle-non-consolide": 20,
+      "chaine-interrompue": 1,
+      "co-controle": 4,
+      "inconnu": 29
+    },
+    "couverturePct": 43.2
   },
   "parFiliere": [
     {
@@ -51,41 +52,42 @@
       "effectif": 234902,
       "parStatut": {
         "france": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 1,
+          "pctN": 16.7,
+          "effectif": 15700,
+          "pctEffectif": 6.7,
+          "dontReserve": 1
         },
         "ue": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 1,
+          "pctN": 16.7,
+          "effectif": 156921,
+          "pctEffectif": 66.8,
+          "dontReserve": 1
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 2,
-          "pctN": 33.3,
-          "effectif": 172621,
-          "pctEffectif": 73.5
-        },
-        "prive-non-nominatif": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 4,
           "pctN": 66.7,
           "effectif": 62281,
-          "pctEffectif": 26.5
+          "pctEffectif": 26.5,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 2,
+        "personne-physique": 0,
+        "controle-non-consolide": 1,
+        "chaine-interrompue": 0,
+        "co-controle": 2,
+        "inconnu": 1
       },
       "couverturePct": 33.3
     },
@@ -96,41 +98,42 @@
       "effectif": 681158,
       "parStatut": {
         "france": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 3,
+          "pctN": 42.9,
+          "effectif": 221458,
+          "pctEffectif": 32.5,
+          "dontReserve": 3
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 3,
-          "pctN": 42.9,
-          "effectif": 221458,
-          "pctEffectif": 32.5
-        },
-        "prive-non-nominatif": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 4,
           "pctN": 57.1,
           "effectif": 459700,
-          "pctEffectif": 67.5
+          "pctEffectif": 67.5,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 3,
+        "personne-physique": 0,
+        "controle-non-consolide": 0,
+        "chaine-interrompue": 0,
+        "co-controle": 1,
+        "inconnu": 3
       },
       "couverturePct": 42.9
     },
@@ -141,41 +144,42 @@
       "effectif": 313181,
       "parStatut": {
         "france": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 4,
+          "pctN": 100,
+          "effectif": 313181,
+          "pctEffectif": 100,
+          "dontReserve": 4
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 3,
-          "pctN": 75,
-          "effectif": 245381,
-          "pctEffectif": 78.4
-        },
-        "prive-non-nominatif": {
-          "n": 1,
-          "pctN": 25,
-          "effectif": 67800,
-          "pctEffectif": 21.6
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 3,
+        "personne-physique": 1,
+        "controle-non-consolide": 0,
+        "chaine-interrompue": 0,
+        "co-controle": 0,
+        "inconnu": 0
       },
       "couverturePct": 100
     },
@@ -189,38 +193,39 @@
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
-        },
-        "prive-non-nominatif": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 2,
           "pctN": 100,
           "effectif": 94418,
-          "pctEffectif": 100
+          "pctEffectif": 100,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 0,
+        "personne-physique": 0,
+        "controle-non-consolide": 1,
+        "chaine-interrompue": 0,
+        "co-controle": 0,
+        "inconnu": 1
       },
       "couverturePct": 0
     },
@@ -234,38 +239,39 @@
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
-        },
-        "prive-non-nominatif": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 3,
           "pctN": 100,
           "effectif": 241300,
-          "pctEffectif": 100
+          "pctEffectif": 100,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 0,
+        "personne-physique": 0,
+        "controle-non-consolide": 1,
+        "chaine-interrompue": 0,
+        "co-controle": 0,
+        "inconnu": 2
       },
       "couverturePct": 0
     },
@@ -276,41 +282,42 @@
       "effectif": 9200,
       "parStatut": {
         "france": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 1,
+          "pctN": 100,
+          "effectif": 9200,
+          "pctEffectif": 100,
+          "dontReserve": 1
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 1,
-          "pctN": 100,
-          "effectif": 9200,
-          "pctEffectif": 100
-        },
-        "prive-non-nominatif": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 1,
+        "personne-physique": 0,
+        "controle-non-consolide": 0,
+        "chaine-interrompue": 0,
+        "co-controle": 0,
+        "inconnu": 0
       },
       "couverturePct": 100
     },
@@ -321,41 +328,42 @@
       "effectif": 178800,
       "parStatut": {
         "france": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 2,
+          "pctN": 66.7,
+          "effectif": 83800,
+          "pctEffectif": 46.9,
+          "dontReserve": 2
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 2,
-          "pctN": 66.7,
-          "effectif": 83800,
-          "pctEffectif": 46.9
-        },
-        "prive-non-nominatif": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 1,
           "pctN": 33.3,
           "effectif": 95000,
-          "pctEffectif": 53.1
+          "pctEffectif": 53.1,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 2,
+        "personne-physique": 0,
+        "controle-non-consolide": 0,
+        "chaine-interrompue": 0,
+        "co-controle": 0,
+        "inconnu": 1
       },
       "couverturePct": 66.7
     },
@@ -366,41 +374,42 @@
       "effectif": 18421,
       "parStatut": {
         "france": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 1,
+          "pctN": 100,
+          "effectif": 18421,
+          "pctEffectif": 100,
+          "dontReserve": 1
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 1,
-          "pctN": 100,
-          "effectif": 18421,
-          "pctEffectif": 100
-        },
-        "prive-non-nominatif": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "indetermine": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         }
+      },
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 1,
+        "personne-physique": 0,
+        "controle-non-consolide": 0,
+        "chaine-interrompue": 0,
+        "co-controle": 0,
+        "inconnu": 0
       },
       "couverturePct": 100
     },
@@ -411,43 +420,44 @@
       "effectif": 5197944,
       "parStatut": {
         "france": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
+          "n": 27,
+          "pctN": 39.7,
+          "effectif": 2466439,
+          "pctEffectif": 47.5,
+          "dontReserve": 27
         },
         "ue": {
           "n": 0,
           "pctN": 0,
           "effectif": 0,
-          "pctEffectif": 0
+          "pctEffectif": 0,
+          "dontReserve": 0
         },
         "hors-ue": {
-          "n": 0,
-          "pctN": 0,
-          "effectif": 0,
-          "pctEffectif": 0
-        },
-        "capital-disperse": {
-          "n": 21,
-          "pctN": 30.9,
-          "effectif": 2144947,
-          "pctEffectif": 41.3
-        },
-        "prive-non-nominatif": {
-          "n": 6,
-          "pctN": 8.8,
-          "effectif": 324692,
-          "pctEffectif": 6.2
+          "n": 1,
+          "pctN": 1.5,
+          "effectif": 8200,
+          "pctEffectif": 0.2,
+          "dontReserve": 1
         },
         "indetermine": {
-          "n": 41,
-          "pctN": 60.3,
-          "effectif": 2728305,
-          "pctEffectif": 52.5
+          "n": 40,
+          "pctN": 58.8,
+          "effectif": 2723305,
+          "pctEffectif": 52.4,
+          "dontReserve": 0
         }
       },
-      "couverturePct": 39.7
+      "parTerminal": {
+        "groupe-tete": 0,
+        "capital-disperse": 22,
+        "personne-physique": 6,
+        "controle-non-consolide": 17,
+        "chaine-interrompue": 1,
+        "co-controle": 1,
+        "inconnu": 21
+      },
+      "couverturePct": 41.2
     }
   ]
 }

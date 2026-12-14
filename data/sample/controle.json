@@ -1,16 +1,17 @@
 {
-  "calculeLe": "2026-12-13",
+  "calculeLe": "2026-12-14",
   "controle": {
     "Q1052684": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q1052684"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -35,6 +36,7 @@
     "Q3417934": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -48,30 +50,36 @@
       "indicesGouvernance": []
     },
     "Q137821265": {
-      "terminal": "inconnu",
-      "statut": "indetermine",
+      "terminal": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
-      "groupeTete": null,
+      "groupeTete": {
+        "ref": "lei:969500BY59KOX72DJ003",
+        "libelle": "BELLON"
+      },
       "chaine": [
-        "Q137821265"
+        "Q137821265",
+        "lei:969500BY59KOX72DJ003"
       ],
       "partEffective": null,
-      "completude": 0.2,
-      "confiance": 0,
+      "completude": 1,
+      "confiance": 0.85,
       "motif": null,
       "actionnairesNonControlants": [],
       "indicesGouvernance": []
     },
     "Q111546": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q111546"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -89,8 +97,9 @@
       ]
     },
     "Q683146": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "GB",
       "groupeTete": {
         "ref": "lei:549300WSX3VBUFFJOO66",
@@ -101,7 +110,7 @@
         "lei:549300WSX3VBUFFJOO66"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0.85,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -109,7 +118,8 @@
     },
     "Q3006236": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:9695000CG7B84NLR5984",
@@ -139,7 +149,8 @@
     },
     "Q806950": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -166,7 +177,8 @@
     "Q840045": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q840045"
@@ -187,13 +199,14 @@
     "Q762953": {
       "terminal": "chaine-interrompue",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q762953"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.2,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -213,6 +226,7 @@
     "Q1329463": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -228,6 +242,7 @@
     "Q19951610": {
       "terminal": "co-controle",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -262,6 +277,7 @@
     "Q131267433": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -277,6 +293,7 @@
     "Q126620187": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -292,6 +309,7 @@
     "Q1880676": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -306,7 +324,8 @@
     },
     "Q2302586": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -322,6 +341,7 @@
     "Q2663746": {
       "terminal": "co-controle",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -347,7 +367,8 @@
     },
     "Q3551621": {
       "terminal": "personne-physique",
-      "statut": "prive-non-nominatif",
+      "statut": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -363,7 +384,8 @@
     "Q4173330": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q4173330"
@@ -378,7 +400,8 @@
     "Q55849612": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q55849612"
@@ -392,7 +415,8 @@
     },
     "Q1421914": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500H6F23WSB0XF696",
@@ -427,7 +451,8 @@
     },
     "Q676585": {
       "terminal": "personne-physique",
-      "statut": "prive-non-nominatif",
+      "statut": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -452,15 +477,16 @@
       ]
     },
     "Q962489": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q962489"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -484,7 +510,8 @@
     },
     "Q1124861": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -510,7 +537,8 @@
     },
     "Q309031": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "hors-ue",
+      "reserve": "capital-disperse",
       "pays": "CH",
       "groupeTete": {
         "ref": "lei:549300I65KNHL5Z83510",
@@ -534,8 +562,9 @@
       ]
     },
     "Q749431": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": {
         "ref": "Q212599",
@@ -546,7 +575,7 @@
         "Q212599"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0.8,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -555,7 +584,8 @@
     "Q41497113": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q41497113"
@@ -569,7 +599,8 @@
     },
     "Q636755": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -595,7 +626,8 @@
     },
     "Q688893": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "Q309084",
@@ -613,15 +645,16 @@
       "indicesGouvernance": []
     },
     "Q3117359": {
-      "terminal": "inconnu",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q3117359"
       ],
       "partEffective": null,
-      "completude": 0.2,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -645,7 +678,8 @@
     },
     "Q3587594": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:549300X3UK4GG3FNMO06",
@@ -675,7 +709,8 @@
     },
     "Q3391735": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500FCYAKEELKJV459",
@@ -706,7 +741,8 @@
     "Q280413": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q280413"
@@ -720,7 +756,8 @@
     },
     "Q1475554": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500BY59KOX72DJ003",
@@ -755,7 +792,8 @@
     },
     "Q1034621": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -780,15 +818,16 @@
       ]
     },
     "Q3071473": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q3071473"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -803,6 +842,7 @@
     "Q24930415": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -818,6 +858,7 @@
     "Q188273": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -831,15 +872,16 @@
       "indicesGouvernance": []
     },
     "Q2392255": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q2392255"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -857,15 +899,16 @@
       ]
     },
     "Q212599": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q212599"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -885,6 +928,7 @@
     "Q696061": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -899,7 +943,8 @@
     },
     "Q837049": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -929,15 +974,16 @@
       ]
     },
     "Q843887": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q843887"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -961,7 +1007,8 @@
     },
     "Q115804008": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "Q6686",
@@ -981,6 +1028,7 @@
     "Q131276145": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -994,8 +1042,9 @@
       "indicesGouvernance": []
     },
     "Q460487": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:9695004A07O308YSRV47",
@@ -1006,7 +1055,7 @@
         "lei:9695004A07O308YSRV47"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0.85,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -1026,7 +1075,8 @@
     "Q155573": {
       "terminal": "co-controle",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": "NL",
       "groupeTete": null,
       "chaine": [
         "Q155573"
@@ -1057,6 +1107,7 @@
     "Q750619": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -1072,7 +1123,8 @@
     "Q2074255": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q2074255"
@@ -1093,6 +1145,7 @@
     "Q136564607": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -1115,7 +1168,8 @@
     },
     "Q138871099": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500S8BJDI0Y3V0494",
@@ -1134,7 +1188,8 @@
     },
     "Q134562647": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1154,15 +1209,16 @@
       ]
     },
     "Q794563": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q794563"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [
@@ -1189,7 +1245,8 @@
     },
     "Q689093": {
       "terminal": "personne-physique",
-      "statut": "prive-non-nominatif",
+      "statut": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:9695009YHLBEVMOOCF13",
@@ -1216,7 +1273,8 @@
     "Q13344": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q13344"
@@ -1229,15 +1287,16 @@
       "indicesGouvernance": []
     },
     "Q157575": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q157575"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -1245,7 +1304,8 @@
     },
     "Q773875": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1271,7 +1331,8 @@
     },
     "Q795981": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1303,6 +1364,7 @@
     "Q885235": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -1317,7 +1379,8 @@
     },
     "Q931207": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500GGNM38YZOW1I19",
@@ -1357,7 +1420,8 @@
     },
     "Q1127887": {
       "terminal": "personne-physique",
-      "statut": "prive-non-nominatif",
+      "statut": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:9695009YHLBEVMOOCF13",
@@ -1387,7 +1451,8 @@
     },
     "Q21605526": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1413,7 +1478,8 @@
     },
     "Q154037": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1439,7 +1505,8 @@
     },
     "Q156077": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1470,7 +1537,8 @@
     },
     "Q309084": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1501,7 +1569,8 @@
     },
     "Q407448": {
       "terminal": "personne-physique",
-      "statut": "prive-non-nominatif",
+      "statut": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1528,7 +1597,8 @@
     "Q1161666": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q1161666"
@@ -1562,7 +1632,8 @@
     "Q1537378": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q1537378"
@@ -1587,7 +1658,8 @@
     },
     "Q1799825": {
       "terminal": "personne-physique",
-      "statut": "prive-non-nominatif",
+      "statut": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500FMGKO0JI5SLP61",
@@ -1612,7 +1684,8 @@
     },
     "Q3198944": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1642,8 +1715,9 @@
       ]
     },
     "Q104185516": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500Q2PFTTP0Y5QL44",
@@ -1654,7 +1728,7 @@
         "lei:969500Q2PFTTP0Y5QL44"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0.85,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -1672,15 +1746,16 @@
       ]
     },
     "Q1144929": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q1144929"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -1693,8 +1768,9 @@
       ]
     },
     "Q131005": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": {
         "ref": "lei:969500AQW31GYO8JZD66",
@@ -1705,7 +1781,7 @@
         "lei:969500AQW31GYO8JZD66"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0.85,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -1729,7 +1805,8 @@
     },
     "Q2311": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "ue",
+      "reserve": "capital-disperse",
       "pays": "NL",
       "groupeTete": {
         "ref": "lei:MINO79WLOO247M1IL051",
@@ -1748,7 +1825,8 @@
     },
     "Q49053": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1775,7 +1853,8 @@
     "Q151107": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q151107"
@@ -1795,7 +1874,8 @@
     },
     "Q160054": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1827,6 +1907,7 @@
     "Q420822": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -1840,15 +1921,16 @@
       "indicesGouvernance": []
     },
     "Q757689": {
-      "terminal": "inconnu",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q757689"
       ],
       "partEffective": null,
-      "completude": 0.2,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -1867,7 +1949,8 @@
     },
     "Q1431486": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1909,7 +1992,8 @@
     "Q678565": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q678565"
@@ -1934,7 +2018,8 @@
     },
     "Q158205": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -1959,15 +2044,16 @@
       ]
     },
     "Q1023867": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q1023867"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -1991,7 +2077,8 @@
     },
     "Q6686": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -2018,7 +2105,8 @@
     "Q6746": {
       "terminal": "co-controle",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": "NL",
       "groupeTete": null,
       "chaine": [
         "Q6746"
@@ -2037,15 +2125,16 @@
       ]
     },
     "Q590952": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q590952"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -2070,6 +2159,7 @@
     "Q20724520": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -2085,6 +2175,7 @@
     "Q889624": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -2116,6 +2207,7 @@
     "Q275623": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "reserve": null,
       "pays": null,
       "groupeTete": null,
       "chaine": [
@@ -2130,7 +2222,8 @@
     },
     "Q499707": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -2156,7 +2249,8 @@
     },
     "Q504998": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -2183,7 +2277,8 @@
     "Q1475312": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q1475312"
@@ -2207,15 +2302,16 @@
       ]
     },
     "Q1632461": {
-      "terminal": "chaine-interrompue",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "reserve": null,
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
         "Q1632461"
       ],
       "partEffective": null,
-      "completude": 1,
+      "completude": 0.5,
       "confiance": 0,
       "motif": null,
       "actionnairesNonControlants": [],
@@ -2234,7 +2330,8 @@
     },
     "Q13416787": {
       "terminal": "personne-physique",
-      "statut": "prive-non-nominatif",
+      "statut": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
@@ -2261,7 +2358,8 @@
     "Q56853086": {
       "terminal": "inconnu",
       "statut": "indetermine",
-      "pays": "FR",
+      "reserve": null,
+      "pays": null,
       "groupeTete": null,
       "chaine": [
         "Q56853086"
@@ -2286,7 +2384,8 @@
     },
     "Q912413": {
       "terminal": "capital-disperse",
-      "statut": "capital-disperse",
+      "statut": "france",
+      "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
       "chaine": [
