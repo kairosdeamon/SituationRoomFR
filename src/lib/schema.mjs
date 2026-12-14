@@ -32,7 +32,21 @@ export const TYPES_EVENEMENT = [
   "creation", "cessation", "changement-denomination", "changement-forme-juridique", "changement-siege",
   "acquisition", "cession", "fusion", "scission", "procedure-collective", "autre"
 ];
-export const TERMINAUX = ["groupe-tete", "capital-disperse", "personne-physique", "chaine-interrompue", "co-controle", "inconnu"];
+export const TERMINAUX = ["groupe-tete", "capital-disperse", "personne-physique", "controle-non-consolide", "chaine-interrompue", "co-controle", "inconnu"];
+
+/**
+ * Raisons d'exception de déclaration GLEIF (niveau 2) → terminal.
+ *  NATURAL_PERSONS   : dirigée par des personnes physiques, sans entité intermédiaire ;
+ *  NO_KNOWN_PERSON   : aucune personne officiellement déclarée (actionnariat diversifié) ;
+ *  NON_CONSOLIDATING : dirigée par des PERSONNES MORALES qui ne publient pas de comptes consolidés (le contrôle existe, il est hors consolidation) ;
+ *  NO_LEI, NON_PUBLIC, obstacles juridiques… : chaîne interrompue.
+ */
+export const categorieDepuisRaison = (raison) =>
+  raison === "NATURAL_PERSONS" ? "personne-physique"
+  : raison === "NO_KNOWN_PERSON" ? "capital-disperse"
+  : raison === "NON_CONSOLIDATING" ? "controle-non-consolide"
+  : raison ? "chaine-interrompue"
+  : "inconnu";
 export const STATUTS_CONTROLE = ["france", "ue", "hors-ue", "indetermine"];
 /** Réserves sur le statut : ce que l'on ne sait pas du contrôle au-dessus du groupe tête. */
 export const RESERVES_CONTROLE = ["capital-disperse", "personne-physique"];

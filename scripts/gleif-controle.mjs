@@ -19,7 +19,9 @@ const out = arg("--out", join(tmpdir(), "gleif-faisabilite"));
 const limite = Number(arg("--limit", Infinity));
 
 const entreprises = lireJson(join(DIR, "entreprises.json"), []).slice(0, limite);
-const sirens = new Map(lireJson(join(DIR, "referentiel.json"), []).map((r) => [r.id, r.siren]));
+const referentiel = lireJson(join(DIR, "referentiel.json"), []);
+const sirens = new Map(referentiel.map((r) => [r.id, r.siren]));
+const nomsLegaux = new Map(referentiel.map((r) => [r.id, r.nomSirene]));
 const dateISO = new Date().toISOString().slice(0, 10);
 const resultats = [];
 
@@ -27,7 +29,7 @@ for (const [i, e] of entreprises.entries()) {
   const siren = sirens.get(e.id) ?? null;
   let res;
   try {
-    const t = await trouverLei(e, siren);
+    const t = await trouverLei(e, siren, [nomsLegaux.get(e.id)]);
     if (t.item) {
       const r = resume(t.item);
       res = { ...(await resoudreTerminal(t.item)), lei: r.lei, pays: r.pays, methodeLei: t.methode, conflitIdentite: t.conflit };

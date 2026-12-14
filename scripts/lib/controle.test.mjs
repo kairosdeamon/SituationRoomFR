@@ -63,6 +63,19 @@ test("terminal confirmé par GLEIF : le statut suit le pays du groupe tête, ave
   assert.equal(r.QD.statut, "indetermine", "chaîne interrompue : jamais « France » par défaut");
 });
 
+test("NON_CONSOLIDATING : contrôle par des personnes morales sans comptes consolidés — ni France ni chaîne interrompue", () => {
+  const lei = [
+    { id: "QN", lei: "N".repeat(20), pays: "FR", terminal: { categorie: "chaine-interrompue", raison: "NON_CONSOLIDATING", groupeTete: null } },
+    { id: "QI", lei: "I".repeat(20), pays: "FR", terminal: { categorie: "chaine-interrompue", raison: "NO_LEI", groupeTete: null } }
+  ];
+  const r = calculerControle({ entreprises: ents("QN", "QI"), enonces: [], lei, date: DATE });
+  assert.equal(r.QN.terminal, "controle-non-consolide");
+  assert.equal(r.QN.statut, "indetermine");
+  assert.equal(r.QN.completude, 0.5);
+  assert.equal(r.QI.terminal, "chaine-interrompue");
+  assert.equal(r.QI.completude, 0.2, "une chaîne interrompue n'est jamais « complète »");
+});
+
 test("gouvernance : indice listé, jamais un contrôleur", () => {
   const gouv = { id: "g1", categorie: "gouvernance", type: "dirigeant-personne-morale", sujet: "siren:123456789", cible: "QS", sujetLibelle: "HOLDING X", qualite: "Président", sources: src, confiance: 0.6, methode: "structure" };
   const r = calculerControle({ entreprises: ents("QS"), enonces: [gouv], date: DATE });

@@ -3,7 +3,10 @@
  * Règles : seuls comptent les énoncés ACTIFS ; « filiale » et « controle » contrôlent, « participation » non
  * (listée comme actionnaire non contrôlant) ; plusieurs contrôleurs distincts → co-contrôle ; cycle → inconnu.
  */
-import { estActif, reserveControle, statutControle, STATUTS_CONTROLE, TERMINAUX } from "../../src/lib/schema.mjs";
+import { categorieDepuisRaison, estActif, reserveControle, statutControle, STATUTS_CONTROLE, TERMINAUX } from "../../src/lib/schema.mjs";
+
+/** La raison d'exception GLEIF (stockée dans lei.json) fait foi sur la catégorie, qui a pu changer de définition. */
+const categorieDe = (l) => (l?.terminal?.raison ? categorieDepuisRaison(l.terminal.raison) : l?.terminal?.categorie);
 
 const PROFONDEUR_MAX = 8;
 const CONTROLANTS = new Set(["filiale", "controle"]);
@@ -14,7 +17,7 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
   const gouvernance = Map.groupBy(enonces.filter((e) => e.categorie === "gouvernance" && estActif(e, date)), (e) => e.cible);
   const leiParId = new Map(lei.map((l) => [l.id, l]));
   // terminal du groupe tête quand GLEIF le précise (exception de déclaration du parent ultime)
-  const terminalParLeiTete = new Map(lei.filter((l) => l.terminal?.groupeTete?.lei && l.terminal.categorie !== "groupe-tete").map((l) => [l.terminal.groupeTete.lei, l.terminal.categorie]));
+  const terminalParLeiTete = new Map(lei.filter((l) => l.terminal?.groupeTete?.lei && categorieDe(l) !== "groupe-tete").map((l) => [l.terminal.groupeTete.lei, categorieDe(l)]));
   const paysDe = (ref) => {
     if (ref.startsWith("lei:")) return lei.find((l) => l.terminal?.groupeTete?.lei === ref.slice(4))?.terminal.groupeTete.pays ?? null;
     const l = leiParId.get(ref);
@@ -44,8 +47,8 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
     const tete = chaine[chaine.length - 1];
     let confirme = false;
     if (terminal === null) {
-      const precise = tete.startsWith("lei:") ? terminalParLeiTete.get(tete.slice(4)) : leiParId.get(tete)?.terminal?.categorie;
-      if (precise && precise !== "groupe-tete" && precise !== "inconnu" && precise !== "sans-lei") { terminal = precise; confirme = true; }
+      const precise = tete.startsWith("lei:") ? terminalParLeiTete.get(tete.slice(4)) : categorieDe(leiParId.get(tete));
+      if (precise && precise !== "groupe-tete" && precise !== "inconnu" && precise !== "sans-lei") { terminal = precise; confirme = ["capital-disperse", "personne-physique"].includes(precise); }
       else terminal = chaine.length > 1 ? "groupe-tete" : "inconnu";
     }
     const pays = chaine.length > 1 ? paysDe(tete) : paysDe(e.id);
@@ -58,7 +61,7 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
       groupeTete: chaine.length > 1 ? { ref: tete, libelle: liens.at(-1).sujetLibelle ?? null } : null,
       chaine,
       partEffective: liens.length && parts.every((p) => p !== undefined) ? Math.round(parts.reduce((a, p) => a * (p / 100), 1) * 10000) / 100 : null,
-      completude: confirme || ["capital-disperse", "personne-physique"].includes(terminal) ? 1 : terminal === "groupe-tete" || terminal === "co-controle" ? 0.5 : 0.2,
+      completude: confirme || ["capital-disperse", "personne-physique"].includes(terminal) ? 1 : ["groupe-tete", "co-controle", "controle-non-consolide"].includes(terminal) ? 0.5 : 0.2,
       confiance: liens.length ? Math.min(...liens.map((l) => l.confiance)) : 0,
       motif,
       actionnairesNonControlants: (parCible.get(e.id) ?? []).filter((x) => !CONTROLANTS.has(x.type)).map((x) => ({ ref: x.sujet, part: x.part ?? null, libelle: x.sujetLibelle ?? null })),

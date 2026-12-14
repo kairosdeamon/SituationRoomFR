@@ -2,6 +2,9 @@
  * GLEIF niveau 2 (« qui détient qui ») : LEI → parent comptable ultime ou exception de déclaration.
  * Données CC0. Ce n'est PAS du bénéficiaire effectif : GLEIF décrit la consolidation comptable.
  */
+import { categorieDepuisRaison } from "../../src/lib/schema.mjs";
+export { categorieDepuisRaison };
+
 const config = { base: "https://api.gleif.org/api/v1", pause: 1100 };
 export const configurer = (c) => Object.assign(config, c);
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -34,8 +37,11 @@ export const resume = (item) => {
   return { lei: a.lei ?? item?.id, nom: a.entity?.legalName?.name ?? null, pays: a.entity?.legalAddress?.country ?? null };
 };
 
-/** Retrouve le LEI : d'abord par SIREN (registeredAs), sinon par nom exact. Ne devine jamais. */
-export async function trouverLei(entreprise, siren) {
+/**
+ * Retrouve le LEI : par SIREN (registeredAs, format variable selon les bureaux d'enregistrement), sinon par nom exact
+ * — d'abord le nom légal Sirene (celui que GLEIF enregistre), puis le nom Wikidata. Ne devine jamais.
+ */
+export async function trouverLei(entreprise, siren, nomsSupplementaires = []) {
   if (siren) {
     const r = await get(requete({ "filter[entity.registeredAs]": siren, "page[size]": "10" }));
     await attendre(config.pause);
@@ -45,21 +51,22 @@ export async function trouverLei(entreprise, siren) {
     if (retenus.length === 1) return { item: retenus[0], methode: "siren" };
     if (retenus.length > 1) return { motif: `${retenus.length} LEI pour le SIREN ${siren}` };
   }
-  const r = await get(requete({ "filter[entity.legalName]": entreprise.nom, "filter[entity.legalAddress.country]": "FR", "page[size]": "20" }));
-  await attendre(config.pause);
-  const egaux = (r.json?.data ?? []).filter((i) => normaliser(i.attributes?.entity?.legalName?.name) === normaliser(entreprise.nom));
-  if (egaux.length !== 1) return { motif: egaux.length ? `${egaux.length} LEI au nom identique` : "aucun LEI au nom identique" };
-  const item = egaux[0];
-  const reg = chiffres(item.attributes?.entity?.registeredAs);
-  const conflit = siren && reg && !reg.includes(siren) ? { siren, registeredAs: item.attributes.entity.registeredAs } : undefined;
-  return { item, methode: "nom-exact", conflit };
+  const noms = [...new Set([...nomsSupplementaires, entreprise.nom].filter(Boolean))];
+  const motifs = [];
+  for (const nom of noms) {
+    const r = await get(requete({ "filter[entity.legalName]": nom, "filter[entity.legalAddress.country]": "FR", "page[size]": "20" }));
+    await attendre(config.pause);
+    const egaux = (r.json?.data ?? []).filter((i) => normaliser(i.attributes?.entity?.legalName?.name) === normaliser(nom));
+    if (egaux.length === 1) {
+      const item = egaux[0];
+      const reg = chiffres(item.attributes?.entity?.registeredAs);
+      const conflit = siren && reg && reg.length === 9 && !reg.includes(siren) ? { siren, registeredAs: item.attributes.entity.registeredAs } : undefined;
+      return { item, methode: nom === entreprise.nom ? "nom-exact" : "nom-legal", conflit };
+    }
+    motifs.push(egaux.length ? `${egaux.length} LEI au nom « ${nom} »` : `aucun LEI au nom « ${nom} »`);
+  }
+  return { motif: motifs.join(" ; ") };
 }
-
-export const categorieDepuisRaison = (raison) =>
-  raison === "NATURAL_PERSONS" ? "personne-physique"
-  : raison === "NO_KNOWN_PERSON" ? "capital-disperse"
-  : raison ? "chaine-interrompue" // NON_CONSOLIDATING, NO_LEI, opt-outs juridiques…
-  : "inconnu";
 
 const raisonDe = (json) => json?.data?.attributes?.reason ?? json?.data?.attributes?.exceptionReason ?? null;
 
@@ -128,7 +135,8 @@ export function synthese(resultats) {
   const groupes = {
     "terminal identifié (groupe tête ou capital dispersé)": (n["groupe-tete"] ?? 0) + (n["capital-disperse"] ?? 0),
     "personne physique non nominative": n["personne-physique"] ?? 0,
-    "chaîne interrompue": n["chaine-interrompue"] ?? 0,
+    "contrôlée par des entités sans comptes consolidés (GLEIF NON_CONSOLIDATING)": n["controle-non-consolide"] ?? 0,
+    "chaîne interrompue (parent sans LEI, non public…)": n["chaine-interrompue"] ?? 0,
     "inconnu (LEI sans information, ou pas de LEI)": (n["inconnu"] ?? 0) + (n["sans-lei"] ?? 0)
   };
   return { total, parCategorie: n, groupes: Object.fromEntries(Object.entries(groupes).map(([k, v]) => [k, { n: v, pct: pct(v) }])) };
