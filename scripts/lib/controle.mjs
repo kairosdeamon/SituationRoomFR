@@ -3,7 +3,7 @@
  * Règles : seuls comptent les énoncés ACTIFS ; « filiale » et « controle » contrôlent, « participation » non
  * (listée comme actionnaire non contrôlant) ; plusieurs contrôleurs distincts → co-contrôle ; cycle → inconnu.
  */
-import { categorieDepuisRaison, estActif, reserveControle, statutControle, STATUTS_CONTROLE, TERMINAUX } from "../../src/lib/schema.mjs";
+import { categorieDepuisRaison, estActif, reserveControle, statutControle, statutSiege, STATUTS_CONTROLE, TERMINAUX, TERMINAUX_A_RESERVE } from "../../src/lib/schema.mjs";
 
 /** La raison d'exception GLEIF (stockée dans lei.json) fait foi sur la catégorie, qui a pu changer de définition. */
 const categorieDe = (l) => (l?.terminal?.raison ? categorieDepuisRaison(l.terminal.raison) : l?.terminal?.categorie);
@@ -56,6 +56,7 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
     resultat[e.id] = {
       terminal,
       statut: statutControle(terminal, pays),
+      statutSiege: statutSiege(terminal, pays),
       reserve: reserveControle(terminal),
       pays,
       groupeTete: chaine.length > 1 ? { ref: tete, libelle: liens.at(-1).sujetLibelle ?? null } : null,
@@ -71,24 +72,40 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
   return resultat;
 }
 
-/** Souveraineté par filière : statut du centre de décision, avec ses réserves et la couverture (ce qui reste indéterminé). */
+/**
+ * Souveraineté par filière, deux mesures :
+ *  - parStatut      : qui contrôle (indéterminé tant que le contrôleur n'est pas identifié) ;
+ *  - parStatutSiege : où est le siège du groupe tête (couverture plus large, à lire avec ses réserves).
+ */
 export function calculerSouverainete({ entreprises, controle, filieres }) {
-  const agreger = (liste) => {
+  const repartition = (liste, champ) => {
     const total = liste.length;
     const effectifTotal = liste.reduce((a, e) => a + (e.employes ?? 0), 0);
-    const parStatut = Object.fromEntries(STATUTS_CONTROLE.map((st) => {
-      const part = liste.filter((e) => controle[e.id]?.statut === st);
+    return Object.fromEntries(STATUTS_CONTROLE.map((st) => {
+      const part = liste.filter((e) => controle[e.id]?.[champ] === st);
       const eff = part.reduce((a, e) => a + (e.employes ?? 0), 0);
       return [st, {
         n: part.length,
         pctN: total ? Math.round((part.length / total) * 1000) / 10 : 0,
         effectif: eff,
         pctEffectif: effectifTotal ? Math.round((eff / effectifTotal) * 1000) / 10 : 0,
-        dontReserve: part.filter((e) => controle[e.id]?.reserve).length
+        dontReserve: part.filter((e) => TERMINAUX_A_RESERVE.includes(controle[e.id]?.terminal)).length
       }];
     }));
-    const parTerminal = Object.fromEntries(TERMINAUX.map((t) => [t, liste.filter((e) => controle[e.id]?.terminal === t).length]));
-    return { n: total, effectif: effectifTotal, parStatut, parTerminal, couverturePct: total ? Math.round(((total - parStatut.indetermine.n) / total) * 1000) / 10 : 0 };
+  };
+  const agreger = (liste) => {
+    const total = liste.length;
+    const parStatut = repartition(liste, "statut");
+    const parStatutSiege = repartition(liste, "statutSiege");
+    const couv = (r) => (total ? Math.round(((total - r.indetermine.n) / total) * 1000) / 10 : 0);
+    return {
+      n: total,
+      effectif: liste.reduce((a, e) => a + (e.employes ?? 0), 0),
+      parStatut, parStatutSiege,
+      parTerminal: Object.fromEntries(TERMINAUX.map((t) => [t, liste.filter((e) => controle[e.id]?.terminal === t).length])),
+      couverturePct: couv(parStatut),
+      couvertureSiegePct: couv(parStatutSiege)
+    };
   };
   return {
     global: agreger(entreprises),

@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { estActif, reserveControle, statutControle, surfacesDe, validerEnonce, validerEvenement } from "../../src/lib/schema.mjs";
+import { estActif, reserveControle, statutControle, statutSiege, surfacesDe, validerEnonce, validerEvenement } from "../../src/lib/schema.mjs";
 
 const src = [{ type: "wikidata", recupereLe: "2026-12-13" }];
 const capital = (extra = {}) => ({ id: "c1", categorie: "capital", type: "filiale", sujet: "Q1", cible: "Q2", sources: src, confiance: 0.8, methode: "structure", ...extra });
@@ -60,4 +60,15 @@ test("statut de souveraineté = pays du siège du groupe tête, avec réserves ;
   assert.equal(reserveControle("capital-disperse"), "capital-disperse");
   assert.equal(reserveControle("personne-physique"), "personne-physique");
   assert.equal(reserveControle("groupe-tete"), null);
+});
+
+test("statut du siège : couvre aussi le contrôle non consolidé, jamais la chaîne inconnue", () => {
+  assert.equal(statutSiege("controle-non-consolide", "FR"), "france");
+  assert.equal(statutControle("controle-non-consolide", "FR"), "indetermine", "le contrôle reste indéterminé : les entités qui contrôlent peuvent être étrangères");
+  assert.equal(statutSiege("capital-disperse", "NL"), "ue");
+  assert.equal(statutSiege("personne-physique", "CH"), "hors-ue");
+  assert.equal(statutSiege("chaine-interrompue", "FR"), "indetermine");
+  assert.equal(statutSiege("inconnu", "FR"), "indetermine");
+  assert.equal(statutSiege("co-controle", "FR"), "indetermine");
+  assert.equal(statutSiege("groupe-tete", null), "indetermine");
 });

@@ -61,6 +61,8 @@ test("terminal confirmé par GLEIF : le statut suit le pays du groupe tête, ave
   assert.equal(r.QC.reserve, null);
   assert.equal(r.QC.completude, 0.5);
   assert.equal(r.QD.statut, "indetermine", "chaîne interrompue : jamais « France » par défaut");
+  assert.equal(r.QD.statutSiege, "indetermine");
+  assert.equal(r.QB.statutSiege, "ue");
 });
 
 test("NON_CONSOLIDATING : contrôle par des personnes morales sans comptes consolidés — ni France ni chaîne interrompue", () => {
@@ -71,6 +73,7 @@ test("NON_CONSOLIDATING : contrôle par des personnes morales sans comptes conso
   const r = calculerControle({ entreprises: ents("QN", "QI"), enonces: [], lei, date: DATE });
   assert.equal(r.QN.terminal, "controle-non-consolide");
   assert.equal(r.QN.statut, "indetermine");
+  assert.equal(r.QN.statutSiege, "france", "siège français, contrôleur inconnu");
   assert.equal(r.QN.completude, 0.5);
   assert.equal(r.QI.terminal, "chaine-interrompue");
   assert.equal(r.QI.completude, 0.2, "une chaîne interrompue n'est jamais « complète »");
@@ -85,15 +88,24 @@ test("gouvernance : indice listé, jamais un contrôleur", () => {
 
 test("souveraineté par filière : répartition, pondération par effectif, couverture", () => {
   const entreprises = [{ id: "A", filiere: "f1", employes: 3000 }, { id: "B", filiere: "f1", employes: 1000 }, { id: "C", filiere: "f2", employes: 500 }];
-  const controle = { A: { statut: "france" }, B: { statut: "hors-ue" }, C: { statut: "indetermine" } };
+  const controle = {
+    A: { statut: "france", statutSiege: "france", terminal: "capital-disperse" },
+    B: { statut: "hors-ue", statutSiege: "hors-ue", terminal: "groupe-tete" },
+    C: { statut: "indetermine", statutSiege: "france", terminal: "controle-non-consolide" }
+  };
   const s = calculerSouverainete({ entreprises, controle, filieres: [{ id: "f1", nom: "F1" }, { id: "f2", nom: "F2" }, { id: "f3", nom: "F3" }] });
   const f1 = s.parFiliere.find((f) => f.filiere === "f1");
   assert.equal(f1.parStatut.france.pctEffectif, 75);
-  assert.equal(f1.parStatut.france.dontReserve, 0);
-  assert.equal(f1.parTerminal.inconnu, 0);
+  assert.equal(f1.parStatut.france.dontReserve, 1);
+  assert.equal(f1.parStatut["hors-ue"].dontReserve, 0);
+  assert.equal(f1.parTerminal["capital-disperse"], 1);
+  const f2 = s.parFiliere.find((f) => f.filiere === "f2");
+  assert.equal(f2.couverturePct, 0, "contrôle inconnu");
+  assert.equal(f2.couvertureSiegePct, 100, "mais siège connu");
+  assert.equal(f2.parStatutSiege.france.dontReserve, 1);
   assert.equal(f1.parStatut["hors-ue"].pctN, 50);
   assert.equal(f1.couverturePct, 100);
-  assert.equal(s.parFiliere.find((f) => f.filiere === "f2").couverturePct, 0);
   assert.equal(s.parFiliere.some((f) => f.filiere === "f3"), false);
   assert.equal(s.global.couverturePct, 66.7);
+  assert.equal(s.global.couvertureSiegePct, 100);
 });

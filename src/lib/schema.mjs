@@ -141,5 +141,17 @@ export function statutControle(terminal, pays) {
   return pays === "FR" ? "france" : UE27.has(pays) ? "ue" : "hors-ue";
 }
 
+/**
+ * Deuxième mesure, distincte : pays du SIÈGE du groupe tête, quel que soit le contrôle au-dessus (y compris par des entités
+ * sans comptes consolidés, dont la nationalité est inconnue). Elle dit où se trouve le centre de décision légal, pas qui contrôle.
+ */
+export function statutSiege(terminal, pays) {
+  if (!["groupe-tete", "capital-disperse", "personne-physique", "controle-non-consolide"].includes(terminal) || !pays) return "indetermine";
+  return pays === "FR" ? "france" : UE27.has(pays) ? "ue" : "hors-ue";
+}
+
+/** Terminaux qui appellent une réserve de lecture (qui contrôle réellement ? nationalité inconnue). */
+export const TERMINAUX_A_RESERVE = ["capital-disperse", "personne-physique", "controle-non-consolide"];
+
 /** Ce que le statut ne dit pas : nationalité des actionnaires finaux (capital dispersé) ou des personnes physiques. */
 export const reserveControle = (terminal) => (RESERVES_CONTROLE.includes(terminal) ? terminal : null);

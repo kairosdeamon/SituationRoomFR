@@ -65,9 +65,14 @@ const md = [
   "| Terminal | n | % |", "|---|---:|---:|",
   ...Object.entries(s.groupes).map(([k, v]) => `| ${k} | ${v.n} | ${v.pct} % |`), "",
   "Détail : " + Object.entries(s.parCategorie).map(([k, v]) => `${k} ${v}`).join(" · "), "",
-  `LEI retrouvés par SIREN : ${resultats.filter((r) => r.methodeLei === "siren").length} · par nom exact : ${resultats.filter((r) => r.methodeLei === "nom-exact").length}`, "",
+  `LEI retrouvés par SIREN : ${resultats.filter((r) => r.methodeLei === "siren").length} · par nom légal Sirene : ${resultats.filter((r) => r.methodeLei === "nom-legal").length} · par nom Wikidata : ${resultats.filter((r) => r.methodeLei === "nom-exact").length}`, "",
   `## Groupes têtes hors de France (${etrangers.length})`, ...etrangers.map((r) => `- ${r.nom} → ${r.groupeTete.nom} (${r.groupeTete.pays})`), "",
   `## Conflits d'identité SIREN ↔ LEI (${conflits.length})`, ...conflits.map((r) => `- ${r.nom} : SIREN ${r.conflitIdentite.siren} ≠ registeredAs ${r.conflitIdentite.registeredAs}`), ""
 ].join("\n");
 writeFileSync(join(out, "rapport.md"), md);
+// un conflit SIREN ↔ LEI est souvent une erreur de rapprochement Sirene : on propose la validation correspondante (à vérifier avant fusion)
+const suggestions = conflits
+  .map((r) => ({ nom: r.nom, siren: String(r.conflitIdentite.registeredAs).replace(/\D/g, ""), motif: `À vérifier : le LEI GLEIF de « ${r.nom} » est enregistré sous un autre SIREN que le référentiel (${r.conflitIdentite.siren})` }))
+  .filter((x) => /^\d{9}$/.test(x.siren));
+writeFileSync(join(out, "validations-suggerees.json"), JSON.stringify(suggestions, null, 2) + "\n");
 console.log(`\n\n${md}\nRapport : ${join(out, "rapport.md")}`);
