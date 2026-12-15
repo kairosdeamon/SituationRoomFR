@@ -123,5 +123,10 @@
     "nom": "Talan",
     "siren": "488601337",
     "motif": "À vérifier : Talan SAS (LEI GLEIF) ; la tête de groupe peut être Talan Holding SAS (887633733)"
+  },
+  {
+    "nom": "Transdev",
+    "siren": "521477851",
+    "motif": "À vérifier : Transdev Group (LEI GLEIF) ; le SIREN 542104377 est la filiale Transdev SA"
   }
 ]

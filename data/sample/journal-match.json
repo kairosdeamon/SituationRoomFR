@@ -1,5 +1,5 @@
 {
-  "genereLe": "2026-12-13",
+  "genereLe": "2026-12-14",
   "source": "https://recherche-entreprises.api.gouv.fr/search",
   "statistiques": {
     "total": 95,
@@ -18,7 +18,7 @@
       "nom-exact+strict+siege-proche+holding": 1,
       "nom-exact+strict+siege-proche+ge-eti": 1,
       "nom-exact+siege-proche+ge-eti+holding": 1,
-      "validation-manuelle": 14
+      "validation-manuelle": 16
     },
     "nonRetenus": {
       "probable": 5,
@@ -26,8 +26,8 @@
       "aucun": 5,
       "erreur": 0
     },
-    "aRelire": 10,
-    "validationsManuelles": 14
+    "aRelire": 9,
+    "validationsManuelles": 16
   },
   "validations": [
     {
@@ -141,6 +141,22 @@
       "nomSirene": "SCHNEIDER ELECTRIC SE",
       "naf": "64.20Z",
       "motif": "Proposition à vérifier : Schneider Electric SE (tête de groupe, NAF 64.20Z)"
+    },
+    {
+      "id": "Q138871099",
+      "nom": "Talan",
+      "siren": "488601337",
+      "nomSirene": "TALAN SAS",
+      "naf": "62.02A",
+      "motif": "À vérifier : Talan SAS (LEI GLEIF) ; la tête de groupe peut être Talan Holding SAS (887633733)"
+    },
+    {
+      "id": "Q104185516",
+      "nom": "Transdev",
+      "siren": "521477851",
+      "nomSirene": "TRANSDEV GROUP",
+      "naf": "52.21Z",
+      "motif": "À vérifier : Transdev Group (LEI GLEIF) ; le SIREN 542104377 est la filiale Transdev SA"
     }
   ],
   "horsPerimetre": [
@@ -230,18 +246,6 @@
       "distanceKm": null,
       "alertes": [
         "siege-inconnu"
-      ]
-    },
-    {
-      "id": "Q138871099",
-      "nom": "Talan",
-      "siren": "534514930",
-      "nomSirene": "TALAN",
-      "naf": "64.20Z",
-      "tranche": null,
-      "distanceKm": 6,
-      "alertes": [
-        "homonymes-arbitres"
       ]
     },
     {
