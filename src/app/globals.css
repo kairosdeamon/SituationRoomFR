@@ -149,3 +149,137 @@
   padding: 0 0.3rem;
   font-family: monospace;
 }
+
+/* ---- Lentille Contrôle, deux mesures et chaîne de capital (situation room) ---- */
+
+.sr-bouton-lentille {
+  background: #242424;
+  color: #f6f6f6;
+  border: 1px solid #5dc0cf;
+  padding: 0.2rem 0.6rem;
+  cursor: pointer;
+  font-family: monospace;
+}
+
+.sr-bouton-lentille--actif {
+  background: #5dc0cf;
+  color: #161616;
+}
+
+.sr-mesures {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.sr-mesure__titre {
+  font-weight: 700;
+}
+
+.sr-mesure__question,
+.sr-mesure__couv,
+.sr-note {
+  font-size: 0.78rem;
+  color: #a0a0a0;
+}
+
+.sr-barre {
+  display: flex;
+  height: 0.9rem;
+  margin: 0.35rem 0;
+  background: #242424;
+  border: 1px solid #3a3a3a;
+}
+
+.sr-barre > span {
+  display: block;
+  min-width: 2px;
+}
+
+.sr-legende {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  font-size: 0.78rem;
+}
+
+.sr-legende span {
+  display: inline-block;
+  width: 0.7rem;
+  height: 0.7rem;
+  margin-right: 0.3rem;
+}
+
+.sr-chaine h3 {
+  margin-top: 1.25rem;
+}
+
+.sr-chaine h4 {
+  margin: 1rem 0 0.25rem;
+  font-size: 0.95rem;
+}
+
+.sr-pastilles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.sr-pastille {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 1px solid;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.8rem;
+}
+
+.sr-pastille > span {
+  width: 0.6rem;
+  height: 0.6rem;
+}
+
+.sr-terminal {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 0.9rem;
+}
+
+.sr-echelle {
+  list-style: none;
+  padding: 0;
+  margin: 0.5rem 0;
+}
+
+.sr-maillon {
+  border: 1px solid #3a3a3a;
+  padding: 0.3rem 0.5rem;
+  background: #1d1d1d;
+}
+
+.sr-pays {
+  float: right;
+  font-family: monospace;
+  color: #5dc0cf;
+}
+
+.sr-lien {
+  font-size: 0.78rem;
+  color: #a0a0a0;
+  padding: 0.25rem 0.5rem;
+}
+
+.sr-lien a {
+  color: #5dc0cf;
+  margin-right: 0.35rem;
+}
+
+.sr-liste {
+  padding-left: 1rem;
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.6;
+}

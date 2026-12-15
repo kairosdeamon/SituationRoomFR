@@ -9,14 +9,17 @@ import { Table } from "@codegouvfr/react-dsfr/Table";
 import { AppHeader, AppFooter } from "@/components/AppChrome";
 import LayerPanel from "@/components/LayerPanel";
 import { genererBriefing } from "@/components/Briefing";
-import { formatCA, formatEffectif, formatSiren, urlAnnuaire, type GraphData } from "@/lib/types";
+import { formatCA, formatEffectif, formatSiren, urlAnnuaire, type GraphData, type RepartitionStatut, type SouveraineteData } from "@/lib/types";
 
 const MapView = dynamic(() => import("@/components/MapView"), {
   ssr: false,
   loading: () => <div className="sr-carte-conteneur" style={{ display: "grid", placeItems: "center" }}>Chargement de la carte…</div>
 });
 
-export default function AccueilClient({ data }: { data: GraphData }) {
+const resume = (r: RepartitionStatut) =>
+  `FR ${r.france.pctN} % · UE ${r.ue.pctN} % · hors UE ${r["hors-ue"].pctN} % · indéterminé ${r.indetermine.pctN} %`;
+
+export default function AccueilClient({ data, souverainete }: { data: GraphData; souverainete: SouveraineteData | null }) {
   const [actives, setActives] = useState<Set<string>>(
     () => new Set(data.filieres.filter((f) => f.id !== "autre").map((f) => f.id))
   );
@@ -102,6 +105,32 @@ export default function AccueilClient({ data }: { data: GraphData }) {
         <section style={{ marginTop: "2rem" }}>
           <h2>Principaux employeurs de la sélection</h2>
           <Table headers={headers} data={lignes} fixed={false} />
+        </section>
+
+        <section style={{ marginTop: "2rem" }}>
+          <h2>Souveraineté par filière</h2>
+          {souverainete ? (
+            <>
+              <Table
+                caption="Qui contrôle, et où est le siège du groupe tête ? Répartition en nombre d'entités ; l'indéterminé est toujours affiché."
+                headers={["Filière", "Entités", "Contrôle", "Siège du groupe tête", "Couverture (contrôle / siège)"]}
+                data={[souverainete.global, ...souverainete.parFiliere].map((f, i) => [
+                  i === 0 ? "Ensemble" : f.nom,
+                  f.n,
+                  resume(f.parStatut),
+                  resume(f.parStatutSiege),
+                  `${f.couverturePct} % / ${f.couvertureSiegePct} %`
+                ])}
+                fixed={false}
+              />
+              <p className="fr-hint-text">
+                « Siège » ne dit pas qui contrôle : un capital dispersé, des personnes physiques ou des entités sans comptes consolidés
+                gardent une réserve. Sources : GLEIF (niveau 2), Wikidata, Sirene. Calculé le {souverainete.calculeLe}.
+              </p>
+            </>
+          ) : (
+            <p className="fr-hint-text">Souveraineté non calculée : lancer <code>npm run data:controle</code>.</p>
+          )}
         </section>
 
         <section style={{ marginTop: "2rem" }}>

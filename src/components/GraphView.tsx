@@ -14,6 +14,8 @@ type Props = {
   onSelection?: (e: Entreprise | null) => void;
   /** Habillage console : étiquettes claires (Sigma les dessine en noir par défaut). */
   modeSombre?: boolean;
+  /** Couleur par entité (lentille Contrôle / Siège) ; sans entrée, la couleur de la filière. */
+  couleursEntites?: Record<string, string>;
 };
 
 /** Décalage pseudo-aléatoire stable dérivé de l'identifiant (le rendu ne « saute » plus à chaque filtre). */
@@ -28,7 +30,7 @@ function jitter(id: string, amplitude: number): number {
  * Positionnement : projection équirectangulaire des coordonnées de siège,
  * les nœuds sans coordonnée (filiales externes) sont placés autour de leur parent.
  */
-export default function GraphView({ entreprises, filieres, relations, filieresActives, onSelection, modeSombre = false }: Props) {
+export default function GraphView({ entreprises, filieres, relations, filieresActives, onSelection, modeSombre = false, couleursEntites }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const couleurParFiliere = useMemo(
     () => Object.fromEntries(filieres.map((f) => [f.id, f.couleur])),
@@ -53,7 +55,7 @@ export default function GraphView({ entreprises, filieres, relations, filieresAc
         x,
         y,
         size: e.employes ? Math.max(4, Math.log2(e.employes) * 1.6) : 3,
-        color: couleurParFiliere[e.filiere] ?? "#666666"
+        color: couleursEntites?.[e.id] ?? couleurParFiliere[e.filiere] ?? "#666666"
       });
     }
 
@@ -104,7 +106,7 @@ export default function GraphView({ entreprises, filieres, relations, filieresAc
     renderer.on("clickStage", () => onSelection?.(null));
 
     return () => renderer.kill();
-  }, [entreprises, relations, filieresActives, couleurParFiliere, onSelection, modeSombre]);
+  }, [entreprises, relations, filieresActives, couleurParFiliere, onSelection, modeSombre, couleursEntites]);
 
   return <div ref={containerRef} className="sr-graphe-conteneur" />;
 }

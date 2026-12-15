@@ -6,12 +6,25 @@ import { Badge } from "@codegouvfr/react-dsfr/Badge";
 import { AppHeader, AppFooter } from "@/components/AppChrome";
 import LayerPanel from "@/components/LayerPanel";
 import { genererBriefing } from "@/components/Briefing";
-import { formatCA, formatEffectif, formatSiren, urlAnnuaire, type Entreprise, type GraphData } from "@/lib/types";
+import PanneauSouverainete, { type Lentille } from "@/components/PanneauSouverainete";
+import ChaineCapital from "@/components/ChaineCapital";
+import { couleursParMesure } from "@/lib/souverainete.mjs";
+import type { Controle } from "@/lib/enonces";
+import { formatCA, formatEffectif, formatSiren, urlAnnuaire, type Entreprise, type GraphData, type LienCarte } from "@/lib/types";
 
 const MapView = dynamic(() => import("@/components/MapView"), { ssr: false });
 const GraphView = dynamic(() => import("@/components/GraphView"), { ssr: false });
 
-export default function SituationClient({ data }: { data: GraphData }) {
+type Props = {
+  data: GraphData;
+  /** Relations actives à dessiner (GET /api/enonces?surface=carte). */
+  liensCarte: LienCarte[];
+  controle: Record<string, Controle>;
+};
+
+const LENTILLES: Lentille[] = ["filiere", "controle", "siege"];
+
+export default function SituationClient({ data, liensCarte, controle }: Props) {
   const [actives, setActives] = useState<Set<string>>(
     () => new Set(data.filieres.filter((f) => f.id !== "autre").map((f) => f.id))
   );
@@ -22,6 +35,7 @@ export default function SituationClient({ data }: { data: GraphData }) {
   const [etiquettes, setEtiquettes] = useState(true);
   const [rotation, setRotation] = useState(true);
   const [recentrage, setRecentrage] = useState(0);
+  const [lentille, setLentille] = useState<Lentille>("filiere");
 
   const toggle = useCallback(
     (id: string) =>
@@ -44,6 +58,7 @@ export default function SituationClient({ data }: { data: GraphData }) {
       if (k === "p") setGlobe((v) => !v);
       if (k === "l") setLiens((v) => !v);
       if (k === "e") setEtiquettes((v) => !v);
+      if (k === "s") setLentille((l) => LENTILLES[(LENTILLES.indexOf(l) + 1) % LENTILLES.length]);
       if (k === "r") {
         setRotation(false);
         setRecentrage((n) => n + 1);
@@ -59,7 +74,15 @@ export default function SituationClient({ data }: { data: GraphData }) {
     [data.entreprises, actives]
   );
 
-  const nbLiensInternes = useMemo(() => data.relations.filter((r) => r.interne).length, [data.relations]);
+  const nbLiensCarte = useMemo(() => {
+    const ids = new Set(visibles.map((e) => e.id));
+    return liensCarte.filter((l) => ids.has(l.sujet) && ids.has(l.cible)).length;
+  }, [liensCarte, visibles]);
+
+  const couleursEntites = useMemo(
+    () => (lentille === "filiere" ? undefined : couleursParMesure(data.entreprises, controle, lentille)),
+    [lentille, data.entreprises, controle]
+  );
 
   const briefing = useMemo(
     () => genererBriefing(visibles, data.relations.length),
@@ -84,11 +107,12 @@ export default function SituationClient({ data }: { data: GraphData }) {
             actives={actives}
             onToggle={toggle}
           />
+          <PanneauSouverainete entreprises={visibles} controle={controle} lentille={lentille} onLentille={setLentille} />
           <h2 style={{ marginTop: "1.25rem" }}>Calques</h2>
           <ul style={{ listStyle: "none", padding: 0, margin: 0 }}>
             {[
               { id: "globe", label: "Globe 3D", etat: globe, bascule: () => setGlobe((v) => !v), compte: null as number | null },
-              { id: "liens", label: "Liens entre entreprises", etat: liens, bascule: () => setLiens((v) => !v), compte: nbLiensInternes },
+              { id: "liens", label: "Liens entre entreprises", etat: liens, bascule: () => setLiens((v) => !v), compte: nbLiensCarte },
               { id: "etiquettes", label: "Étiquettes", etat: etiquettes, bascule: () => setEtiquettes((v) => !v), compte: null },
               { id: "rotation", label: "Rotation automatique", etat: rotation, bascule: () => setRotation((v) => !v), compte: null }
             ].map((c) => (
@@ -103,7 +127,7 @@ export default function SituationClient({ data }: { data: GraphData }) {
           </ul>
           <p style={{ fontSize: "0.8rem", color: "#929292", marginTop: "1rem", lineHeight: 1.8 }}>
             Raccourcis : <kbd>C</kbd> carte · <kbd>G</kbd> graphe · <kbd>P</kbd> globe/plat · <kbd>L</kbd> liens ·{" "}
-            <kbd>E</kbd> étiquettes · <kbd>R</kbd> recentrer · <kbd>Échap</kbd> désélectionner
+            <kbd>E</kbd> étiquettes · <kbd>S</kbd> lentille · <kbd>R</kbd> recentrer · <kbd>Échap</kbd> désélectionner
           </p>
         </aside>
 
@@ -136,7 +160,7 @@ export default function SituationClient({ data }: { data: GraphData }) {
               CARTE
             </button>
             <span className="situation-room__badge" style={{ marginLeft: "auto" }}>
-              {visibles.length} entités · {data.relations.length} liens
+              {visibles.length} entités · {nbLiensCarte} liens actifs
             </span>
           </div>
 
@@ -145,7 +169,8 @@ export default function SituationClient({ data }: { data: GraphData }) {
               mode="situation"
               entreprises={data.entreprises}
               filieres={data.filieres}
-              relations={data.relations}
+              liensCarte={liensCarte}
+              couleursEntites={couleursEntites}
               filieresActives={actives}
               globe={globe}
               liens={liens}
@@ -162,6 +187,7 @@ export default function SituationClient({ data }: { data: GraphData }) {
               relations={data.relations}
               filieresActives={actives}
               onSelection={setSelection}
+              couleursEntites={couleursEntites}
               modeSombre
             />
           )}
@@ -196,6 +222,7 @@ export default function SituationClient({ data }: { data: GraphData }) {
               >
                 Fiche Wikidata ↗
               </a>
+              <ChaineCapital id={selection.id} />
             </>
           ) : (
             <>

@@ -3,7 +3,8 @@
  * Règles : seuls comptent les énoncés ACTIFS ; « filiale » et « controle » contrôlent, « participation » non
  * (listée comme actionnaire non contrôlant) ; plusieurs contrôleurs distincts → co-contrôle ; cycle → inconnu.
  */
-import { categorieDepuisRaison, estActif, reserveControle, statutControle, statutSiege, STATUTS_CONTROLE, TERMINAUX, TERMINAUX_A_RESERVE } from "../../src/lib/schema.mjs";
+import { categorieDepuisRaison, estActif, reserveControle, statutControle, statutSiege, TERMINAUX } from "../../src/lib/schema.mjs";
+import { couverture, repartition } from "../../src/lib/souverainete.mjs";
 
 /** La raison d'exception GLEIF (stockée dans lei.json) fait foi sur la catégorie, qui a pu changer de définition. */
 const categorieDe = (l) => (l?.terminal?.raison ? categorieDepuisRaison(l.terminal.raison) : l?.terminal?.categorie);
@@ -34,8 +35,12 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
     let motif = null;
     while (terminal === null) {
       const controlants = (parCible.get(courant) ?? []).filter((x) => CONTROLANTS.has(x.type));
-      const sujets = [...new Set(controlants.map((x) => x.sujet))];
-      if (sujets.length > 1 || (parCible.get(courant) ?? []).some((x) => x.type === "co-controle")) { terminal = "co-controle"; motif = `${sujets.length} contrôleurs distincts`; break; }
+      let sujets = [...new Set(controlants.map((x) => x.sujet))];
+      // plusieurs « contrôleurs » : la consolidation comptable (GLEIF) fait foi sur des relations Wikidata non datées
+      // (ex. Citroën : Stellantis, mais aussi l'ancien Groupe PSA)
+      const consolidants = [...new Set(controlants.filter((x) => x.base === "consolidation-comptable").map((x) => x.sujet))];
+      if (sujets.length > 1 && consolidants.length === 1) sujets = consolidants;
+      if (sujets.length > 1 || (parCible.get(courant) ?? []).some((x) => x.type === "co-controle")) { terminal = "co-controle"; motif = `${sujets.length} contrôleur(s) distinct(s)`; break; }
       if (sujets.length === 0) break;
       const lien = controlants.find((x) => x.sujet === sujets[0]);
       if (chaine.includes(lien.sujet)) { terminal = "inconnu"; motif = "cycle de participations"; break; }
@@ -78,33 +83,16 @@ export function calculerControle({ entreprises, enonces, lei = [], sirensConnus 
  *  - parStatutSiege : où est le siège du groupe tête (couverture plus large, à lire avec ses réserves).
  */
 export function calculerSouverainete({ entreprises, controle, filieres }) {
-  const repartition = (liste, champ) => {
-    const total = liste.length;
-    const effectifTotal = liste.reduce((a, e) => a + (e.employes ?? 0), 0);
-    return Object.fromEntries(STATUTS_CONTROLE.map((st) => {
-      const part = liste.filter((e) => controle[e.id]?.[champ] === st);
-      const eff = part.reduce((a, e) => a + (e.employes ?? 0), 0);
-      return [st, {
-        n: part.length,
-        pctN: total ? Math.round((part.length / total) * 1000) / 10 : 0,
-        effectif: eff,
-        pctEffectif: effectifTotal ? Math.round((eff / effectifTotal) * 1000) / 10 : 0,
-        dontReserve: part.filter((e) => TERMINAUX_A_RESERVE.includes(controle[e.id]?.terminal)).length
-      }];
-    }));
-  };
   const agreger = (liste) => {
-    const total = liste.length;
-    const parStatut = repartition(liste, "statut");
-    const parStatutSiege = repartition(liste, "statutSiege");
-    const couv = (r) => (total ? Math.round(((total - r.indetermine.n) / total) * 1000) / 10 : 0);
+    const parStatut = repartition(liste, controle, "statut");
+    const parStatutSiege = repartition(liste, controle, "statutSiege");
     return {
-      n: total,
+      n: liste.length,
       effectif: liste.reduce((a, e) => a + (e.employes ?? 0), 0),
       parStatut, parStatutSiege,
       parTerminal: Object.fromEntries(TERMINAUX.map((t) => [t, liste.filter((e) => controle[e.id]?.terminal === t).length])),
-      couverturePct: couv(parStatut),
-      couvertureSiegePct: couv(parStatutSiege)
+      couverturePct: couverture(parStatut),
+      couvertureSiegePct: couverture(parStatutSiege)
     };
   };
   return {

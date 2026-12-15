@@ -42,6 +42,18 @@ test("deux contrôleurs distincts → co-contrôle ; cycle → inconnu", () => {
   assert.match(cy.QA.motif, /cycle/);
 });
 
+test("arbitrage : la consolidation GLEIF l'emporte sur un ancien parent Wikidata (Citroën : Stellantis / ex-Groupe PSA)", () => {
+  const enonces = [
+    cap("QPSA", "QCIT", "filiale"),
+    cap("QSTL", "QCIT", "controle", { base: "consolidation-comptable", confiance: 0.85 })
+  ];
+  const r = calculerControle({ entreprises: ents("QCIT"), enonces, date: DATE });
+  assert.deepEqual(r.QCIT.chaine, ["QCIT", "QSTL"]);
+  assert.notEqual(r.QCIT.terminal, "co-controle");
+  const sans = calculerControle({ entreprises: ents("QCIT"), enonces: [cap("QPSA", "QCIT", "filiale"), cap("QSTL", "QCIT", "filiale")], date: DATE });
+  assert.equal(sans.QCIT.terminal, "co-controle", "sans arbitre fiable, on ne tranche pas");
+});
+
 test("terminal confirmé par GLEIF : le statut suit le pays du groupe tête, avec réserve", () => {
   const lei = [
     { id: "QA", lei: "L".repeat(20), pays: "FR", terminal: { categorie: "capital-disperse", groupeTete: null } },

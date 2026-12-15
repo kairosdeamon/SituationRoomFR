@@ -52,3 +52,19 @@ export const formatSiren = (siren?: string): string =>
 
 export const urlAnnuaire = (siren: string): string =>
   `https://annuaire-entreprises.data.gouv.fr/entreprise/${siren}`;
+
+/** Relation active à dessiner sur la carte (sous-ensemble d'un énoncé, cf. docs/SCHEMA.md). */
+export type LienCarte = { id: string; categorie: string; type: string; sujet: string; cible: string };
+
+/** Sortie de `npm run data:controle` (souverainete.json), sous-ensemble utilisé par la vue analyse. */
+export type RepartitionStatut = Record<"france" | "ue" | "hors-ue" | "indetermine", { n: number; pctN: number; pctEffectif: number }>;
+export type SouveraineteFiliere = {
+  filiere: string;
+  nom: string;
+  n: number;
+  parStatut: RepartitionStatut;
+  parStatutSiege: RepartitionStatut;
+  couverturePct: number;
+  couvertureSiegePct: number;
+};
+export type SouveraineteData = { calculeLe: string; global: SouveraineteFiliere; parFiliere: SouveraineteFiliere[] };

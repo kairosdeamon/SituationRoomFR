@@ -52,6 +52,8 @@ export type Evenement = {
 export type Controle = {
   terminal: string;
   statut: string;
+  statutSiege: string;
+  reserve: string | null;
   pays: string | null;
   groupeTete: { ref: string; libelle: string | null } | null;
   chaine: string[];
@@ -62,6 +64,9 @@ export type Controle = {
   actionnairesNonControlants: { ref: string; part: Enonce["part"] | null; libelle: string | null }[];
   indicesGouvernance: { ref: string; libelle: string | null; qualite: string | null }[];
 };
+
+/** Un maillon de la chaîne de capital ; `lien` relie ce maillon à celui qu'il contrôle (le maillon précédent). */
+export type Maillon = { ref: string; libelle: string; pays: string | null; lien: Enonce | null };
 
 const DATA_DIR = join(process.cwd(), "data", "sample");
 
@@ -113,8 +118,40 @@ export async function getFiche(id: string) {
     evenements: evenements.filter((e) => e.entite === id).sort((a, b) => b.date.localeCompare(a.date)),
     enonces: enonces.filter((e) => e.sujet === id || e.cible === id),
     controle: controle.controle[id] ?? null,
+    chaineCapital: (await getChaineCapital(id))?.maillons ?? null,
     lei: lei.find((l) => l.id === id) ?? null
   };
+}
+
+export async function getControle(): Promise<Record<string, Controle>> {
+  return (await lireJson<{ controle: Record<string, Controle> }>(join(DATA_DIR, "controle.json"), { controle: {} })).controle;
+}
+
+/**
+ * Chaîne de capital d'une entité, de l'entité vers le groupe tête : chaque maillon avec son libellé, son pays
+ * et l'énoncé (part, dates, sources, confiance) qui le relie au maillon contrôlé. Aucun nom de personne physique.
+ */
+export async function getChaineCapital(id: string): Promise<{ maillons: Maillon[]; controle: Controle } | null> {
+  const [controle, { entreprises }, enonces, lei] = await Promise.all([
+    getControle(),
+    getGraphData(),
+    getEnonces("fiche", ["capital"]),
+    lireJson<{ id: string; pays?: string | null; terminal?: { groupeTete?: { lei: string; pays: string | null } | null } }[]>(join(DATA_DIR, "lei.json"), [])
+  ]);
+  const c = controle[id];
+  if (!c) return null;
+  const nom = new Map(entreprises.map((e) => [e.id, e.nom]));
+  const actifs = new Set((await getEnonces("carte", ["capital"])).map((e) => e.id));
+  const paysDe = (ref: string): string | null => {
+    if (ref.startsWith("lei:")) return lei.find((l) => l.terminal?.groupeTete?.lei === ref.slice(4))?.terminal?.groupeTete?.pays ?? null;
+    return lei.find((l) => l.id === ref)?.pays ?? null;
+  };
+  const maillons: Maillon[] = c.chaine.map((ref, i) => {
+    const lien = i === 0 ? null : (enonces.filter((e) => e.sujet === ref && e.cible === c.chaine[i - 1] && actifs.has(e.id)).sort((a, b) => b.confiance - a.confiance)[0] ?? null);
+    const libelle = nom.get(ref) ?? lien?.sujetLibelle ?? enonces.find((e) => e.cible === ref)?.cibleLibelle ?? ref;
+    return { ref, libelle, pays: paysDe(ref), lien };
+  });
+  return { maillons, controle: c };
 }
 
 export const getSouverainete = () => lireJson<unknown>(join(DATA_DIR, "souverainete.json"), null);

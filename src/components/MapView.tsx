@@ -7,7 +7,7 @@ import { fondDePlan, POLICE_OSM, STYLE_GLOBE_SECOURS, STYLE_GLOBE_URL } from "@/
 import { arcGrandCercle } from "@/lib/geo";
 import { configurerWorkerMapLibre } from "@/lib/maplibre-worker";
 import { CIEL, modificationsSombres } from "@/lib/style-sombre";
-import { formatSiren, urlAnnuaire, type Entreprise, type Filiere, type Relation } from "@/lib/types";
+import { formatSiren, urlAnnuaire, type Entreprise, type Filiere, type LienCarte } from "@/lib/types";
 
 type Props = {
   entreprises: Entreprise[];
@@ -15,7 +15,10 @@ type Props = {
   filieresActives: Set<string>;
   /** « analyse » : carte plane sobre (DSFR) ; « situation » : globe sombre type console. */
   mode?: "analyse" | "situation";
-  relations?: Relation[];
+  /** Relations ACTIVES à dessiner (GET /api/enonces?surface=carte) : l'historique n'est jamais tracé. */
+  liensCarte?: LienCarte[];
+  /** Couleur par entité (lentille Contrôle / Siège) ; sans entrée, la couleur de la filière. */
+  couleursEntites?: Record<string, string>;
   globe?: boolean;
   liens?: boolean;
   etiquettes?: boolean;
@@ -30,7 +33,7 @@ const SOURCE = "entreprises";
 const SOURCE_LIENS = "liens";
 const FRANCE = { center: [2.6, 46.8] as [number, number] };
 
-const versGeoJSON = (points: Entreprise[]) => ({
+const versGeoJSON = (points: Entreprise[], couleurs: Record<string, string> = {}) => ({
   type: "FeatureCollection" as const,
   features: points.map((e) => ({
     type: "Feature" as const,
@@ -40,6 +43,7 @@ const versGeoJSON = (points: Entreprise[]) => ({
       nom: e.nom,
       secteur: e.secteur,
       filiere: e.filiere,
+      couleur: couleurs[e.id] ?? "",
       employes: e.employes ?? 0,
       siren: e.siren ?? "",
       naf: e.naf ?? ""
@@ -47,20 +51,24 @@ const versGeoJSON = (points: Entreprise[]) => ({
   }))
 });
 
-/** Arcs de grand cercle entre sièges des entreprises liées (relations internes au jeu de données). */
-function versArcs(entreprises: Entreprise[], relations: Relation[], actives: Set<string>) {
+/** Famille visuelle d'un lien : un capital qui contrôle, une participation, un approvisionnement, un partenariat. */
+const familleDe = (l: LienCarte) =>
+  l.categorie === "capital" ? (l.type === "participation" ? "participation" : "controle") : l.categorie;
+
+/** Arcs de grand cercle entre les sièges d'entités du jeu de données (les nœuds externes n'ont pas de coordonnées). */
+function versArcs(entreprises: Entreprise[], liens: LienCarte[], actives: Set<string>) {
   const parId = new Map(entreprises.map((e) => [e.id, e]));
   const ok = (e?: Entreprise): e is Entreprise =>
     !!e && e.latitude !== null && e.longitude !== null && actives.has(e.filiere);
   return {
     type: "FeatureCollection" as const,
-    features: relations.flatMap((r) => {
-      const a = parId.get(r.source);
-      const b = parId.get(r.cible);
-      if (!r.interne || !ok(a) || !ok(b)) return [];
+    features: liens.flatMap((l) => {
+      const a = parId.get(l.sujet);
+      const b = parId.get(l.cible);
+      if (!ok(a) || !ok(b)) return [];
       return [{
         type: "Feature" as const,
-        properties: { type: r.type },
+        properties: { famille: familleDe(l) },
         geometry: {
           type: "LineString" as const,
           coordinates: arcGrandCercle([a.longitude as number, a.latitude as number], [b.longitude as number, b.latitude as number])
@@ -114,7 +122,7 @@ function contenuPopup(p: Record<string, unknown>): HTMLElement {
  * La carte est créée une fois ; filtres et calques ne font que mettre à jour sources et propriétés.
  */
 export default function MapView({
-  entreprises, filieres, filieresActives, mode = "analyse", relations = [],
+  entreprises, filieres, filieresActives, mode = "analyse", liensCarte = [], couleursEntites = {},
   globe = true, liens = true, etiquettes = true, rotation = false, recentrage = 0,
   onSelection, onRotationChange
 }: Props) {
@@ -127,11 +135,11 @@ export default function MapView({
     () => entreprises.filter((e) => e.latitude !== null && e.longitude !== null && filieresActives.has(e.filiere)),
     [entreprises, filieresActives]
   );
-  const arcs = useMemo(() => versArcs(entreprises, relations, filieresActives), [entreprises, relations, filieresActives]);
+  const arcs = useMemo(() => versArcs(entreprises, liensCarte, filieresActives), [entreprises, liensCarte, filieresActives]);
 
   // dernières valeurs lisibles depuis les handlers sans recréer la carte
-  const etat = useRef({ points, arcs, entreprises, globe, liens, etiquettes, onSelection, onRotationChange });
-  etat.current = { points, arcs, entreprises, globe, liens, etiquettes, onSelection, onRotationChange };
+  const etat = useRef({ points, arcs, entreprises, globe, liens, etiquettes, couleurs: couleursEntites, onSelection, onRotationChange });
+  etat.current = { points, arcs, entreprises, globe, liens, etiquettes, couleurs: couleursEntites, onSelection, onRotationChange };
 
   useEffect(() => {
     if (!conteneur.current) return;
@@ -176,11 +184,13 @@ export default function MapView({
         }
         map.setSky(CIEL as unknown as Parameters<maplibregl.Map["setSky"]>[0]);
       }
-      map.addSource(SOURCE, { type: "geojson", data: versGeoJSON(etat.current.points) });
+      map.addSource(SOURCE, { type: "geojson", data: versGeoJSON(etat.current.points, etat.current.couleurs) });
       map.addSource(SOURCE_LIENS, { type: "geojson", data: etat.current.arcs });
 
       const rayon = ["interpolate", ["linear"], ["sqrt", ["coalesce", ["get", "employes"], 0]], 70, 5, 800, 16];
-      const couleur = ["match", ["get", "filiere"], ...filieres.flatMap((f) => [f.id, f.couleur]), "#666666"];
+      const parFiliere = ["match", ["get", "filiere"], ...filieres.flatMap((f) => [f.id, f.couleur]), "#666666"];
+      // lentille Contrôle / Siège : la couleur calculée de l'entité prime sur celle de la filière
+      const couleur = ["case", ["!=", ["get", "couleur"], ""], ["get", "couleur"], parFiliere];
 
       if (situation) {
         map.addLayer({
@@ -189,7 +199,7 @@ export default function MapView({
           source: SOURCE_LIENS,
           layout: { visibility: etat.current.liens ? "visible" : "none", "line-cap": "round" },
           paint: {
-            "line-color": ["match", ["get", "type"], "propriétaire", "#ffb454", "#5dc0cf"],
+            "line-color": ["match", ["get", "famille"], "participation", "#ffb454", "approvisionnement", "#c58cff", "partenariat", "#a0a0a0", "#5dc0cf"],
             "line-width": 1.4,
             "line-opacity": 0.75
           }
@@ -239,7 +249,7 @@ export default function MapView({
       if (situation) map.setProjection({ type: etat.current.globe ? "globe" : "mercator" });
       chargee.current = true;
       // les filtres ont pu changer pendant le chargement du style
-      (map.getSource(SOURCE) as maplibregl.GeoJSONSource).setData(versGeoJSON(etat.current.points));
+      (map.getSource(SOURCE) as maplibregl.GeoJSONSource).setData(versGeoJSON(etat.current.points, etat.current.couleurs));
       (map.getSource(SOURCE_LIENS) as maplibregl.GeoJSONSource).setData(etat.current.arcs);
     });
 
@@ -267,9 +277,9 @@ export default function MapView({
 
   useEffect(() => {
     if (!chargee.current || !carte.current) return;
-    (carte.current.getSource(SOURCE) as maplibregl.GeoJSONSource | undefined)?.setData(versGeoJSON(points));
+    (carte.current.getSource(SOURCE) as maplibregl.GeoJSONSource | undefined)?.setData(versGeoJSON(points, couleursEntites));
     (carte.current.getSource(SOURCE_LIENS) as maplibregl.GeoJSONSource | undefined)?.setData(arcs);
-  }, [points, arcs]);
+  }, [points, arcs, couleursEntites]);
 
   useEffect(() => {
     const map = carte.current;
