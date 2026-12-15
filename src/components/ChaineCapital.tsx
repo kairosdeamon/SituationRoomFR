@@ -58,8 +58,8 @@ export default function ChaineCapital({ id }: { id: string }) {
       ) : (
         <>
           <div className="sr-pastilles">
-            <Pastille statut={controle.statut} titre="Contrôle" />
-            <Pastille statut={controle.statutSiege} titre="Siège" />
+            <Pastille statut={controle.statut ?? "indetermine"} titre="Contrôle" />
+            <Pastille statut={controle.statutSiege ?? "indetermine"} titre="Siège" />
           </div>
           <p className="sr-terminal">
             <strong>{TERMINAL_LIBELLES[controle.terminal as keyof typeof TERMINAL_LIBELLES] ?? controle.terminal}</strong>
@@ -97,21 +97,21 @@ export default function ChaineCapital({ id }: { id: string }) {
             {controle.partEffective !== null ? ` · part effective ${controle.partEffective} %` : ""}
           </div>
 
-          {controle.actionnairesNonControlants.length > 0 && (
+          {(controle.actionnairesNonControlants?.length ?? 0) > 0 && (
             <>
               <h4>Actionnaires non contrôlants</h4>
               <ul className="sr-liste">
-                {controle.actionnairesNonControlants.map((a) => (
+                {controle.actionnairesNonControlants?.map((a) => (
                   <li key={a.ref}>{a.libelle ?? a.ref}{a.part?.exacte !== undefined ? ` · ${a.part.exacte} %` : ""}</li>
                 ))}
               </ul>
             </>
           )}
-          {controle.indicesGouvernance.length > 0 && (
+          {(controle.indicesGouvernance?.length ?? 0) > 0 && (
             <>
               <h4>Indices de gouvernance</h4>
               <ul className="sr-liste">
-                {controle.indicesGouvernance.map((g) => (
+                {controle.indicesGouvernance?.map((g) => (
                   <li key={g.ref}>Dirigée par la personne morale {g.libelle ?? g.ref}{g.qualite ? ` (${g.qualite})` : ""} — indice, pas une preuve de capital</li>
                 ))}
               </ul>

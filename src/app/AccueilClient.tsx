@@ -16,8 +16,8 @@ const MapView = dynamic(() => import("@/components/MapView"), {
   loading: () => <div className="sr-carte-conteneur" style={{ display: "grid", placeItems: "center" }}>Chargement de la carte…</div>
 });
 
-const resume = (r: RepartitionStatut) =>
-  `FR ${r.france.pctN} % · UE ${r.ue.pctN} % · hors UE ${r["hors-ue"].pctN} % · indéterminé ${r.indetermine.pctN} %`;
+const resume = (r?: RepartitionStatut) =>
+  r ? `FR ${r.france?.pctN ?? 0} % · UE ${r.ue?.pctN ?? 0} % · hors UE ${r["hors-ue"]?.pctN ?? 0} % · indéterminé ${r.indetermine?.pctN ?? 0} %` : "n/d";
 
 export default function AccueilClient({ data, souverainete }: { data: GraphData; souverainete: SouveraineteData | null }) {
   const [actives, setActives] = useState<Set<string>>(
@@ -129,7 +129,7 @@ export default function AccueilClient({ data, souverainete }: { data: GraphData;
               </p>
             </>
           ) : (
-            <p className="fr-hint-text">Souveraineté non calculée : lancer <code>npm run data:controle</code>.</p>
+            <p className="fr-hint-text">Souveraineté non calculée ou obsolète : lancer <code>npm run data:controle</code>.</p>
           )}
         </section>
 
