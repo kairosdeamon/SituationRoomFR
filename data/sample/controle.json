@@ -1,9 +1,10 @@
 {
-  "calculeLe": "2026-12-14",
+  "calculeLe": "2026-12-15",
   "controle": {
     "Q1052684": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -36,6 +37,7 @@
     "Q3417934": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -52,6 +54,7 @@
     "Q137821265": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -72,6 +75,7 @@
     "Q111546": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -99,6 +103,7 @@
     "Q683146": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "hors-ue",
       "reserve": null,
       "pays": "GB",
       "groupeTete": {
@@ -119,6 +124,7 @@
     "Q3006236": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -150,6 +156,7 @@
     "Q806950": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -177,6 +184,7 @@
     "Q840045": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -199,6 +207,7 @@
     "Q762953": {
       "terminal": "chaine-interrompue",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -226,6 +235,7 @@
     "Q1329463": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -242,6 +252,7 @@
     "Q19951610": {
       "terminal": "co-controle",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -251,7 +262,7 @@
       "partEffective": null,
       "completude": 0.5,
       "confiance": 0,
-      "motif": "1 contrôleurs distincts",
+      "motif": "1 contrôleur(s) distinct(s)",
       "actionnairesNonControlants": [
         {
           "ref": "Q2311",
@@ -277,6 +288,7 @@
     "Q131267433": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -293,6 +305,7 @@
     "Q126620187": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -309,6 +322,7 @@
     "Q1880676": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -325,6 +339,7 @@
     "Q2302586": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -339,18 +354,23 @@
       "indicesGouvernance": []
     },
     "Q2663746": {
-      "terminal": "co-controle",
-      "statut": "indetermine",
-      "reserve": null,
+      "terminal": "personne-physique",
+      "statut": "france",
+      "statutSiege": "france",
+      "reserve": "personne-physique",
       "pays": "FR",
-      "groupeTete": null,
+      "groupeTete": {
+        "ref": "lei:9695009YHLBEVMOOCF13",
+        "libelle": "BOLLORE PARTICIPATIONS SE"
+      },
       "chaine": [
-        "Q2663746"
+        "Q2663746",
+        "lei:9695009YHLBEVMOOCF13"
       ],
       "partEffective": null,
-      "completude": 0.5,
-      "confiance": 0,
-      "motif": "2 contrôleurs distincts",
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
       "actionnairesNonControlants": [],
       "indicesGouvernance": [
         {
@@ -368,6 +388,7 @@
     "Q3551621": {
       "terminal": "personne-physique",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
@@ -384,6 +405,7 @@
     "Q4173330": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -400,6 +422,7 @@
     "Q55849612": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -416,6 +439,7 @@
     "Q1421914": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -452,6 +476,7 @@
     "Q676585": {
       "terminal": "personne-physique",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
@@ -479,6 +504,7 @@
     "Q962489": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -511,6 +537,7 @@
     "Q1124861": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -538,6 +565,7 @@
     "Q309031": {
       "terminal": "capital-disperse",
       "statut": "hors-ue",
+      "statutSiege": "hors-ue",
       "reserve": "capital-disperse",
       "pays": "CH",
       "groupeTete": {
@@ -564,6 +592,7 @@
     "Q749431": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": {
@@ -584,6 +613,7 @@
     "Q41497113": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -600,6 +630,7 @@
     "Q636755": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -627,6 +658,7 @@
     "Q688893": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -647,6 +679,7 @@
     "Q3117359": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -679,6 +712,7 @@
     "Q3587594": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -710,6 +744,7 @@
     "Q3391735": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -741,6 +776,7 @@
     "Q280413": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -757,6 +793,7 @@
     "Q1475554": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -793,6 +830,7 @@
     "Q1034621": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -820,6 +858,7 @@
     "Q3071473": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -842,6 +881,7 @@
     "Q24930415": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -858,6 +898,7 @@
     "Q188273": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -874,6 +915,7 @@
     "Q2392255": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -901,6 +943,7 @@
     "Q212599": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -928,6 +971,7 @@
     "Q696061": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -944,6 +988,7 @@
     "Q837049": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -976,6 +1021,7 @@
     "Q843887": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -1008,6 +1054,7 @@
     "Q115804008": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -1028,6 +1075,7 @@
     "Q131276145": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1044,6 +1092,7 @@
     "Q460487": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": {
@@ -1073,18 +1122,23 @@
       ]
     },
     "Q155573": {
-      "terminal": "co-controle",
-      "statut": "indetermine",
-      "reserve": null,
+      "terminal": "capital-disperse",
+      "statut": "ue",
+      "statutSiege": "ue",
+      "reserve": "capital-disperse",
       "pays": "NL",
-      "groupeTete": null,
+      "groupeTete": {
+        "ref": "lei:MINO79WLOO247M1IL051",
+        "libelle": "AIRBUS SE"
+      },
       "chaine": [
-        "Q155573"
+        "Q155573",
+        "lei:MINO79WLOO247M1IL051"
       ],
       "partEffective": null,
-      "completude": 0.5,
-      "confiance": 0,
-      "motif": "2 contrôleurs distincts",
+      "completude": 1,
+      "confiance": 0.85,
+      "motif": null,
       "actionnairesNonControlants": [],
       "indicesGouvernance": [
         {
@@ -1107,6 +1161,7 @@
     "Q750619": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1123,6 +1178,7 @@
     "Q2074255": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1145,6 +1201,7 @@
     "Q136564607": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1169,6 +1226,7 @@
     "Q138871099": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -1189,6 +1247,7 @@
     "Q134562647": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1211,6 +1270,7 @@
     "Q794563": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -1246,6 +1306,7 @@
     "Q689093": {
       "terminal": "personne-physique",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": {
@@ -1273,6 +1334,7 @@
     "Q13344": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1289,6 +1351,7 @@
     "Q157575": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -1305,6 +1368,7 @@
     "Q773875": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1332,6 +1396,7 @@
     "Q795981": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1364,6 +1429,7 @@
     "Q885235": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1380,6 +1446,7 @@
     "Q931207": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": {
@@ -1421,6 +1488,7 @@
     "Q1127887": {
       "terminal": "personne-physique",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": {
@@ -1452,6 +1520,7 @@
     "Q21605526": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1479,6 +1548,7 @@
     "Q154037": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1506,6 +1576,7 @@
     "Q156077": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1538,6 +1609,7 @@
     "Q309084": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1570,6 +1642,7 @@
     "Q407448": {
       "terminal": "personne-physique",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
@@ -1597,6 +1670,7 @@
     "Q1161666": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1632,6 +1706,7 @@
     "Q1537378": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1659,6 +1734,7 @@
     "Q1799825": {
       "terminal": "personne-physique",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": {
@@ -1685,6 +1761,7 @@
     "Q3198944": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1717,6 +1794,7 @@
     "Q104185516": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": {
@@ -1748,6 +1826,7 @@
     "Q1144929": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -1770,6 +1849,7 @@
     "Q131005": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": {
@@ -1806,6 +1886,7 @@
     "Q2311": {
       "terminal": "capital-disperse",
       "statut": "ue",
+      "statutSiege": "ue",
       "reserve": "capital-disperse",
       "pays": "NL",
       "groupeTete": {
@@ -1826,6 +1907,7 @@
     "Q49053": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1853,6 +1935,7 @@
     "Q151107": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1875,6 +1958,7 @@
     "Q160054": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1907,6 +1991,7 @@
     "Q420822": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -1923,6 +2008,7 @@
     "Q757689": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -1950,6 +2036,7 @@
     "Q1431486": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -1992,6 +2079,7 @@
     "Q678565": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -2019,6 +2107,7 @@
     "Q158205": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -2046,6 +2135,7 @@
     "Q1023867": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -2078,6 +2168,7 @@
     "Q6686": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -2103,18 +2194,23 @@
       ]
     },
     "Q6746": {
-      "terminal": "co-controle",
+      "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "ue",
       "reserve": null,
       "pays": "NL",
-      "groupeTete": null,
+      "groupeTete": {
+        "ref": "lei:549300LKT9PW7ZIBDF31",
+        "libelle": "STELLANTIS N.V."
+      },
       "chaine": [
-        "Q6746"
+        "Q6746",
+        "lei:549300LKT9PW7ZIBDF31"
       ],
       "partEffective": null,
       "completude": 0.5,
-      "confiance": 0,
-      "motif": "2 contrôleurs distincts",
+      "confiance": 0.85,
+      "motif": null,
       "actionnairesNonControlants": [],
       "indicesGouvernance": [
         {
@@ -2127,6 +2223,7 @@
     "Q590952": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -2159,6 +2256,7 @@
     "Q20724520": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -2175,6 +2273,7 @@
     "Q889624": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -2207,6 +2306,7 @@
     "Q275623": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -2223,6 +2323,7 @@
     "Q499707": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -2250,6 +2351,7 @@
     "Q504998": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,
@@ -2277,6 +2379,7 @@
     "Q1475312": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -2304,6 +2407,7 @@
     "Q1632461": {
       "terminal": "controle-non-consolide",
       "statut": "indetermine",
+      "statutSiege": "france",
       "reserve": null,
       "pays": "FR",
       "groupeTete": null,
@@ -2331,6 +2435,7 @@
     "Q13416787": {
       "terminal": "personne-physique",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "personne-physique",
       "pays": "FR",
       "groupeTete": null,
@@ -2358,6 +2463,7 @@
     "Q56853086": {
       "terminal": "inconnu",
       "statut": "indetermine",
+      "statutSiege": "indetermine",
       "reserve": null,
       "pays": null,
       "groupeTete": null,
@@ -2385,6 +2491,7 @@
     "Q912413": {
       "terminal": "capital-disperse",
       "statut": "france",
+      "statutSiege": "france",
       "reserve": "capital-disperse",
       "pays": "FR",
       "groupeTete": null,

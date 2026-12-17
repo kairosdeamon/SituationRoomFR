@@ -1,22 +1,22 @@
 {
-  "calculeLe": "2026-12-14",
+  "calculeLe": "2026-12-15",
   "global": {
     "n": 95,
     "effectif": 6969324,
     "parStatut": {
       "france": {
-        "n": 39,
-        "pctN": 41.1,
-        "effectif": 3128199,
-        "pctEffectif": 44.9,
-        "dontReserve": 39
+        "n": 40,
+        "pctN": 42.1,
+        "effectif": 3135781,
+        "pctEffectif": 45,
+        "dontReserve": 40
       },
       "ue": {
-        "n": 1,
-        "pctN": 1.1,
-        "effectif": 156921,
-        "pctEffectif": 2.3,
-        "dontReserve": 1
+        "n": 2,
+        "pctN": 2.1,
+        "effectif": 179820,
+        "pctEffectif": 2.6,
+        "dontReserve": 2
       },
       "hors-ue": {
         "n": 1,
@@ -26,23 +26,54 @@
         "dontReserve": 1
       },
       "indetermine": {
-        "n": 54,
-        "pctN": 56.8,
-        "effectif": 3676004,
-        "pctEffectif": 52.7,
+        "n": 52,
+        "pctN": 54.7,
+        "effectif": 3645523,
+        "pctEffectif": 52.3,
+        "dontReserve": 21
+      }
+    },
+    "parStatutSiege": {
+      "france": {
+        "n": 59,
+        "pctN": 62.1,
+        "effectif": 4877384,
+        "pctEffectif": 70,
+        "dontReserve": 59
+      },
+      "ue": {
+        "n": 3,
+        "pctN": 3.2,
+        "effectif": 319820,
+        "pctEffectif": 4.6,
+        "dontReserve": 3
+      },
+      "hors-ue": {
+        "n": 2,
+        "pctN": 2.1,
+        "effectif": 18200,
+        "pctEffectif": 0.3,
+        "dontReserve": 2
+      },
+      "indetermine": {
+        "n": 31,
+        "pctN": 32.6,
+        "effectif": 1753920,
+        "pctEffectif": 25.2,
         "dontReserve": 0
       }
     },
     "parTerminal": {
       "groupe-tete": 0,
-      "capital-disperse": 34,
-      "personne-physique": 7,
-      "controle-non-consolide": 20,
+      "capital-disperse": 35,
+      "personne-physique": 8,
+      "controle-non-consolide": 21,
       "chaine-interrompue": 1,
-      "co-controle": 4,
+      "co-controle": 1,
       "inconnu": 29
     },
-    "couverturePct": 43.2
+    "couverturePct": 45.3,
+    "couvertureSiegePct": 67.4
   },
   "parFiliere": [
     {
@@ -59,11 +90,11 @@
           "dontReserve": 1
         },
         "ue": {
-          "n": 1,
-          "pctN": 16.7,
-          "effectif": 156921,
-          "pctEffectif": 66.8,
-          "dontReserve": 1
+          "n": 2,
+          "pctN": 33.3,
+          "effectif": 179820,
+          "pctEffectif": 76.6,
+          "dontReserve": 2
         },
         "hors-ue": {
           "n": 0,
@@ -73,23 +104,54 @@
           "dontReserve": 0
         },
         "indetermine": {
-          "n": 4,
-          "pctN": 66.7,
-          "effectif": 62281,
-          "pctEffectif": 26.5,
+          "n": 3,
+          "pctN": 50,
+          "effectif": 39382,
+          "pctEffectif": 16.8,
+          "dontReserve": 1
+        }
+      },
+      "parStatutSiege": {
+        "france": {
+          "n": 2,
+          "pctN": 33.3,
+          "effectif": 22082,
+          "pctEffectif": 9.4,
+          "dontReserve": 2
+        },
+        "ue": {
+          "n": 2,
+          "pctN": 33.3,
+          "effectif": 179820,
+          "pctEffectif": 76.6,
+          "dontReserve": 2
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 2,
+          "pctN": 33.3,
+          "effectif": 33000,
+          "pctEffectif": 14,
           "dontReserve": 0
         }
       },
       "parTerminal": {
         "groupe-tete": 0,
-        "capital-disperse": 2,
+        "capital-disperse": 3,
         "personne-physique": 0,
         "controle-non-consolide": 1,
         "chaine-interrompue": 0,
-        "co-controle": 2,
+        "co-controle": 1,
         "inconnu": 1
       },
-      "couverturePct": 33.3
+      "couverturePct": 50,
+      "couvertureSiegePct": 66.7
     },
     {
       "filiere": "automobile",
@@ -123,6 +185,36 @@
           "pctN": 57.1,
           "effectif": 459700,
           "pctEffectif": 67.5,
+          "dontReserve": 1
+        }
+      },
+      "parStatutSiege": {
+        "france": {
+          "n": 3,
+          "pctN": 42.9,
+          "effectif": 221458,
+          "pctEffectif": 32.5,
+          "dontReserve": 3
+        },
+        "ue": {
+          "n": 1,
+          "pctN": 14.3,
+          "effectif": 140000,
+          "pctEffectif": 20.6,
+          "dontReserve": 1
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 3,
+          "pctN": 42.9,
+          "effectif": 319700,
+          "pctEffectif": 46.9,
           "dontReserve": 0
         }
       },
@@ -130,12 +222,13 @@
         "groupe-tete": 0,
         "capital-disperse": 3,
         "personne-physique": 0,
-        "controle-non-consolide": 0,
+        "controle-non-consolide": 1,
         "chaine-interrompue": 0,
-        "co-controle": 1,
+        "co-controle": 0,
         "inconnu": 3
       },
-      "couverturePct": 42.9
+      "couverturePct": 42.9,
+      "couvertureSiegePct": 57.1
     },
     {
       "filiere": "energie",
@@ -143,6 +236,36 @@
       "n": 4,
       "effectif": 313181,
       "parStatut": {
+        "france": {
+          "n": 4,
+          "pctN": 100,
+          "effectif": 313181,
+          "pctEffectif": 100,
+          "dontReserve": 4
+        },
+        "ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        }
+      },
+      "parStatutSiege": {
         "france": {
           "n": 4,
           "pctN": 100,
@@ -181,7 +304,8 @@
         "co-controle": 0,
         "inconnu": 0
       },
-      "couverturePct": 100
+      "couverturePct": 100,
+      "couvertureSiegePct": 100
     },
     {
       "filiere": "defense",
@@ -215,6 +339,36 @@
           "pctN": 100,
           "effectif": 94418,
           "pctEffectif": 100,
+          "dontReserve": 1
+        }
+      },
+      "parStatutSiege": {
+        "france": {
+          "n": 1,
+          "pctN": 50,
+          "effectif": 11398,
+          "pctEffectif": 12.1,
+          "dontReserve": 1
+        },
+        "ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 1,
+          "pctN": 50,
+          "effectif": 83020,
+          "pctEffectif": 87.9,
           "dontReserve": 0
         }
       },
@@ -227,7 +381,8 @@
         "co-controle": 0,
         "inconnu": 1
       },
-      "couverturePct": 0
+      "couverturePct": 0,
+      "couvertureSiegePct": 50
     },
     {
       "filiere": "chimie",
@@ -261,6 +416,36 @@
           "pctN": 100,
           "effectif": 241300,
           "pctEffectif": 100,
+          "dontReserve": 1
+        }
+      },
+      "parStatutSiege": {
+        "france": {
+          "n": 1,
+          "pctN": 33.3,
+          "effectif": 63000,
+          "pctEffectif": 26.1,
+          "dontReserve": 1
+        },
+        "ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 2,
+          "pctN": 66.7,
+          "effectif": 178300,
+          "pctEffectif": 73.9,
           "dontReserve": 0
         }
       },
@@ -273,7 +458,8 @@
         "co-controle": 0,
         "inconnu": 2
       },
-      "couverturePct": 0
+      "couverturePct": 0,
+      "couvertureSiegePct": 33.3
     },
     {
       "filiere": "metallurgie",
@@ -281,6 +467,36 @@
       "n": 1,
       "effectif": 9200,
       "parStatut": {
+        "france": {
+          "n": 1,
+          "pctN": 100,
+          "effectif": 9200,
+          "pctEffectif": 100,
+          "dontReserve": 1
+        },
+        "ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        }
+      },
+      "parStatutSiege": {
         "france": {
           "n": 1,
           "pctN": 100,
@@ -319,7 +535,8 @@
         "co-controle": 0,
         "inconnu": 0
       },
-      "couverturePct": 100
+      "couverturePct": 100,
+      "couvertureSiegePct": 100
     },
     {
       "filiere": "ferroviaire",
@@ -327,6 +544,36 @@
       "n": 3,
       "effectif": 178800,
       "parStatut": {
+        "france": {
+          "n": 2,
+          "pctN": 66.7,
+          "effectif": 83800,
+          "pctEffectif": 46.9,
+          "dontReserve": 2
+        },
+        "ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 1,
+          "pctN": 33.3,
+          "effectif": 95000,
+          "pctEffectif": 53.1,
+          "dontReserve": 0
+        }
+      },
+      "parStatutSiege": {
         "france": {
           "n": 2,
           "pctN": 66.7,
@@ -365,7 +612,8 @@
         "co-controle": 0,
         "inconnu": 1
       },
-      "couverturePct": 66.7
+      "couverturePct": 66.7,
+      "couvertureSiegePct": 66.7
     },
     {
       "filiere": "agro",
@@ -373,6 +621,36 @@
       "n": 1,
       "effectif": 18421,
       "parStatut": {
+        "france": {
+          "n": 1,
+          "pctN": 100,
+          "effectif": 18421,
+          "pctEffectif": 100,
+          "dontReserve": 1
+        },
+        "ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "hors-ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "indetermine": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        }
+      },
+      "parStatutSiege": {
         "france": {
           "n": 1,
           "pctN": 100,
@@ -411,7 +689,8 @@
         "co-controle": 0,
         "inconnu": 0
       },
-      "couverturePct": 100
+      "couverturePct": 100,
+      "couvertureSiegePct": 100
     },
     {
       "filiere": "autre",
@@ -420,11 +699,11 @@
       "effectif": 5197944,
       "parStatut": {
         "france": {
-          "n": 27,
-          "pctN": 39.7,
-          "effectif": 2466439,
-          "pctEffectif": 47.5,
-          "dontReserve": 27
+          "n": 28,
+          "pctN": 41.2,
+          "effectif": 2474021,
+          "pctEffectif": 47.6,
+          "dontReserve": 28
         },
         "ue": {
           "n": 0,
@@ -441,23 +720,54 @@
           "dontReserve": 1
         },
         "indetermine": {
-          "n": 40,
-          "pctN": 58.8,
-          "effectif": 2723305,
-          "pctEffectif": 52.4,
+          "n": 39,
+          "pctN": 57.4,
+          "effectif": 2715723,
+          "pctEffectif": 52.2,
+          "dontReserve": 17
+        }
+      },
+      "parStatutSiege": {
+        "france": {
+          "n": 44,
+          "pctN": 64.7,
+          "effectif": 4134844,
+          "pctEffectif": 79.5,
+          "dontReserve": 44
+        },
+        "ue": {
+          "n": 0,
+          "pctN": 0,
+          "effectif": 0,
+          "pctEffectif": 0,
+          "dontReserve": 0
+        },
+        "hors-ue": {
+          "n": 2,
+          "pctN": 2.9,
+          "effectif": 18200,
+          "pctEffectif": 0.4,
+          "dontReserve": 2
+        },
+        "indetermine": {
+          "n": 22,
+          "pctN": 32.4,
+          "effectif": 1044900,
+          "pctEffectif": 20.1,
           "dontReserve": 0
         }
       },
       "parTerminal": {
         "groupe-tete": 0,
         "capital-disperse": 22,
-        "personne-physique": 6,
+        "personne-physique": 7,
         "controle-non-consolide": 17,
         "chaine-interrompue": 1,
-        "co-controle": 1,
+        "co-controle": 0,
         "inconnu": 21
       },
-      "couverturePct": 41.2
+      "couverturePct": 42.6,
+      "couvertureSiegePct": 67.6
     }
   ]
 }
